@@ -1,22 +1,27 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow_Condensed, Inter } from "next/font/google";
+import localFont from "next/font/local";
 import { OfflineIndicator } from "@/components/offline-indicator";
 import { ServiceWorkerRegister } from "@/components/service-worker-register";
 import { BRAND } from "@/lib/brand";
 import "./globals.css";
 
-const barlowCondensed = Barlow_Condensed({
+// Fonts ship with the app (fontsource files) so the build never calls Google
+// Fonts; Render's builder failed on that fetch.
+const barlowCondensed = localFont({
   variable: "--font-barlow-condensed",
-  subsets: ["latin"],
-  weight: ["600", "700", "800"],
   display: "swap",
+  src: [
+    { path: "../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2", weight: "600" },
+    { path: "../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2", weight: "700" },
+    { path: "../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-800-normal.woff2", weight: "800" },
+  ],
 });
 
-const inter = Inter({
+const inter = localFont({
   variable: "--font-inter",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
   display: "swap",
+  weight: "100 900",
+  src: "../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2",
 });
 
 export const metadata: Metadata = {
