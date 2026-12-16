@@ -5,7 +5,7 @@
  * saved in IndexedDB under the OLD session id — would become orphaned and
  * invisible, defeating the entire point of offline-first logging (ISC-101).
  */
-const KEY_PREFIX = "twb:active-session:";
+const KEY_PREFIX = "offseason:active-session:";
 
 export function getActiveSessionId(workoutId: string): string | null {
   if (typeof window === "undefined") return null;

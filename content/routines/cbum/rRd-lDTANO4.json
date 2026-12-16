@@ -1,0 +1,96 @@
+{
+  "videoId": "rRd-lDTANO4",
+  "coachId": "cbum",
+  "day": "Shoulders",
+  "title": "TRAINING SHOULDERS W. HANY RAMBOD",
+  "author": "Chris Bumstead",
+  "speaker": "Chris Bumstead",
+  "summary": "Chris Bumstead performs a high-intensity shoulder workout guided by coach Hany Rambod. The session emphasizes controlled tempos, pausing at peak contraction, and working through partial reps to failure.",
+  "warmup": [
+    "Cable internal and external rotations",
+    "Machine upright row / pull warm-up"
+  ],
+  "exercises": [
+    {
+      "name": "Machine Overhead Shoulder Press",
+      "startTime": "04:11",
+      "sets": null,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Drive up smoothly and lock it out",
+        "Control the descent",
+        "Keep elbows aligned with the converging path"
+      ],
+      "quote": {
+        "time": "04:28",
+        "text": "We're using the Panatta Power Smith Machine dual system upper... you get the benefits of using a machine, but also the freedom of a dumbbell."
+      }
+    },
+    {
+      "name": "Spider Bench Dumbbell Front Raise",
+      "startTime": "08:17",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Slow it down at the top",
+        "Pause at peak contraction",
+        "Keep chin up and minimize momentum",
+        "Finish with partial reps"
+      ],
+      "quote": {
+        "time": "08:41",
+        "text": "See how he's pausing at the top? That takes so much more effort... time under tension, better form, less momentum."
+      }
+    },
+    {
+      "name": "Seated Dumbbell Shoulder Press",
+      "startTime": "12:12",
+      "sets": 2,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use a neutral grip to protect the shoulders",
+        "Bring dumbbells deep past the delts",
+        "Press up and slightly converge overhead",
+        "Perform partial reps at the end of the set"
+      ],
+      "quote": {
+        "time": "15:39",
+        "text": "Let's do a two sets with a neutral grip... go a little deeper, get it past your delts, get a nice range of motion."
+      }
+    },
+    {
+      "name": "Machine Lateral Raise",
+      "startTime": "17:07",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": "slow negative",
+      "cues": [
+        "Align shoulder joint with the machine's pivot axis",
+        "Control the movement with a slow negative descent",
+        "Drive elbows up and squeeze at the top",
+        "Finish with partial pulses"
+      ],
+      "quote": {
+        "time": "17:25",
+        "text": "The moving point in the joint in your shoulder should be lined up with that... you're going to have a really good contraction."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Align your body's joint pivot points with the machine's axis of rotation for optimal biomechanics.",
+    "Pause at the top of dumbbell raises to maximize time under tension and remove momentum.",
+    "Use neutral grip pressing variations to work around shoulder discomfort.",
+    "Incorporate slow negatives and partial reps to push past failure."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:57:09.490Z"
+  }
+}

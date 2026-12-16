@@ -1,0 +1,128 @@
+{
+  "videoId": "PmVJG42WJp0",
+  "coachId": "cbum",
+  "day": "Arms",
+  "title": "High Volume Arm Workout",
+  "author": "Chris Bumstead",
+  "speaker": "Chris Bumstead",
+  "summary": "Chris Bumstead performs a high-volume arm and upper body workout featuring supersets for back, triceps, biceps, and shoulders. The routine focuses on controlled eccentrics, varied grip angles, and keeping shoulders healthy.",
+  "warmup": [
+    "General warm-up sets prior to working sets"
+  ],
+  "exercises": [
+    {
+      "name": "Pull-Up Superset",
+      "startTime": "01:53",
+      "sets": 3,
+      "reps": null,
+      "restSeconds": 10,
+      "tempo": null,
+      "cues": [
+        "Superset four grip variations: wide grip, neutral grip, semi-supinated grip, and neutral",
+        "Take roughly 10 seconds of rest between grip variations"
+      ],
+      "quote": {
+        "time": "02:11",
+        "text": "First exercise I'm super setting four variations of a pull up."
+      }
+    },
+    {
+      "name": "Triceps Cable Pushdown & French Press Superset",
+      "startTime": "03:21",
+      "sets": null,
+      "reps": null,
+      "restSeconds": 90,
+      "tempo": null,
+      "cues": [
+        "Control the negative on every rep",
+        "Perform as a continuous circuit with no rest between tricep variations",
+        "Transition from pushdowns into overhead cable french presses"
+      ],
+      "quote": {
+        "time": "04:33",
+        "text": "Tricep superset next. Close grip, control the negative, neutral, widest grip as possible on there, and then French press."
+      }
+    },
+    {
+      "name": "45-Degree Seated Dumbbell Hammer Curl",
+      "startTime": "06:31",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain a neutral hammer grip on a 45-degree incline bench",
+        "Target the brachialis and forearm development"
+      ],
+      "quote": {
+        "time": "06:53",
+        "text": "Starting with 45 degree seated hammer curls, then I'm moving on to a low cable semi-supinated cable curl."
+      }
+    },
+    {
+      "name": "Low Cable Biceps Curl",
+      "startTime": "07:58",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use a semi-supinated grip on the angled cable attachment",
+        "Curl with full range of motion"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Standing Cross-Body Dumbbell Hammer Curl",
+      "startTime": "08:24",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Curl dumbbells across the torso with controlled form"
+      ],
+      "quote": {
+        "time": "07:00",
+        "text": "And then cross body hammer curls again."
+      }
+    },
+    {
+      "name": "Lying Cable Triceps Extension",
+      "startTime": "12:09",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Lie back on a flat bench using cable strap attachments overhead"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Poliquin Lateral Raise",
+      "startTime": "12:20",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Perform a hammer curl, raise the elbows out laterally, and lower slowly",
+        "Keep shoulders healthy and mobile"
+      ],
+      "quote": {
+        "time": "12:27",
+        "text": "It's like a hammer curl, a raise, a lower."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Stick strictly to the program script rather than improvising volume.",
+    "Different muscles and body parts often require varied stimuli and angles to grow.",
+    "Focus on controlled negatives to maximize the mind-muscle connection and pump."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:57:37.442Z"
+  }
+}

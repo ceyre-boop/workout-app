@@ -1,0 +1,364 @@
+{
+  "videoId": "NPK0DLP4_r8",
+  "coachId": "chris-heria",
+  "day": "Beginner Full Body",
+  "title": "Complete 20 Min Full Body Workout | Beginners",
+  "author": "CHRIS HERIA",
+  "speaker": "Chris Heria",
+  "summary": "This 20-minute full-body follow-along routine uses dumbbells and bodyweight to target every major muscle group across twenty interval-based exercises. Each movement is performed for 45 seconds followed by 15 seconds of rest.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Renegade Rows",
+      "startTime": "01:50",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Spread your legs open",
+        "Pull up to your chest",
+        "Squeeze every time you get to the top",
+        "Push with your opposing hand, pull with the other"
+      ],
+      "quote": {
+        "time": "02:08",
+        "text": "Squeeze every time you get to the top. Bring that dumbbell all the way up, full range of motion."
+      }
+    },
+    {
+      "name": "Wide Rows",
+      "startTime": "02:51",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Lean over, give it a wide row",
+        "Pace yourself",
+        "Focus on how well you do every single rep"
+      ],
+      "quote": {
+        "time": "03:13",
+        "text": "Remember to pace yourself. It's not about how many you do, it's how well you do every single one."
+      }
+    },
+    {
+      "name": "Deadlift Bent Over Rows",
+      "startTime": "03:50",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Come down into a deadlift to the knees, row, right back up",
+        "Squeeze your core",
+        "Squeeze the grip on the floor with your feet"
+      ],
+      "quote": {
+        "time": "03:50",
+        "text": "Come down into a deadlift, the knees, row, right back up."
+      }
+    },
+    {
+      "name": "Reverse Leg Raises",
+      "startTime": "04:52",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Come all the way up, squeeze your lower back and glutes",
+        "Give it a quality contraction every single rep",
+        "Try to keep your chin forward"
+      ],
+      "quote": {
+        "time": "04:52",
+        "text": "When you come all the way up, squeeze your lower back, squeeze your glutes."
+      }
+    },
+    {
+      "name": "Staggered Romanian Deadlift",
+      "startTime": "06:01",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "One foot in front, the other on your tiptoe",
+        "Come all the way down, right back up, squeeze",
+        "Contract your core and keep your back straight"
+      ],
+      "quote": {
+        "time": "05:58",
+        "text": "One foot in front, the other one on your tiptoe, come all the way down, right back up."
+      }
+    },
+    {
+      "name": "Goblet Squat Calf Raises",
+      "startTime": "07:01",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Hold your dumbbell like a goblet",
+        "Feet spread apart",
+        "Squeeze your core, come all the way up to a calf raise",
+        "Control your breathing"
+      ],
+      "quote": {
+        "time": "07:02",
+        "text": "Squeeze your core, all the way up, calf raise."
+      }
+    },
+    {
+      "name": "Thrusters",
+      "startTime": "08:02",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Squat down and press overhead as you stand",
+        "Squeeze your core",
+        "Pace yourself"
+      ],
+      "quote": {
+        "time": "08:02",
+        "text": "Squat down, as you come back up, we're going to press up, bring them down, squat down, back up."
+      }
+    },
+    {
+      "name": "Lateral To Frontal Raises",
+      "startTime": "09:02",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Raise arms all the way out to the side, then down",
+        "Raise straight forward in front of you"
+      ],
+      "quote": {
+        "time": "09:01",
+        "text": "We're going to go all the way out, and then forward. Down, out, and then forward."
+      }
+    },
+    {
+      "name": "Rear Delt Flys With Skis",
+      "startTime": "10:04",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Fly out to the sides, then kick back like skis",
+        "Squeeze your back every time"
+      ],
+      "quote": {
+        "time": "10:04",
+        "text": "So we're going to go out and then we're going to go back. Out and back. Squeeze your back every time."
+      }
+    },
+    {
+      "name": "Pike Push Ups",
+      "startTime": "11:04",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Get down into a pike position on the ground and press up",
+        "If fatigued, slow down or catch your breath, but try not to stop"
+      ],
+      "quote": {
+        "time": "11:22",
+        "text": "If you do feel fatigued, just slow down, or take a second to catch your breath, but try not to stop."
+      }
+    },
+    {
+      "name": "Bench Dips",
+      "startTime": "12:03",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Hands behind you on an elevated surface with a big chest",
+        "All the way down and all the way back up for full range of motion",
+        "Lock out your arms at the top",
+        "Put your body weight onto your triceps"
+      ],
+      "quote": {
+        "time": "12:12",
+        "text": "Lock out your arms at the top. Put your body weight onto your triceps and then come back down."
+      }
+    },
+    {
+      "name": "Push Ups",
+      "startTime": "13:03",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Use full range of motion",
+        "Squeeze your core",
+        "Squeeze the grip on the ground",
+        "Focus on perfect form reps rather than sloppy reps"
+      ],
+      "quote": {
+        "time": "13:14",
+        "text": "You want to be increasing your perfect form reps, not your sloppy reps."
+      }
+    },
+    {
+      "name": "Chest Flys",
+      "startTime": "14:02",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Come all the way down flat to get a full stretch",
+        "Stretch the chest, then come right back up",
+        "Focus on quality rather than reps",
+        "Squeeze the chest at the top"
+      ],
+      "quote": {
+        "time": "14:12",
+        "text": "We're doing this for time, not for reps. Focus on the quality, every single rep."
+      }
+    },
+    {
+      "name": "Elevated Diamond Squeeze Push Ups",
+      "startTime": "15:03",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Put your hands together",
+        "Come down to your chest and squeeze your pinkies together",
+        "Squeeze hard at the top",
+        "Stay up on your tiptoes"
+      ],
+      "quote": {
+        "time": "15:05",
+        "text": "And then squeeze our pinkies together. When you squeeze, notice how you squeeze the chest."
+      }
+    },
+    {
+      "name": "Skull Crushers",
+      "startTime": "16:03",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Keep upper arms still in place and only move forearms",
+        "Lower dumbbells right above your ears",
+        "Isolate the triceps"
+      ],
+      "quote": {
+        "time": "16:01",
+        "text": "And your upper arm should stay in place. You really want to just move your forearms."
+      }
+    },
+    {
+      "name": "Dumbbell Kick Backs",
+      "startTime": "17:03",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Completely extend back and squeeze your triceps",
+        "Squeeze your core"
+      ],
+      "quote": {
+        "time": "17:04",
+        "text": "Completely extend back, squeeze your triceps."
+      }
+    },
+    {
+      "name": "Bicep + Hammer Curls",
+      "startTime": "18:04",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Feet shoulder-width apart, big chest, squeeze core",
+        "Perform a regular bicep curl, lower down",
+        "Curl straight up into a hammer curl"
+      ],
+      "quote": {
+        "time": "18:05",
+        "text": "We're going to go ahead and curl, come down, and then come up in a hammer."
+      }
+    },
+    {
+      "name": "Russian Twist",
+      "startTime": "19:04",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Bring your legs up and rotate the dumbbell side to side",
+        "Bend your legs if straight legs are too difficult",
+        "Try not to stop"
+      ],
+      "quote": {
+        "time": "19:07",
+        "text": "If this is too difficult to keep your legs straight, you can always bend your legs."
+      }
+    },
+    {
+      "name": "Reach Ups",
+      "startTime": "20:04",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Reach up toward the sky with the dumbbell",
+        "Squeeze your abdominals every single rep",
+        "Put the dumbbell down if fatigued halfway through"
+      ],
+      "quote": {
+        "time": "20:15",
+        "text": "If you get fatigued halfway, don't stop. Just put the dumbbell down and keep going."
+      }
+    },
+    {
+      "name": "Mountain Climbers",
+      "startTime": "21:04",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Drive knees up toward the chest",
+        "Pick up the intensity and give everything you have",
+        "Do not stop"
+      ],
+      "quote": {
+        "time": "21:04",
+        "text": "So you already know what to do. Bring those knees up, and don't stop."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Work at high intensity and choose a dumbbell weight that fits your personal fitness level.",
+    "Beginners can perform all movements using bodyweight alone.",
+    "Build up to completing at least two rounds for maximum results.",
+    "Repeat this routine on a weekly basis to build strength and lean muscle."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:59:06.658Z"
+  }
+}

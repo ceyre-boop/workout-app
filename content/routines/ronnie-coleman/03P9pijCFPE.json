@@ -1,0 +1,89 @@
+{
+  "videoId": "03P9pijCFPE",
+  "coachId": "ronnie-coleman",
+  "day": "Legs",
+  "title": "Ronnie Coleman The Unbelievable DVD 1080 HD | Part 6 LEGS | Ronnie Coleman",
+  "author": "Ronnie Coleman",
+  "speaker": "Ronnie Coleman",
+  "summary": "Ronnie Coleman performs an intense heavy leg session at Metroflex Gym, including front squats, barbell back squats, hack squats, outdoor barbell walking lunges, and leg machines.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Barbell Front Squat",
+      "startTime": "00:37",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Barbell Back Squat",
+      "startTime": "04:00",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Hack Squat",
+      "startTime": "06:05",
+      "sets": 2,
+      "reps": "4-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Avoid bouncing out of the bottom",
+        "Regroup and hit target volume if weight needs adjustment"
+      ],
+      "quote": {
+        "time": "06:11",
+        "text": "I wanted to see how many I can do 585 for which was six plates on each side. I was only able to get four"
+      }
+    },
+    {
+      "name": "Barbell Walking Lunge",
+      "startTime": "08:46",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain control of the barbell across the shoulders while lunging outdoors"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Lying Leg Curl",
+      "startTime": "11:42",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Leg Extension",
+      "startTime": "12:14",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Stick to basic, old-fashioned exercises with free weights rather than fancy equipment.",
+    "Hardcore training comes from the heart and intense focus.",
+    "Training alone can help improve focus and mental intensity."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:58:35.893Z"
+  }
+}

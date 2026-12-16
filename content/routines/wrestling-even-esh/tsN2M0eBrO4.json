@@ -1,0 +1,107 @@
+{
+  "videoId": "tsN2M0eBrO4",
+  "coachId": "wrestling-even-esh",
+  "day": "Strength & Conditioning",
+  "title": "Wrestling Strength & Conditioning Workout",
+  "author": "Zach Even - Esh",
+  "speaker": null,
+  "summary": "The speaker outlines a strength and conditioning circuit designed for wrestlers, consisting of five rounds targeting full-body power, muscular endurance, and durability.",
+  "warmup": [
+    "Gymnastic-type movements",
+    "Jump training",
+    "Medicine ball throws"
+  ],
+  "exercises": [
+    {
+      "name": "Double Kettlebell Bent-Over Row",
+      "startTime": "02:36",
+      "sets": 5,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain bent-over position",
+        "Row kettlebells with control"
+      ],
+      "quote": {
+        "time": "02:36",
+        "text": "I did double kettlebell bent-over row, then I cleaned the kettlebells, I did five squats."
+      }
+    },
+    {
+      "name": "Double Kettlebell Squat",
+      "startTime": "02:39",
+      "sets": 5,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Clean kettlebells up before squatting"
+      ],
+      "quote": {
+        "time": "02:39",
+        "text": "then I cleaned the kettlebells, I did five squats. So five rows, five squats."
+      }
+    },
+    {
+      "name": "Push-Up",
+      "startTime": "02:44",
+      "sets": 5,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Push through a full range of motion",
+        "Motion should come from the arms",
+        "Keep abs locked in",
+        "Avoid mini-reps or head-butting the floor"
+      ],
+      "quote": {
+        "time": "03:08",
+        "text": "The push-up, the motion should come from the arms, your abs should be locked in."
+      }
+    },
+    {
+      "name": "Back Extension",
+      "startTime": "03:16",
+      "sets": 5,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Perform on horizontal or 45-degree back extension",
+        "Can hold a plate to the chest or use a resistance band"
+      ],
+      "quote": {
+        "time": "03:26",
+        "text": "where I'll usually add a plate to my chest or I'll put a band, wrap it around and do band-resisted."
+      }
+    },
+    {
+      "name": "Object Carry",
+      "startTime": "03:34",
+      "sets": 5,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use medicine balls, sand balls, or kegs",
+        "Build full body strength"
+      ],
+      "quote": {
+        "time": "03:36",
+        "text": "I did the med ball carries, and you can see the kegs are out."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Wrestlers should not only do circuit training; they also need maximal and explosive strength work.",
+    "Drilling and live wrestling already serve as the sport-specific circuit work.",
+    "Attack weak areas such as lack of pure strength or mental toughness.",
+    "Perform the basics with relentless pursuit of excellence and full range of motion."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T19:00:48.239Z"
+  }
+}

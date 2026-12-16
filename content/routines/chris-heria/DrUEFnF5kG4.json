@@ -1,0 +1,105 @@
+{
+  "videoId": "DrUEFnF5kG4",
+  "coachId": "chris-heria",
+  "day": "Push / Chest, Shoulders, Triceps",
+  "title": "Most Effective CHEST + SHOULDER + TRICEP Workout (NO EQUIPMENT)",
+  "author": "CHRIS HERIA",
+  "speaker": "Chris Heria",
+  "summary": "This calisthenics push workout targets the chest, triceps, and shoulders simultaneously using bodyweight compound movements. The routine pairs exercises together to maximize time under tension without any gym equipment.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Push Ups + Wall Walks",
+      "startTime": "00:58",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Emphasize chest more during the push-ups",
+        "Emphasize shoulders during the wall walks"
+      ],
+      "quote": {
+        "time": "00:59",
+        "text": "We're going to do three wall walks, and for every wall walk, we're going to do five push ups."
+      }
+    },
+    {
+      "name": "Typewriter Archer Push Ups",
+      "startTime": "02:35",
+      "sets": null,
+      "reps": "10 each side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Start all the way at the bottom with one arm straight",
+        "Push up to one side and come back down",
+        "Stay low transitioning from one rep to the other"
+      ],
+      "quote": {
+        "time": "02:37",
+        "text": "We're going to go for 10 each."
+      }
+    },
+    {
+      "name": "Bench Dips + Reverse Plank",
+      "startTime": "04:05",
+      "sets": null,
+      "reps": "15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Go deep into the bench dip",
+        "Come all the way up and lean back as hard as you can onto your rear delts",
+        "Hold and breathe at the peak on the final rep"
+      ],
+      "quote": {
+        "time": "04:15",
+        "text": "Go deep into a bench dip, come all the way up, and lean back all the way as hard as you can onto your rear…"
+      }
+    },
+    {
+      "name": "Pseudo Push Ups + Pike Hold",
+      "startTime": "06:02",
+      "sets": null,
+      "reps": "15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Place hands by your waistline with the body straight",
+        "Lower down flat",
+        "Push up driving hips straight up into a pike"
+      ],
+      "quote": {
+        "time": "06:10",
+        "text": "Our hands need to be by our waistline and our body needs to be straight."
+      }
+    },
+    {
+      "name": "Skull Crushers + Diamond Elevated Push Ups",
+      "startTime": "07:59",
+      "sets": null,
+      "reps": "15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Lower elbows straight down past your head on the elevated surface",
+        "Press up and walk slightly forward",
+        "Perform a diamond push-up against the surface"
+      ],
+      "quote": {
+        "time": "08:09",
+        "text": "We're going to have our elbows straight down past our head, come back up, walk a little bit up, complete the diamond push up."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Pairing compound movements maximizes time under tension and engages all push muscles.",
+    "Target different parts of the muscle groups across variations to spur continuous progress.",
+    "Over time, work your way up to completing four rounds of this routine."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:59:27.467Z"
+  }
+}

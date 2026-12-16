@@ -1,0 +1,254 @@
+{
+  "coaches": [
+    {
+      "id": "cbum",
+      "name": "Chris Bumstead",
+      "discipline": "bodybuilding",
+      "channelUrl": "https://www.youtube.com/@CBum",
+      "channelName": "Chris Bumstead",
+      "match": [
+        "bumstead",
+        "cbum",
+        "chris"
+      ],
+      "videos": [
+        {
+          "id": "lIXIwgv3l6o",
+          "title": "Classic Bodybuilding Leg Day",
+          "author": "Chris Bumstead",
+          "day": "Legs"
+        },
+        {
+          "id": "QQJtaldifZ0",
+          "title": "FULL BACK WORKOUT | END OF THE BULK",
+          "author": "Chris Bumstead",
+          "day": "Back"
+        },
+        {
+          "id": "ynbS3UZT2O8",
+          "title": "This Chest Workout Won Me 6 Olympias",
+          "author": "Chris Bumstead",
+          "day": "Chest"
+        },
+        {
+          "id": "rRd-lDTANO4",
+          "title": "TRAINING SHOULDERS W. HANY RAMBOD",
+          "author": "Chris Bumstead",
+          "day": "Shoulders"
+        },
+        {
+          "id": "PmVJG42WJp0",
+          "title": "High Volume Arm Workout",
+          "author": "Chris Bumstead",
+          "day": "Arms"
+        }
+      ]
+    },
+    {
+      "id": "ronnie-coleman",
+      "name": "Ronnie Coleman",
+      "discipline": "bodybuilding",
+      "channelUrl": "https://www.youtube.com/@RonnieColeman8",
+      "channelName": "Ronnie Coleman",
+      "match": [
+        "ronnie",
+        "coleman"
+      ],
+      "videos": [
+        {
+          "id": "4lVMwl3FsPg",
+          "title": "Ronnie Coleman The Unbelievable Remastered in 1080 HD - Part 1 Shoulders | Ronnie Coleman",
+          "author": "Ronnie Coleman",
+          "day": "Shoulders"
+        },
+        {
+          "id": "j6EE1yzv6N8",
+          "title": "Ronnie Coleman The Unbelievable Remastered in 1080 HD - Part 4 Back & Bi's | Ronnie Coleman",
+          "author": "Ronnie Coleman",
+          "day": "Back & Biceps"
+        },
+        {
+          "id": "6PWAQJy3gIs",
+          "title": "Ronnie Coleman The Unbelievable DVD in 1080 HD | Part 5 Chest & Tris | Ronnie Coleman",
+          "author": "Ronnie Coleman",
+          "day": "Chest & Triceps"
+        },
+        {
+          "id": "03P9pijCFPE",
+          "title": "Ronnie Coleman The Unbelievable DVD 1080 HD | Part 6 LEGS | Ronnie Coleman",
+          "author": "Ronnie Coleman",
+          "day": "Legs"
+        },
+        {
+          "id": "-gnNmshqCs4",
+          "title": "Ronnie Coleman 500lb Front Squat 2006 Mr. Olympia Leg Workout | 1080 HD | Ronnie Coleman",
+          "author": "Ronnie Coleman",
+          "day": "Legs (500lb front squat, 2006)"
+        }
+      ]
+    },
+    {
+      "id": "chris-heria",
+      "name": "Chris Heria",
+      "discipline": "calisthenics",
+      "channelUrl": "https://www.youtube.com/@CHRISHERIA",
+      "channelName": "CHRIS HERIA",
+      "match": [
+        "heria",
+        "chris"
+      ],
+      "videos": [
+        {
+          "id": "NPK0DLP4_r8",
+          "title": "Complete 20 Min Full Body Workout | Beginners",
+          "author": "CHRIS HERIA",
+          "day": "Beginner Full Body"
+        },
+        {
+          "id": "ZfJPSnQk5-U",
+          "title": "How I Workout Back (Chris Heria)",
+          "author": "CHRIS HERIA",
+          "day": "Pull / Back"
+        },
+        {
+          "id": "DrUEFnF5kG4",
+          "title": "Most Effective CHEST + SHOULDER + TRICEP Workout (NO EQUIPMENT)",
+          "author": "CHRIS HERIA",
+          "day": "Push / Chest, Shoulders, Triceps"
+        },
+        {
+          "id": "0rh5HCNU_Iw",
+          "title": "Best Home Calisthenics Leg Workout (No Weights)",
+          "author": "CHRIS HERIA",
+          "day": "Legs"
+        },
+        {
+          "id": "8PwoytUU06g",
+          "title": "COMPLETE 20 MIN ABS WORKOUT (From Home)",
+          "author": "CHRIS HERIA",
+          "day": "Core / Abs"
+        },
+        {
+          "id": "KGGWP695Zx4",
+          "title": "HOW TO MUSCLE UP WITH 3 EASY EXERCISES",
+          "author": "CHRIS HERIA",
+          "day": "Skill: Muscle-Up"
+        }
+      ]
+    },
+    {
+      "id": "wrestling-even-esh",
+      "name": "Zach Even-Esh",
+      "discipline": "wrestling",
+      "channelUrl": "https://www.youtube.com/@ZEvenEsh",
+      "channelName": "Zach Even - Esh",
+      "match": [
+        "even-esh",
+        "even esh",
+        "evenesh",
+        "zach"
+      ],
+      "videos": [
+        {
+          "id": "Aq2-zobvAlY",
+          "title": "Full Body Wrestling Workout",
+          "author": "Zach Even - Esh",
+          "day": "Full Body"
+        },
+        {
+          "id": "tsN2M0eBrO4",
+          "title": "Wrestling Strength & Conditioning Workout",
+          "author": "Zach Even - Esh",
+          "day": "Strength & Conditioning"
+        },
+        {
+          "id": "j6wrhNlOLbg",
+          "title": "Lower Body BEAST Mode at The Underground Strength Gym - Zach Even - Esh Workout",
+          "author": "Zach Even - Esh",
+          "day": "Lower Body"
+        },
+        {
+          "id": "moYQUBQjbT8",
+          "title": "Rutgers Wrestling Attacks an Upper Body Workout - Underground Strength Gym",
+          "author": "Zach Even - Esh",
+          "day": "Upper Body (Rutgers wrestlers)"
+        }
+      ]
+    },
+    {
+      "id": "basketball-miller",
+      "name": "Dane Miller",
+      "discipline": "basketball",
+      "channelUrl": "https://www.youtube.com/@GarageStrength",
+      "channelName": "Garage Strength",
+      "match": [
+        "dane",
+        "miller",
+        "garage strength"
+      ],
+      "videos": [
+        {
+          "id": "4yNPdR6e0vg",
+          "title": "Elite Strength Training For Basketball (Full Workout)",
+          "author": "Garage Strength",
+          "day": "Full Workout"
+        },
+        {
+          "id": "uLs3NSBHc3o",
+          "title": "Ultimate Lower Body Strength Workout for Basketball",
+          "author": "Garage Strength",
+          "day": "Lower Body"
+        },
+        {
+          "id": "JxmWFY4N11M",
+          "title": "Top 4 Basketball Upper Body Strength Exercises",
+          "author": "Garage Strength",
+          "day": "Upper Body"
+        },
+        {
+          "id": "XzCRrGQrtVY",
+          "title": "Best Core Strength Exercises For Basketball",
+          "author": "Garage Strength",
+          "day": "Core"
+        }
+      ]
+    },
+    {
+      "id": "football-defranco",
+      "name": "Joe DeFranco",
+      "discipline": "football",
+      "channelUrl": "https://www.youtube.com/@joedefranco",
+      "channelName": "Joe DeFranco",
+      "match": [
+        "defranco",
+        "joe"
+      ],
+      "videos": [
+        {
+          "id": "A35U22lXIT0",
+          "title": "DeFrancosGym.com - Lower Body Strength & Power Workout: 4-13-10",
+          "author": "Joe DeFranco",
+          "day": "Lower Body Strength & Power"
+        },
+        {
+          "id": "s--g7wHkonw",
+          "title": "DeFrancosGym.com - Dynamic / Rep Upper Body Workout: 4-22-10",
+          "author": "Joe DeFranco",
+          "day": "Dynamic / Rep Upper Body"
+        },
+        {
+          "id": "89UchnmXgzE",
+          "title": "DeFrancosGym.com: NFL Combine/Pro Day video blog (Week 1, Upper Body Lifting)",
+          "author": "Joe DeFranco",
+          "day": "Combine Prep Week 1 Upper Body"
+        },
+        {
+          "id": "wx8Xv97fwos",
+          "title": "SHOCK & AWE Program -  Week 1 - Workout 1 [EXCLUSIVE]",
+          "author": "Joe DeFranco",
+          "day": "Shock & Awe Wk1 Workout 1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "videoId": "4lVMwl3FsPg",
+  "coachId": "ronnie-coleman",
+  "day": "Shoulders",
+  "title": "Ronnie Coleman The Unbelievable Remastered in 1080 HD - Part 1 Shoulders | Ronnie Coleman",
+  "author": "Ronnie Coleman",
+  "speaker": "Ronnie Coleman",
+  "summary": "Ronnie Coleman outlines his high-volume shoulder training session featuring heavy pressing, dumbbell lateral giant sets, front raises, rear delt work, and heavy shrugs.",
+  "warmup": [
+    "Light warm-up sets before heavy exercises (e.g., 135 lbs for 15 reps on shoulder press)"
+  ],
+  "exercises": [
+    {
+      "name": "Seated Barbell Shoulder Press",
+      "startTime": "00:39",
+      "sets": 4,
+      "reps": "12-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "02:05",
+        "text": "I did the seated shoulder press, started out with my light warm up as I always do."
+      }
+    },
+    {
+      "name": "Dumbbell Lateral Raise",
+      "startTime": "02:40",
+      "sets": 2,
+      "reps": "8-25",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Perform as giant sets moving immediately through four escalating dumbbell weights"
+      ],
+      "quote": {
+        "time": "02:44",
+        "text": "Since I only do shoulders once a week, I always incorporate like a giant set that really helps to build my shoulders up real good."
+      }
+    },
+    {
+      "name": "Barbell Front Raise",
+      "startTime": "04:53",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 150,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "04:57",
+        "text": "Like a shoulder raise, but I used a bar, small bar... it was 90 pounds for 10 to 12 reps."
+      }
+    },
+    {
+      "name": "Machine Rear Delt Fly",
+      "startTime": "06:06",
+      "sets": 4,
+      "reps": "12-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "06:07",
+        "text": "Immediately go over to some rear delts. I start out on the cable crossover machine, but I converted to a rear delt."
+      }
+    },
+    {
+      "name": "Dumbbell Shrug",
+      "startTime": "08:16",
+      "sets": 4,
+      "reps": "12-14",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Work traps and neck with maximum weight"
+      ],
+      "quote": {
+        "time": "08:18",
+        "text": "I followed that up immediately with some shrugs, working my traps and neck next."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Trains shoulders once per week on Wednesdays.",
+    "Uses giant sets to maximize shoulder hypertrophy and density."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:57:32.979Z"
+  }
+}

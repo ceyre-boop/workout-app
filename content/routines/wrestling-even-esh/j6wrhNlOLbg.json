@@ -1,0 +1,71 @@
+{
+  "videoId": "j6wrhNlOLbg",
+  "coachId": "wrestling-even-esh",
+  "day": "Lower Body",
+  "title": "Lower Body BEAST Mode at The Underground Strength Gym - Zach Even - Esh Workout",
+  "author": "Zach Even - Esh",
+  "speaker": null,
+  "summary": "Athletes perform a strength workout utilizing double kettlebell front squats, trap bar deadlifts, and single-arm kettlebell rows to build total-body power and leg strength.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Double Kettlebell Front Squat",
+      "startTime": "00:13",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Sit back",
+        "Squeeze at the top",
+        "Elbows in"
+      ],
+      "quote": {
+        "time": "01:03",
+        "text": "Sit back, Kurt. Squeeze at the top. Good, elbows in."
+      }
+    },
+    {
+      "name": "Trap Bar Deadlift",
+      "startTime": "00:35",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Shoulders back",
+        "Keep back flat",
+        "Gentle touch and then come up",
+        "Tight from the get-go, do not jerk"
+      ],
+      "quote": {
+        "time": "03:21",
+        "text": "Gentle touch and then come up. Pull your upper, pull those shoulders back. Tight from the get-go, don't jerk, come on."
+      }
+    },
+    {
+      "name": "Single-Arm Kettlebell Row",
+      "startTime": "02:55",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep it tight"
+      ],
+      "quote": {
+        "time": "02:58",
+        "text": "Tight, Roza."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Stay tight through the back and torso from the very start rather than jerking the weight off the floor.",
+    "Perform a gentle tap-and-go touch on the floor during deadlifts rather than dropping the weight.",
+    "Keep elbows tucked tightly in during kettlebell squats and lock out firmly at the top."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T19:00:42.695Z"
+  }
+}

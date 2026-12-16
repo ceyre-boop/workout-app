@@ -1,4 +1,9 @@
 export default function PlayerLayout({ children }: { children: React.ReactNode }) {
-  // Immersive — no BottomNav here (ISC-96). The player owns the whole screen.
-  return <div className="flex min-h-full flex-1 flex-col bg-bg">{children}</div>;
+  // Immersive: no bottom nav. Exactly one screen tall, so the action bar
+  // stays under his thumb and only the middle scrolls.
+  return (
+    <div className="mx-auto flex h-dvh w-full max-w-lg flex-col overflow-hidden border-x border-border bg-bg">
+      {children}
+    </div>
+  );
 }

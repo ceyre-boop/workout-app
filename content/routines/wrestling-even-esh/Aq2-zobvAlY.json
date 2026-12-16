@@ -1,0 +1,102 @@
+{
+  "videoId": "Aq2-zobvAlY",
+  "coachId": "wrestling-even-esh",
+  "day": "Full Body",
+  "title": "Full Body Wrestling Workout",
+  "author": "Zach Even - Esh",
+  "speaker": null,
+  "summary": "This session builds wrestling-specific strength and explosive power through a circuit of loaded squats with carries, ring push-ups, barbell curls, medicine ball throws, and weighted push-ups.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Box Squat To Carry",
+      "startTime": "00:10",
+      "sets": null,
+      "reps": "12-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Sit back",
+        "Don't bounce",
+        "Jack the elbows up",
+        "Move fast"
+      ],
+      "quote": {
+        "time": "00:23",
+        "text": "12 to 15 then walk it."
+      }
+    },
+    {
+      "name": "Gymnastic Ring Push-Up",
+      "startTime": "01:14",
+      "sets": 4,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Stretch it out",
+        "Turn thumbs forward or out at the top"
+      ],
+      "quote": {
+        "time": "01:31",
+        "text": "at the top, turn your thumbs forward. Yes! Or turn them out a little bit."
+      }
+    },
+    {
+      "name": "Barbell Curl",
+      "startTime": "01:45",
+      "sets": 4,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Hips back a little bit and rip",
+        "Maintain technique and avoid leaning back",
+        "Straight up without leaning to one side"
+      ],
+      "quote": {
+        "time": "02:00",
+        "text": "All technique, don't lean back, hips, use a little hips."
+      }
+    },
+    {
+      "name": "Medicine Ball Squat And Throw",
+      "startTime": "02:20",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Squat and throw straight ahead",
+        "Throw with maximum power into the wall"
+      ],
+      "quote": {
+        "time": "02:31",
+        "text": "Put a hole in the wall, that's what you should be thinking."
+      }
+    },
+    {
+      "name": "Chain-Weighted Push-Up",
+      "startTime": "02:46",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep elbows in"
+      ],
+      "quote": {
+        "time": "02:51",
+        "text": "Elbows in."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Perform four rounds nonstop alternating between pushing and curling exercises.",
+    "Prioritize strict technique over excessive body swing when curling."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:59:51.906Z"
+  }
+}

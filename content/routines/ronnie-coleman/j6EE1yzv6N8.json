@@ -1,0 +1,107 @@
+{
+  "videoId": "j6EE1yzv6N8",
+  "coachId": "ronnie-coleman",
+  "day": "Back & Biceps",
+  "title": "Ronnie Coleman The Unbelievable Remastered in 1080 HD - Part 4 Back & Bi's | Ronnie Coleman",
+  "author": "Ronnie Coleman",
+  "speaker": "Ronnie Coleman",
+  "summary": "Ronnie Coleman takes us through a heavy back and bicep workout accompanied by calves. The session emphasizes heavy compound lifts including deadlifts, bent-over rows, and corner T-bar rows, finished with bicep curls and seated calf raises.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Deadlift",
+      "startTime": "02:40",
+      "sets": 5,
+      "reps": "10, 8, 6, 4, 2",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Work on the lower back",
+        "Lift heavy weight with lower repetitions"
+      ],
+      "quote": {
+        "time": "08:15",
+        "text": "I do 10, 8, 6, 4, and 2, basically."
+      }
+    },
+    {
+      "name": "Bent-Over Barbell Row",
+      "startTime": "07:24",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Perform higher repetitions than deadlifts",
+        "Focus on building the lower back"
+      ],
+      "quote": {
+        "time": "08:22",
+        "text": "And I immediately followed that up with some bent-over rows, and that's another one of my favorite exercises"
+      }
+    },
+    {
+      "name": "Corner T-Bar Row",
+      "startTime": "10:19",
+      "sets": 3,
+      "reps": "8-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Concentrate on getting the weight up"
+      ],
+      "quote": {
+        "time": "11:50",
+        "text": "T-bar rows in the corner is what we call it."
+      }
+    },
+    {
+      "name": "Standing Dumbbell Preacher Curl",
+      "startTime": "11:45",
+      "sets": 3,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep the exercise simple",
+        "Do not overload with excessive heavy weight"
+      ],
+      "quote": {
+        "time": "13:06",
+        "text": "I basically just started out with something simple like standing preacher dumbbell curl"
+      }
+    },
+    {
+      "name": "Standing Cable Crossover Curl",
+      "startTime": "14:21",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "13:17",
+        "text": "finished that up with some standing cable crossover just converted to like a curl"
+      }
+    },
+    {
+      "name": "Seated Calf Raise",
+      "startTime": "15:08",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Everybody wants to be a bodybuilder, but nobody wants to lift heavy weights.",
+    "Deadlifts are the only exercise where Ronnie sticks strictly to low reps because of the heavy weight.",
+    "Ronnie typically trains biceps only once a week with around two exercises."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:58:16.642Z"
+  }
+}

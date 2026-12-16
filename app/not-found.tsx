@@ -13,7 +13,7 @@ export default function NotFound() {
         That page doesn&apos;t exist. Head back and pick up where you left
         off.
       </p>
-      <Link href="/home" className={buttonVariants({ className: "mt-1" })}>
+      <Link href="/" className={buttonVariants({ className: "mt-1" })}>
         Back to Home
       </Link>
     </div>

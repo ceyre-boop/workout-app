@@ -1,8 +1,8 @@
 // Minimal app-shell cache: offline reopen of a previously-visited route works.
 // Not a full offline-data strategy — set logging durability is handled by
 // IndexedDB in lib/data, independent of this cache.
-const CACHE = "twb-shell-v1";
-const SHELL_URLS = ["/home", "/programs", "/progress", "/more"];
+const CACHE = "offseason-shell-v1";
+const SHELL_URLS = ["/", "/log/"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -32,6 +32,6 @@ self.addEventListener("fetch", (event) => {
         caches.open(CACHE).then((cache) => cache.put(event.request, copy));
         return response;
       })
-      .catch(() => caches.match(event.request).then((cached) => cached || caches.match("/home"))),
+      .catch(() => caches.match(event.request).then((cached) => cached || caches.match("/"))),
   );
 });

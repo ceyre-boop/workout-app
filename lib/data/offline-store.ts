@@ -1,61 +1,72 @@
 import { get, set, del, keys } from "idb-keyval";
-import type { SetLog } from "@/lib/types";
 
 /**
- * Offline-first set-log persistence (ISC-100/101/103). Writes go here
- * BEFORE any remote call is attempted — IndexedDB via idb-keyval, keyed on
- * the set_log's own id, so a later sync is `upsert on (id)` and naturally
- * idempotent (ISA Decisions, SystemsThinking finding).
+ * Everything the athlete logs lives on this phone, in IndexedDB.
  *
- * The id is a deterministic composite (`${sessionId}:${workoutExerciseId}:${setIndex}`,
- * built by the caller), not a fresh `crypto.randomUUID()` per write —
- * adversarial review caught that random-per-write ids let an edited-then-
- * recompleted set produce a second row instead of overwriting the first,
- * with reload-hydration order then deciding (nondeterministically) which
- * value won. A stable per-slot id makes `set()` overwrite in place, so
- * there is exactly one row per (session, exercise, set) — duplicates are
- * structurally impossible rather than merely deduped after the fact.
+ * - `setlog:<sessionId>:<exerciseIndex>:<setIndex>`: one row per set of the
+ *   workout in progress. The id is deterministic, so editing and re-saving a
+ *   set overwrites its own row. A reload mid-workout reads these back.
+ * - `history:<sessionId>`: one finished workout, written when he taps Finish.
+ *   The set rows for that session are cleared after the history entry lands.
  */
-const KEY_PREFIX = "setlog:";
 
-export async function saveSetLogLocally(entry: SetLog): Promise<void> {
-  await set(`${KEY_PREFIX}${entry.id}`, entry);
-}
+export type SetLog = {
+  id: string;
+  sessionId: string;
+  exerciseKey: string;
+  setIndex: number;
+  weight?: number;
+  reps?: number;
+  completedAt: string;
+  skipped: boolean;
+};
 
-export async function getLocalSetLogsForSession(sessionId: string): Promise<SetLog[]> {
+export type HistoryEntry = {
+  sessionId: string;
+  videoId: string;
+  coachName: string;
+  day: string;
+  startedAt: string;
+  completedAt: string;
+  exercises: { name: string; sets: { weight?: number; reps?: number }[] }[];
+};
+
+const SET_PREFIX = "setlog:";
+const HISTORY_PREFIX = "history:";
+
+async function allWithPrefix<T>(prefix: string): Promise<T[]> {
   const allKeys = await keys();
   const entries = await Promise.all(
     allKeys
-      .filter((k): k is string => typeof k === "string" && k.startsWith(KEY_PREFIX))
-      .map((k) => get<SetLog>(k)),
+      .filter((k): k is string => typeof k === "string" && k.startsWith(prefix))
+      .map((k) => get<T>(k)),
   );
-  return entries.filter((e): e is SetLog => !!e && e.sessionId === sessionId);
+  return entries.filter((e): e is Awaited<T> & T => e != null);
 }
 
-export async function deleteLocalSetLog(id: string): Promise<void> {
-  await del(`${KEY_PREFIX}${id}`);
+export async function saveSetLogLocally(entry: SetLog): Promise<void> {
+  await set(`${SET_PREFIX}${entry.id}`, entry);
 }
 
-/**
- * Clears every locally-buffered set log for a finished session. The
- * offline store is a staging buffer for the ONE active session, not
- * permanent history (mock/real session history lives server-side once
- * Supabase is live) — without this, adversarial review correctly flagged
- * that every workout ever done would accumulate in IndexedDB forever, with
- * `getLocalSetLogsForSession`'s full-store `keys()` scan getting slower on
- * every mount as it grew.
- */
+export async function getLocalSetLogsForSession(sessionId: string): Promise<SetLog[]> {
+  return (await allWithPrefix<SetLog>(SET_PREFIX)).filter((e) => e.sessionId === sessionId);
+}
+
 export async function clearLocalSetLogsForSession(sessionId: string): Promise<void> {
   const logs = await getLocalSetLogsForSession(sessionId);
-  await Promise.all(logs.map((l) => deleteLocalSetLog(l.id)));
+  await Promise.all(logs.map((l) => del(`${SET_PREFIX}${l.id}`)));
 }
 
-/**
- * Reconciliation seam (ISC-103): nothing remote exists yet, so this is a
- * no-op that always reports success. Once Supabase is live, this becomes
- * an `upsert` of every unsynced local entry, still keyed on `id`, followed
- * by `clearLocalSetLogsForSession` once the upsert confirms.
- */
-export async function syncSetLogs(): Promise<{ synced: number }> {
-  return { synced: 0 };
+export async function saveHistory(entry: HistoryEntry): Promise<void> {
+  await set(`${HISTORY_PREFIX}${entry.sessionId}`, entry);
+}
+
+/** Newest first. */
+export async function getHistory(): Promise<HistoryEntry[]> {
+  const all = await allWithPrefix<HistoryEntry>(HISTORY_PREFIX);
+  return all.sort((a, b) => b.completedAt.localeCompare(a.completedAt));
+}
+
+export async function deleteHistory(sessionId: string): Promise<void> {
+  await del(`${HISTORY_PREFIX}${sessionId}`);
 }

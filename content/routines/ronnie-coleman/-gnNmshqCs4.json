@@ -1,0 +1,76 @@
+{
+  "videoId": "-gnNmshqCs4",
+  "coachId": "ronnie-coleman",
+  "day": "Legs (500lb front squat, 2006)",
+  "title": "Ronnie Coleman 500lb Front Squat 2006 Mr. Olympia Leg Workout | 1080 HD | Ronnie Coleman",
+  "author": "Ronnie Coleman",
+  "speaker": "Ronnie Coleman",
+  "summary": "This video shows Ronnie Coleman performing a high-intensity leg day workout session, consisting of squats, hack squats, lunges, and machine leg exercises.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Front Squat",
+      "startTime": "02:09",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "04:10",
+        "text": "Everybody want to be a bodybuilder, don't nobody want to lift this heavy-ass weight."
+      }
+    },
+    {
+      "name": "Hack Squat",
+      "startTime": "04:50",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Barbell Walking Lunge",
+      "startTime": "06:44",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "08:07",
+        "text": "This ain't nothing but a peanut! I could do this all day long, baby!"
+      }
+    },
+    {
+      "name": "Seated Leg Curl",
+      "startTime": "09:52",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Lying Leg Curl",
+      "startTime": "11:28",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Everybody wants to be a bodybuilder, but nobody wants to lift heavy-ass weights.",
+    "Perform full stretches for the legs and hamstrings after working out."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:58:26.507Z"
+  }
+}

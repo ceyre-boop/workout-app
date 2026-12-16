@@ -1,0 +1,146 @@
+{
+  "videoId": "QQJtaldifZ0",
+  "coachId": "cbum",
+  "day": "Back",
+  "title": "FULL BACK WORKOUT | END OF THE BULK",
+  "author": "Chris Bumstead",
+  "speaker": "Chris Bumstead",
+  "summary": "Chris Bumstead performs a high-volume back workout followed by hyperextensions and seated calf raises under the guidance of coach Hany Rambod. The session emphasizes strict form, time under tension, and cultivating a strong mind-muscle connection.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Neutral-Grip Lat Pulldown",
+      "startTime": "02:44",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Arch your back more",
+        "Hold the contraction at the bottom",
+        "Don't lean back too much",
+        "Drive the elbows down"
+      ],
+      "quote": {
+        "time": "02:46",
+        "text": "Start with some pulldowns, really work on the contractions, really, really good mind-muscle connection."
+      }
+    },
+    {
+      "name": "Pull-Up",
+      "startTime": "07:44",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Cross your ankles and bend your knees",
+        "Arch your upper back",
+        "Straighten legs when you need a spot"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Underhand Barbell Row",
+      "startTime": "11:13",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Slow down and control the descent",
+        "Keep your back arched",
+        "Pull your elbows back and in toward your body",
+        "Squeeze the lower lats"
+      ],
+      "quote": {
+        "time": "11:03",
+        "text": "Start getting into that reverse grip, that stuff that we were working on last year for thickening up that back."
+      }
+    },
+    {
+      "name": "Chest-Supported Dumbbell Row",
+      "startTime": "17:04",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Pause and hold at the top",
+        "Get a full stretch at the bottom",
+        "Keep the core tight"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Machine High Row",
+      "startTime": "20:39",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain tension all the way through",
+        "Arch your back at the peak contraction",
+        "Slightly supinate the wrists for a tighter squeeze"
+      ],
+      "quote": {
+        "time": "20:50",
+        "text": "Keep that tension all the way through."
+      }
+    },
+    {
+      "name": "Cable Straight-Arm Pulldown",
+      "startTime": "22:49",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Get a deep stretch at the top",
+        "Arch your back slightly as you ascend",
+        "Keep your core tight and pull through the lats"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Hyperextension",
+      "startTime": "27:37",
+      "sets": 3,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Hinge at the hips",
+        "Contract the lower back and glutes"
+      ],
+      "quote": {
+        "time": "27:14",
+        "text": "Do about three sets of hypers, pump up the hypers, finish that off."
+      }
+    },
+    {
+      "name": "Seated Calf Raise",
+      "startTime": "28:46",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Stretch the heel all the way down",
+        "Drive up through the balls of the feet"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Prioritize perfect form before increasing intensity or weight.",
+    "Focus on time under tension and mind-muscle connection rather than throwing heavy weights around.",
+    "Adjust grip angles and slight wrist supination to maximize lat activation.",
+    "Avoid excessive backward lean during pulldowns to keep the tension on the target back muscles."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:57:11.221Z"
+  }
+}

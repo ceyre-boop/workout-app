@@ -1,0 +1,102 @@
+{
+  "videoId": "lIXIwgv3l6o",
+  "coachId": "cbum",
+  "day": "Legs",
+  "title": "Classic Bodybuilding Leg Day",
+  "author": "Chris Bumstead",
+  "speaker": null,
+  "summary": "This old-school bodybuilding leg session focuses on effort and volume across machine and free-weight movements. It begins with pre-exhaustion before moving into heavy compound squats, posterior chain work, and high-volume pressing.",
+  "warmup": [
+    "Lying hamstring curls for pre-exhaustion",
+    "Leg extensions for pre-exhaustion"
+  ],
+  "exercises": [
+    {
+      "name": "Lying Leg Curl",
+      "startTime": "03:40",
+      "sets": 2,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "03:26",
+        "text": "I'm going to do two working sets, and that's it on things. I'm going to do back and forth between lying hamstring curl"
+      }
+    },
+    {
+      "name": "Plate-Loaded Leg Extension",
+      "startTime": "04:07",
+      "sets": 2,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "03:31",
+        "text": "between lying hamstring curl and plate-loaded quad extension. Two sets, go hard, move on."
+      }
+    },
+    {
+      "name": "Front Squat",
+      "startTime": "07:22",
+      "sets": null,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "05:07",
+        "text": "Compound movement today, we're going to do some front squats."
+      }
+    },
+    {
+      "name": "Glute-Ham Raise",
+      "startTime": "09:34",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "09:03",
+        "text": "Next thing I'm doing the glute ham raise, Nordic curl, I don't even know what these are really called, I think technically GHR."
+      }
+    },
+    {
+      "name": "Leg Press",
+      "startTime": "10:10",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "09:24",
+        "text": "And I'm going to do some heavy volume leg press and some lunges to end it."
+      }
+    },
+    {
+      "name": "Seated Calf Raise",
+      "startTime": "13:40",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": {
+        "time": "13:34",
+        "text": "If it's a classic old school bodybuilding leg day, can't skip calves."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Switching up exercise stimulus allows you to provoke growth and adaptation without needing extreme weight.",
+    "Doing things you find uncomfortable or difficult creates personal and physical growth.",
+    "Discipline and consistency built through challenging gym workouts transfer directly to everyday life."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:56:26.076Z"
+  }
+}

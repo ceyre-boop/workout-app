@@ -1,0 +1,138 @@
+{
+  "videoId": "0rh5HCNU_Iw",
+  "coachId": "chris-heria",
+  "day": "Legs",
+  "title": "Best Home Calisthenics Leg Workout (No Weights)",
+  "author": "CHRIS HERIA",
+  "speaker": "Chris Heria",
+  "summary": "This bodyweight leg workout targets the quadriceps, hamstrings, and glutes using three core principles: unilateral isolation, plyometrics, and explosive concentric movement paired with controlled eccentric negatives. It alternates between single-leg strength exercises and explosive bilateral movements performed for time.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Assisted Pistol Squats",
+      "startTime": "02:29",
+      "sets": null,
+      "reps": "20 seconds each leg",
+      "restSeconds": 20,
+      "tempo": null,
+      "cues": [
+        "Focus on the negative on the way down as well as the concentric on the way up",
+        "Use an elevated surface behind you or a wall for balance and assistance",
+        "Maintain perfect form and control throughout each rep"
+      ],
+      "quote": {
+        "time": "03:21",
+        "text": "Remember, you want to focus on the negative as well as the concentric."
+      }
+    },
+    {
+      "name": "Back And Forth Jump Squats",
+      "startTime": "04:12",
+      "sets": null,
+      "reps": "40 seconds",
+      "restSeconds": 20,
+      "tempo": null,
+      "cues": [
+        "Explode up into each jump",
+        "Control the landing as you descend back into the squat",
+        "Keep arms still to eliminate momentum"
+      ],
+      "quote": {
+        "time": "04:15",
+        "text": "With plyometric exercises we want to explode, but we also want to control the landing."
+      }
+    },
+    {
+      "name": "Bulgarian Split Squats",
+      "startTime": "05:10",
+      "sets": null,
+      "reps": "20 seconds each leg",
+      "restSeconds": 20,
+      "tempo": null,
+      "cues": [
+        "Elevate your back foot on a bench, couch, or chair",
+        "Control the eccentric descent under muscular tension",
+        "Drive upward through the front leg"
+      ],
+      "quote": {
+        "time": "05:07",
+        "text": "Now we're gonna go back into another isolated leg exercise, we're gonna be going for Bulgarian split squats."
+      }
+    },
+    {
+      "name": "Side To Side Jump Squats",
+      "startTime": "06:24",
+      "sets": null,
+      "reps": "40 seconds",
+      "restSeconds": 20,
+      "tempo": null,
+      "cues": [
+        "Get down into a squat position",
+        "Explode laterally to the side and control the landing on the way down",
+        "Avoid swinging the arms to reduce momentum"
+      ],
+      "quote": {
+        "time": "06:43",
+        "text": "I'm not trying to move my arms, so I can really decrease the amount of momentum that I'm using."
+      }
+    },
+    {
+      "name": "Single Leg Deadlift",
+      "startTime": "07:26",
+      "sets": null,
+      "reps": "20 seconds each leg",
+      "restSeconds": 20,
+      "tempo": null,
+      "cues": [
+        "Plant one foot firmly into the ground and center your balance",
+        "Hinge forward at the hips while kicking the opposite leg straight back",
+        "Keep your torso flat and control the descent"
+      ],
+      "quote": {
+        "time": "07:27",
+        "text": "You're gonna go ahead, plant one leg down on the ground, center your balance, and control the way down."
+      }
+    },
+    {
+      "name": "Explosive Switching Lunges",
+      "startTime": "08:30",
+      "sets": null,
+      "reps": "40 seconds",
+      "restSeconds": 20,
+      "tempo": null,
+      "cues": [
+        "Drop into a lunge and explode up into the air",
+        "Switch your legs mid-air and land softly into the next lunge",
+        "Maintain control through each eccentric landing"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Alternating Single Leg Wall Sit",
+      "startTime": "09:27",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Sit against a flat wall with thighs parallel to the ground",
+        "Extend one leg straight out in front and hold for 5 seconds",
+        "Switch legs every 5 seconds until time expires"
+      ],
+      "quote": {
+        "time": "09:30",
+        "text": "Going for 5 seconds each leg, totaling 40 seconds. So you're gonna have to go ahead, find a wall, take a seated position."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Increase overload without weights by utilizing unilateral isolation, plyometrics, and slow eccentric negatives.",
+    "Do not bounce out of the bottom of reps like a spring; control the descent to recruit maximum muscle fibers.",
+    "Train each exercise for time rather than rep count to prioritize quality of execution.",
+    "Complete at least 3 rounds of this full circuit with no more than a 5-minute rest between rounds."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:59:27.791Z"
+  }
+}

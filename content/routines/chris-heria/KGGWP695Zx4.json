@@ -1,0 +1,76 @@
+{
+  "videoId": "KGGWP695Zx4",
+  "coachId": "chris-heria",
+  "day": "Skill: Muscle-Up",
+  "title": "HOW TO MUSCLE UP WITH 3 EASY EXERCISES",
+  "author": "CHRIS HERIA",
+  "speaker": "Chris Heria",
+  "summary": "This tutorial breaks down three foundational calisthenics exercises designed to build the upper body strength and technique needed to perform a strict muscle up.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Negative Muscle Ups",
+      "startTime": "01:46",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Start at the top of the bar with arms locked out and lean slightly forward",
+        "Keep elbows tucked in close to the body as you descend",
+        "Lean back once low to transition smoothly into the hang",
+        "Lower down in a slow, controlled negative without chicken-winging"
+      ],
+      "quote": {
+        "time": "02:16",
+        "text": "If you're trying to build the strength up to do an exercise, you should always focus on the negative portion of that exercise."
+      }
+    },
+    {
+      "name": "Jumping Muscle Ups",
+      "startTime": "04:06",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Place hands shoulder-width apart slightly behind the bar",
+        "Jump and pull in a C-shaped arc around the bar",
+        "Keep elbows tucked in tight through the transition",
+        "Lean your upper body forward over the bar at lockout"
+      ],
+      "quote": {
+        "time": "04:44",
+        "text": "You want to make a conscious effort to jump less and pull more over time."
+      }
+    },
+    {
+      "name": "Bent Arm Lat Pull Downs",
+      "startTime": "06:42",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use forward momentum and let feet dip down",
+        "Raise legs into a 90-degree L-sit as you swing back",
+        "Engage your lats to pull down and propel yourself away from the bar",
+        "Reset legs at the back of the swing to keep continuous rhythm"
+      ],
+      "quote": {
+        "time": "08:06",
+        "text": "Combining both of them is just going to give you an explosive pull and have you shoot right up over the bar."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Focusing on the negative phase builds strength with loads you cannot yet lift concentrically.",
+    "Avoid chicken-winging by ensuring both elbows transition over the bar at the exact same time.",
+    "A muscle up follows a curved C-motion rather than a straight vertical pull.",
+    "Add a weighted vest once basic bodyweight progressions become easy to build explosive power."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:59:47.002Z"
+  }
+}

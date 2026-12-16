@@ -1,0 +1,54 @@
+{
+  "videoId": "ynbS3UZT2O8",
+  "coachId": "cbum",
+  "day": "Chest",
+  "title": "This Chest Workout Won Me 6 Olympias",
+  "author": "Chris Bumstead",
+  "speaker": "Chris Bumstead",
+  "summary": "This chest and triceps session focuses on upper-body hypertrophy and strength. It combines heavy compound dumbbell pressing with high-volume machine chest pressing and tricep isolation work.",
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Incline Dumbbell Press",
+      "startTime": "00:14",
+      "sets": 4,
+      "reps": "8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep shoulder blades locked back",
+        "Consider alternating with a neutral grip to allow muscle recovery and reduce injury risk"
+      ],
+      "quote": {
+        "time": "00:20",
+        "text": "First exercise is going to be incline dumbbell press. This was probably the biggest staple chest movement that I did."
+      }
+    },
+    {
+      "name": "Plate Loaded Chest Press",
+      "startTime": "02:14",
+      "sets": 10,
+      "reps": "10",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [
+        "Choose a weight where set one is around 12 reps to failure and the final set is around 8 reps",
+        "Aim to keep weight consistent across all 10 sets"
+      ],
+      "quote": {
+        "time": "03:12",
+        "text": "This is flat chest press, 10 sets of 10. That's 100 reps of chest press here."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Start workouts with a heavy compound movement while the body is strongest and freshest.",
+    "Structure training phases to emphasize weak points without overstressing the same energy systems consecutively.",
+    "Track weights and reps to measure progress and identify when recovery or a refeed day is needed.",
+    "Incorporate structural balance and posture exercises like face pulls into pressing sessions to prevent injuries."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:57:06.688Z"
+  }
+}

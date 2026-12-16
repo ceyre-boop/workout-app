@@ -1,0 +1,14 @@
+# Render Blueprint: OFFSEASON is a static export (next build -> out/).
+# Free static site, always on, no server code, no secrets.
+services:
+  - type: web
+    name: offseason
+    runtime: static
+    branch: main
+    buildCommand: bun install --frozen-lockfile && bun run build
+    staticPublishPath: ./out
+    autoDeployTrigger: commit
+    headers:
+      - path: /sw.js
+        name: Cache-Control
+        value: no-cache

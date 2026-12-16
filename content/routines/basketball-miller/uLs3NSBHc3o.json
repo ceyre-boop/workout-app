@@ -1,0 +1,91 @@
+{
+  "videoId": "uLs3NSBHc3o",
+  "coachId": "basketball-miller",
+  "day": "Lower Body",
+  "title": "Ultimate Lower Body Strength Workout for Basketball",
+  "author": "Garage Strength",
+  "speaker": null,
+  "summary": "This video outlines an ultimate lower body workout routine tailored for basketball players, focusing on power development, unilateral strength, and posterior chain strength.",
+  "warmup": [
+    "PVC pipe walks (10-15m)",
+    "Banded split squat to hip lock (2-3 sets)",
+    "Trunk rotation w/ hop (2-3 sets)",
+    "Skater squat (2-3 sets)"
+  ],
+  "exercises": [
+    {
+      "name": "2 Box Power Snatch",
+      "startTime": "05:04",
+      "sets": 4,
+      "reps": "2x4, 2x2",
+      "restSeconds": 120,
+      "tempo": null,
+      "cues": [
+        "Move weight fast",
+        "Maintain trunk control",
+        "Use a shorter range of motion for greater impulse expression"
+      ],
+      "quote": {
+        "time": "06:37",
+        "text": "Move it fast, move weight fast. That's going to help with that trunk control. It's also going to help you react quicker."
+      }
+    },
+    {
+      "name": "Single Leg Squat",
+      "startTime": "09:28",
+      "sets": 5,
+      "reps": "4-5 each leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain trunk control",
+        "Light up posterior chain"
+      ],
+      "quote": {
+        "time": "09:56",
+        "text": "This exercise is the premier leg strengthening movement for basketball players."
+      }
+    },
+    {
+      "name": "Dumbbell Single Leg RDL",
+      "startTime": "11:58",
+      "sets": 5,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Good eccentric control",
+        "Keep hips stable and leg extended behind"
+      ],
+      "quote": {
+        "time": "12:19",
+        "text": "We typically super set these together."
+      }
+    },
+    {
+      "name": "Reverse Hyper",
+      "startTime": "15:13",
+      "sets": 3,
+      "reps": "17",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Push through belly button",
+        "Lengthen then arch through the movement"
+      ],
+      "quote": {
+        "time": "15:13",
+        "text": "I like to have the cue of pushing through your belly button here as much as possible."
+      }
+    }
+  ],
+  "coachNotes": [
+    "A 3-day split structure works well: Day 1 lower body strength, Day 2 upper body strength, Day 3 assessment.",
+    "Taller basketball athletes benefit greatly from non-running endurance training like the rower or assault bike.",
+    "Squat on Command can serve as an effective in-season exercise replacement for max explosive strength."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T19:01:05.095Z"
+  }
+}

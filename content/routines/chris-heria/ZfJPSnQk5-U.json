@@ -1,0 +1,127 @@
+{
+  "videoId": "ZfJPSnQk5-U",
+  "coachId": "chris-heria",
+  "day": "Pull / Back",
+  "title": "How I Workout Back (Chris Heria)",
+  "author": "CHRIS HERIA",
+  "speaker": "Chris Heria",
+  "summary": "This back-focused workout combines calisthenics and weighted resistance training, beginning with an antagonist chest activation before moving into explosive pull-ups, deadlifts, weighted pulls, rows, and front lever raises.",
+  "warmup": [
+    "Jump rope for 9 to 10 minutes"
+  ],
+  "exercises": [
+    {
+      "name": "Explosive Push Ups",
+      "startTime": "00:50",
+      "sets": 3,
+      "reps": "25",
+      "restSeconds": 30,
+      "tempo": null,
+      "cues": [
+        "Engage and warm up antagonist chest muscles before pulling",
+        "Push explosively off the ground with maximum power",
+        "Keep the core tight and maintain solid plank alignment"
+      ],
+      "quote": {
+        "time": "00:51",
+        "text": "I'm going to be starting it off with explosive push-ups. Let's go for 25."
+      }
+    },
+    {
+      "name": "L-Sit High Pullups",
+      "startTime": "02:08",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": 30,
+      "tempo": null,
+      "cues": [
+        "Start from a seated dead hang position to eliminate momentum",
+        "Explode and pull up as high as possible toward the lap",
+        "Control the descent back to the floor"
+      ],
+      "quote": {
+        "time": "02:07",
+        "text": "L-sit high pull-ups. Let's go for 10."
+      }
+    },
+    {
+      "name": "Deadlifts",
+      "startTime": "04:19",
+      "sets": 3,
+      "reps": "15, 10, 5",
+      "restSeconds": 30,
+      "tempo": null,
+      "cues": [
+        "Start with lighter weight and higher reps, then increase weight each set",
+        "Choose a weight that challenges you while allowing complete reps",
+        "Drive through the floor and lock out hips at the top"
+      ],
+      "quote": {
+        "time": "04:37",
+        "text": "So today, I'm actually going to be doing a quick set of 15, 10, and 5."
+      }
+    },
+    {
+      "name": "Weighted Pull Ups",
+      "startTime": "06:53",
+      "sets": 3,
+      "reps": "15, 10, 5",
+      "restSeconds": 30,
+      "tempo": null,
+      "cues": [
+        "Increase external load across sets as repetitions decrease",
+        "Pull the chin completely over the bar with control",
+        "Avoid swinging or kicking to maintain strict form"
+      ],
+      "quote": {
+        "time": "07:01",
+        "text": "The first set, we're going to go for 15, then we're going to put up the weight, go for 10... and go for five."
+      }
+    },
+    {
+      "name": "Bent Over Rows",
+      "startTime": "09:04",
+      "sets": 3,
+      "reps": null,
+      "restSeconds": 30,
+      "tempo": null,
+      "cues": [
+        "Brace back against a wall to eliminate momentum and body sway",
+        "Emphasize pulling with the back muscles rather than arms",
+        "Keep the torso hinged forward steadily"
+      ],
+      "quote": {
+        "time": "09:05",
+        "text": "Bent over rows, and I'm going to do these three sets with the same weight because I am feeling a bit fatigued."
+      }
+    },
+    {
+      "name": "Front Lever Raises",
+      "startTime": "09:45",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": 30,
+      "tempo": null,
+      "cues": [
+        "Keep arms locked and engage the lats fully",
+        "Raise the body straight into horizontal lever position",
+        "Control both the upward pull and the lowering phase"
+      ],
+      "quote": {
+        "time": "10:04",
+        "text": "So I'm going to get right into these front lever raises. Let's go for 10."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Train antagonist muscles first to warm up supporting muscle groups and prevent injury.",
+    "Master your own bodyweight before applying external weights.",
+    "Starting pulling movements from a dead stop on the floor removes swinging and builds pure explosive power.",
+    "Rest about 30 seconds between exercises to recover without letting the heart rate drop too low.",
+    "Switch up routines and structures periodically to avoid hitting training plateaus."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-16T18:59:18.825Z"
+  }
+}

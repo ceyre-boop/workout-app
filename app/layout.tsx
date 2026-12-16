@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Barlow_Condensed, Inter, Sacramento } from "next/font/google";
-import { ThemeProvider } from "@/components/theme-provider";
+import { Barlow_Condensed, Inter } from "next/font/google";
 import { OfflineIndicator } from "@/components/offline-indicator";
 import { ServiceWorkerRegister } from "@/components/service-worker-register";
 import { BRAND } from "@/lib/brand";
@@ -20,13 +19,6 @@ const inter = Inter({
   display: "swap",
 });
 
-const sacramento = Sacramento({
-  variable: "--font-sacramento",
-  subsets: ["latin"],
-  weight: "400",
-  display: "swap",
-});
-
 export const metadata: Metadata = {
   title: `${BRAND.name} — ${BRAND.tagline}`,
   description: BRAND.description,
@@ -43,10 +35,7 @@ export const viewport: Viewport = {
   initialScale: 1,
   maximumScale: 1,
   viewportFit: "cover",
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f6f2" },
-    { media: "(prefers-color-scheme: dark)", color: "#1a1a1a" },
-  ],
+  themeColor: "#000000",
 };
 
 export default function RootLayout({
@@ -55,18 +44,11 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      suppressHydrationWarning
-      className={`${barlowCondensed.variable} ${inter.variable} ${sacramento.variable} h-full antialiased`}
+      className={`${barlowCondensed.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-bg text-text">
-        <ThemeProvider
-          attribute="data-theme"
-          defaultTheme="system"
-          enableSystem
-        >
-          <OfflineIndicator />
-          {children}
-        </ThemeProvider>
+        <OfflineIndicator />
+        {children}
         <ServiceWorkerRegister />
       </body>
     </html>
