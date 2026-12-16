@@ -41,7 +41,9 @@ export function LogList() {
       {entries.map((e) => (
         <article key={e.sessionId} className="rounded-app border border-border bg-surface p-4">
           <div className="flex items-baseline justify-between gap-2">
-            <Link href={`/day/${e.videoId}/`} className="font-display text-2xl font-bold uppercase leading-none">
+            <Link
+              href={e.videoId.startsWith("train-") ? `/train/${e.videoId.slice(6)}/` : `/day/${e.videoId}/`}
+              className="font-display text-2xl font-bold uppercase leading-none">
               {e.day}
             </Link>
             <span className="font-body shrink-0 text-[11px] uppercase tracking-wide text-text-muted">

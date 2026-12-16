@@ -45,6 +45,11 @@ to its creator.
 - `lib/content.ts`: build-time loader for `content/routines` (server only).
 - `app/(main)/page.tsx` home grid → `coach/[id]` → `day/[id]` (videoId).
 - `app/player/[videoId]` + `components/player/*`: the workout player.
+- `lib/basics.ts` + `components/train/*` + `app/(main)/train`, `app/player/train/[dayId]`:
+  "Train", OFFSEASON's own days (not from a coach). Maxes (best set weight ×
+  reps) live in localStorage; Epley e1RM × 0.9 = training max; every set's
+  weight is a % of it, rounded to 5 lb / 2.5 kg. History id is `train-<day>`.
+  Warm-up is the lifter's own (we only remind); the day ends with "go walk".
 - `lib/data/offline-store.ts`: set logs + finished-workout history in
   IndexedDB (on the phone only, no account). `/log` shows history.
 - Thumbnails are YouTube's `hqdefault.jpg` (4:3 with letterbox bars,

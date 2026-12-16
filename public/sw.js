@@ -1,8 +1,8 @@
 // Minimal app-shell cache: offline reopen of a previously-visited route works.
 // Not a full offline-data strategy — set logging durability is handled by
 // IndexedDB in lib/data, independent of this cache.
-const CACHE = "offseason-shell-v1";
-const SHELL_URLS = ["/", "/log/"];
+const CACHE = "offseason-shell-v2";
+const SHELL_URLS = ["/", "/train/", "/log/"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

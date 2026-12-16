@@ -18,11 +18,13 @@ export interface SetRowValue {
  */
 export function SetRow({
   value,
+  hint = null,
   onChange,
   onComplete,
   onSkip,
 }: {
   value: SetRowValue;
+  hint?: string | null;
   onChange: (next: SetRowValue) => void;
   onComplete: () => void;
   onSkip: () => void;
@@ -32,7 +34,7 @@ export function SetRow({
   return (
     <div
       className={cn(
-        "flex items-center gap-3 rounded-app border p-3",
+        "flex flex-wrap items-center gap-3 rounded-app border p-3",
         value.completed
           ? "border-success/40 bg-success/5"
           : value.skipped
@@ -40,6 +42,16 @@ export function SetRow({
             : "border-border bg-surface",
       )}
     >
+      {hint && (
+        <p
+          className={cn(
+            "font-body basis-full text-[10px] font-semibold uppercase tracking-[0.15em]",
+            hint.startsWith("Max effort") ? "text-primary" : "text-text-muted",
+          )}
+        >
+          {hint}
+        </p>
+      )}
       <span className="font-display w-6 shrink-0 text-center text-lg text-text-muted">
         {value.setIndex}
       </span>

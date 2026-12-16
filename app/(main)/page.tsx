@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ChevronRight } from "lucide-react";
 import { Thumb } from "@/components/content/thumb";
 import { BRAND } from "@/lib/brand";
 import { DISCIPLINE_LABEL, GROUPS, getCoaches } from "@/lib/content";
@@ -17,6 +18,20 @@ export default function CoachesPage() {
           Pick a coach. Get his routine and what he says about every lift.
         </p>
       </header>
+
+      <Link
+        href="/train/"
+        className="flex items-center justify-between gap-4 rounded-app border border-primary/60 bg-surface p-4"
+      >
+        <div>
+          <p className="font-body text-[10px] font-semibold uppercase tracking-[0.18em] text-primary-soft">
+            No coach today?
+          </p>
+          <p className="font-display text-2xl font-bold uppercase leading-none">Train with your numbers</p>
+          <p className="font-body mt-1 text-xs text-text-muted">Leg, chest, back, shoulders, arms, core. Weights from your maxes.</p>
+        </div>
+        <ChevronRight size={22} className="shrink-0 text-primary" aria-hidden />
+      </Link>
 
       {GROUPS.map((group) => {
         const list = coaches.filter((c) => group.disciplines.includes(c.discipline));

@@ -5,11 +5,13 @@ import { formatDuration } from "@/lib/utils";
 export function PlayerComplete({
   title,
   coachName,
+  after,
   durationSeconds,
   setsCompleted,
 }: {
   title: string;
   coachName: string;
+  after?: string;
   durationSeconds: number;
   setsCompleted: number;
 }) {
@@ -21,6 +23,9 @@ export function PlayerComplete({
         <h1 className="font-display text-2xl uppercase tracking-tight">{title}</h1>
         <p className="font-body mt-1 text-sm text-text-muted">{coachName}&apos;s routine · saved to your log</p>
       </div>
+      {after && (
+        <p className="font-display max-w-xs text-2xl font-bold uppercase leading-tight text-primary-soft">{after}</p>
+      )}
 
       <div className="grid w-full max-w-xs grid-cols-2 gap-3">
         <div className="rounded-app border border-border bg-surface p-3">

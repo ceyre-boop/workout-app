@@ -10,7 +10,9 @@ export function PlayerReview({ day, onStart }: { day: PlayerDay; onStart: () => 
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-surface-2">
-        <img src={day.thumbUrl} alt="" className="absolute inset-0 h-full w-full scale-[1.34] object-cover grayscale-[35%]" />
+        {day.thumbUrl && (
+          <img src={day.thumbUrl} alt="" className="absolute inset-0 h-full w-full scale-[1.34] object-cover grayscale-[35%]" />
+        )}
         <div className="absolute inset-0 scrim" />
         <Link
           href={day.backHref}
@@ -30,6 +32,9 @@ export function PlayerReview({ day, onStart }: { day: PlayerDay; onStart: () => 
       </div>
 
       <div className="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto px-5 py-5">
+        {day.before && (
+          <p className="font-body rounded-app border border-primary/50 bg-surface p-3 text-sm leading-snug">{day.before}</p>
+        )}
         <p className="font-body text-xs font-semibold uppercase tracking-[0.15em] text-text-muted">
           {day.exercises.length} exercises
         </p>
@@ -38,7 +43,10 @@ export function PlayerReview({ day, onStart }: { day: PlayerDay; onStart: () => 
             <span className="font-display w-6 text-center text-lg text-primary">{i + 1}</span>
             <div className="flex-1">
               <p className="font-body text-sm font-medium text-text">{m.name}</p>
-              <p className="font-body text-xs uppercase tracking-wide text-text-muted">{prescription(m)}</p>
+              <p className="font-body text-xs uppercase tracking-wide text-text-muted">
+                {prescription(m)}
+                {m.loadLabel ? ` · ${m.loadLabel}` : ""}
+              </p>
             </div>
           </div>
         ))}

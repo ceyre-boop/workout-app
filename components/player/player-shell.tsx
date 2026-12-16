@@ -25,15 +25,26 @@ import { PlayerComplete } from "./player-complete";
 import { RestTimer } from "./rest-timer";
 import { SetRow, type SetRowValue } from "./set-row";
 
-export type PlayerMove = Move & { key: string; watchUrl: string | null; quoteUrl: string | null };
+export type PlayerMove = Move & {
+  key: string;
+  watchUrl: string | null;
+  quoteUrl: string | null;
+  /** OFFSEASON's own programs: a weight/reps to prefill and a hint per set. */
+  targets?: { weight: string; reps: string; hint: string | null }[];
+  /** Shown under the prescription instead of the tempo (e.g. "185–225 lb"). */
+  loadLabel?: string;
+};
 
 export type PlayerDay = {
   videoId: string;
   coachName: string;
   day: string;
-  thumbUrl: string;
+  thumbUrl: string | null;
   backHref: string;
   exercises: PlayerMove[];
+  /** Shown on the start screen / the done screen. */
+  before?: string;
+  after?: string;
 };
 
 // When the video doesn't give a number, the player still needs rows and a
@@ -42,11 +53,11 @@ export type PlayerDay = {
 const DEFAULT_SETS = 3;
 const DEFAULT_REST = 90;
 
-function initialSets(sets: number): SetRowValue[] {
+function initialSets(sets: number, targets?: PlayerMove["targets"]): SetRowValue[] {
   return Array.from({ length: sets }, (_, i) => ({
     setIndex: i + 1,
-    weight: "",
-    reps: "",
+    weight: targets?.[i]?.weight ?? "",
+    reps: targets?.[i]?.reps ?? "",
     completed: false,
     skipped: false,
   }));
@@ -75,7 +86,7 @@ export function PlayerShell({ day }: { day: PlayerDay }) {
   const [resting, setResting] = useState<string | null>(null);
   const [history, setHistory] = useState<HistoryEntry[]>([]);
   const [setsByExercise, setSetsByExercise] = useState<Record<string, SetRowValue[]>>(() =>
-    Object.fromEntries(moves.map((m) => [m.key, initialSets(m.sets ?? DEFAULT_SETS)])),
+    Object.fromEntries(moves.map((m) => [m.key, initialSets(m.sets ?? DEFAULT_SETS, m.targets)])),
   );
 
   useEffect(() => {
@@ -129,6 +140,7 @@ export function PlayerShell({ day }: { day: PlayerDay }) {
       <PlayerComplete
         title={day.day}
         coachName={day.coachName}
+        after={day.after}
         durationSeconds={((completedAt ?? startedAt) - startedAt) / 1000}
         setsCompleted={totalLoggedSets}
       />
@@ -262,6 +274,11 @@ export function PlayerShell({ day }: { day: PlayerDay }) {
                 {prescription(move)}
                 {move.tempo ? ` · tempo ${move.tempo}` : ""}
               </p>
+              {move.loadLabel && (
+                <p className="font-display mt-1 text-xl font-bold uppercase leading-none text-primary-soft">
+                  {move.loadLabel}
+                </p>
+              )}
               {(move.sets == null || move.restSeconds == null) && (
                 <p className="font-body mt-1 text-[11px] text-text-muted">
                   {move.sets == null ? `${DEFAULT_SETS} rows shown` : ""}
@@ -340,6 +357,7 @@ export function PlayerShell({ day }: { day: PlayerDay }) {
               <SetRow
                 key={s.setIndex}
                 value={s}
+                hint={move.targets?.[s.setIndex - 1]?.hint ?? null}
                 onChange={(next) => updateSet(move.key, s.setIndex, next)}
                 onComplete={() => completeSet(move.key, s)}
                 onSkip={() => skipSet(move.key, s)}

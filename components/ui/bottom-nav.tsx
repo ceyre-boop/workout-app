@@ -2,11 +2,12 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Dumbbell, History } from "lucide-react";
+import { Dumbbell, Flame, History } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const TABS = [
   { href: "/", label: "Coaches", icon: Dumbbell },
+  { href: "/train", label: "Train", icon: Flame },
   { href: "/log", label: "Log", icon: History },
 ] as const;
 
@@ -21,7 +22,9 @@ export function BottomNav() {
       <ul className="mx-auto flex max-w-lg items-stretch justify-between px-2">
         {TABS.map(({ href, label, icon: Icon }) => {
           const active =
-            href === "/" ? !pathname.startsWith("/log") : pathname.startsWith(href);
+            href === "/"
+              ? !pathname.startsWith("/log") && !pathname.startsWith("/train")
+              : pathname.startsWith(href);
           return (
             <li key={href} className="flex-1">
               <Link
