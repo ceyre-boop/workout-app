@@ -334,7 +334,7 @@ export const TRAIN_DAYS: TrainDayDef[] = [
   {
     id: "core",
     name: "Abs & Core",
-    focus: "Abs, carries, conditioning",
+    focus: "Abs + core",
     moves: [
       {
         name: "Hanging Leg Raise",
@@ -393,7 +393,7 @@ export const TRAIN_DAYS: TrainDayDef[] = [
   {
     id: "full",
     name: "Full Body",
-    focus: "Squat, bench, row",
+    focus: "Whole body",
     moves: [
       {
         name: "Back Squat",
