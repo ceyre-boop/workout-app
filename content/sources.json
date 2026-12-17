@@ -249,6 +249,445 @@
           "day": "Shock & Awe Wk1 Workout 1"
         }
       ]
+    },
+    {
+      "id": "jeff-nippard",
+      "name": "Jeff Nippard",
+      "discipline": "bodybuilding",
+      "channelUrl": "https://www.youtube.com/@JeffNippard",
+      "channelName": "Jeff Nippard",
+      "match": [
+        "jeff",
+        "nippard"
+      ],
+      "videos": [
+        {
+          "id": "b6ouj88iBZs",
+          "title": "The Perfect Push Workout (According To Science)",
+          "author": "Jeff Nippard",
+          "day": "Push"
+        },
+        {
+          "id": "DXL18E7QRbk",
+          "title": "The Perfect Pull Workout (According To Science)",
+          "author": "Jeff Nippard",
+          "day": "Pull"
+        },
+        {
+          "id": "8zWDuWKdBZU",
+          "title": "The Perfect Leg Day (According To Science)",
+          "author": "Jeff Nippard",
+          "day": "Legs"
+        },
+        {
+          "id": "nxisr1AalNc",
+          "title": "The Most Effective FULL BODY Workout For Muscle Growth",
+          "author": "Jeff Nippard",
+          "day": "Full Body"
+        },
+        {
+          "id": "928aRhhPP8I",
+          "title": "The Upper Body Workout I Followed For My 1 Year Transformation",
+          "author": "Jeff Nippard",
+          "day": "Upper Body"
+        }
+      ]
+    },
+    {
+      "id": "athlean-x",
+      "name": "Jeff Cavaliere",
+      "discipline": "bodybuilding",
+      "channelUrl": "https://www.youtube.com/@athleanx",
+      "channelName": "ATHLEAN-X™",
+      "match": [
+        "jeff",
+        "cavaliere"
+      ],
+      "videos": [
+        {
+          "id": "HE45jVN7XKM",
+          "title": "The PERFECT Push Workout (PUSH | PULL | LEGS)",
+          "author": "ATHLEAN-X™",
+          "day": "Push"
+        },
+        {
+          "id": "IOl42YpK_Es",
+          "title": "The PERFECT Pull Workout (PUSH | PULL | LEGS)",
+          "author": "ATHLEAN-X™",
+          "day": "Pull"
+        },
+        {
+          "id": "X6H4l9R3DnY",
+          "title": "The PERFECT Legs Workout (PUSH | PULL | LEGS)",
+          "author": "ATHLEAN-X™",
+          "day": "Legs"
+        },
+        {
+          "id": "Ag7Dui9Plys",
+          "title": "The Most EFFECTIVE Total Body Workout (HIT EVERY MUSCLE)",
+          "author": "ATHLEAN-X™",
+          "day": "Full Body"
+        },
+        {
+          "id": "zD266B2jk0s",
+          "title": "The PERFECT Chest Workout (2025 EDITION)",
+          "author": "ATHLEAN-X™",
+          "day": "Chest"
+        }
+      ]
+    },
+    {
+      "id": "jay-cutler",
+      "name": "Jay Cutler",
+      "discipline": "bodybuilding",
+      "channelUrl": "https://www.youtube.com/@JayCutlerTV",
+      "channelName": "JayCutlerTV",
+      "match": [
+        "jay",
+        "cutler"
+      ],
+      "videos": [
+        {
+          "id": "qu_6_oPQHYE",
+          "title": "FULL CHEST WORKOUT | JAY CUTLER",
+          "author": "JayCutlerTV",
+          "day": "Chest"
+        },
+        {
+          "id": "VMYH9JNDTDQ",
+          "title": "HOW TO BUILD MASSIVE SHOULDERS | JAY CUTLER",
+          "author": "JayCutlerTV",
+          "day": "Shoulders"
+        },
+        {
+          "id": "yE0_AK2zSqM",
+          "title": "JAY’S LEG DAY | FULL ROUTINE",
+          "author": "JayCutlerTV",
+          "day": "Legs"
+        },
+        {
+          "id": "CByaOTyxrAo",
+          "title": "INSIDE JAY CUTLER'S BACK DAY – EXCLUSIVE GYM SESSION",
+          "author": "JayCutlerTV",
+          "day": "Back"
+        }
+      ]
+    },
+    {
+      "id": "alan-thrall",
+      "name": "Alan Thrall",
+      "discipline": "powerlifting",
+      "channelUrl": "https://www.youtube.com/@AlanThrall",
+      "channelName": "Alan Thrall (Untamed Strength)",
+      "match": [
+        "alan",
+        "thrall"
+      ],
+      "videos": [
+        {
+          "id": "KaJ8eZj0QW4",
+          "title": "Bench Press Workout At SUPERTRAINING GYM",
+          "author": "Alan Thrall (Untamed Strength)",
+          "day": "Bench"
+        },
+        {
+          "id": "lH9SAm1FkP8",
+          "title": "Overhead Press Day - Alan Thrall Training VLOG",
+          "author": "Alan Thrall (Untamed Strength)",
+          "day": "Overhead Press"
+        },
+        {
+          "id": "qC2RtelYpds",
+          "title": "THE ULTIMATE DEADLIFT / BACK WORKOUT - Alan Thrall Training VLOG",
+          "author": "Alan Thrall (Untamed Strength)",
+          "day": "Deadlift + Back"
+        }
+      ]
+    },
+    {
+      "id": "fitnessfaqs",
+      "name": "FitnessFAQs",
+      "discipline": "calisthenics",
+      "channelUrl": "https://www.youtube.com/@FitnessFAQs",
+      "channelName": "FitnessFAQs",
+      "match": [
+        "fitnessfaqs",
+        "daniel",
+        "vadnal"
+      ],
+      "videos": [
+        {
+          "id": "cwHtHQIl1Ew",
+          "title": "Copy This Workout For Superhuman Strength (PUSH DAY)",
+          "author": "FitnessFAQs",
+          "day": "Push"
+        },
+        {
+          "id": "j7rjbtRGxC0",
+          "title": "Copy This Workout For Superhuman Strength (PULL DAY)",
+          "author": "FitnessFAQs",
+          "day": "Pull"
+        },
+        {
+          "id": "Y4KIg974UK0",
+          "title": "The Perfect Leg Day (Weights & Calisthenics)",
+          "author": "FitnessFAQs",
+          "day": "Legs"
+        },
+        {
+          "id": "7J3RaEYTPvM",
+          "title": "The Perfect Calisthenics Workout | FULL BODY!!",
+          "author": "FitnessFAQs",
+          "day": "Full Body"
+        },
+        {
+          "id": "gDOzq0h_6QU",
+          "title": "Full Body Calisthenics Workout AT HOME",
+          "author": "FitnessFAQs",
+          "day": "Full Body at Home"
+        }
+      ]
+    },
+    {
+      "id": "tony-jeffries",
+      "name": "Tony Jeffries",
+      "discipline": "boxing",
+      "channelUrl": "https://www.youtube.com/@Tony_Jeffries",
+      "channelName": "Tony Jeffries",
+      "match": [
+        "tony",
+        "jeffries"
+      ],
+      "videos": [
+        {
+          "id": "cxBa5XS7XKU",
+          "title": "The EXACT Workout I Used to Win an Olympic Medal in Boxing",
+          "author": "Tony Jeffries",
+          "day": "Olympic Medal Session"
+        },
+        {
+          "id": "r1wlUCl1sio",
+          "title": "30 Minutes FULL Boxing Workout | Follow Along",
+          "author": "Tony Jeffries",
+          "day": "30-Min Boxing"
+        },
+        {
+          "id": "YRrgN_h10P0",
+          "title": "How to Build Boxing Strength at Home (For All Fighters)",
+          "author": "Tony Jeffries",
+          "day": "Strength at Home"
+        },
+        {
+          "id": "XIHvfwYVy4A",
+          "title": "20 Minute Boxing Workout at Home | Boxercise",
+          "author": "Tony Jeffries",
+          "day": "20-Min Rounds"
+        }
+      ]
+    },
+    {
+      "id": "phil-daru",
+      "name": "Phil Daru",
+      "discipline": "mma",
+      "channelUrl": "https://www.youtube.com/@PhilDaruStrong",
+      "channelName": "Phil Daru",
+      "match": [
+        "phil",
+        "daru"
+      ],
+      "videos": [
+        {
+          "id": "0FppvSAQXQE",
+          "title": "Full Body Strength & Power Workout For MMA",
+          "author": "Phil Daru",
+          "day": "Strength + Power"
+        },
+        {
+          "id": "8Ldb87RTPog",
+          "title": "Full Body MMA Strength & Conditioning Session",
+          "author": "Phil Daru",
+          "day": "Conditioning"
+        },
+        {
+          "id": "5vIGBnTpqi4",
+          "title": "Explosive Power & Upper Body Strength MMA Workout | Condensed Conjugate",
+          "author": "Phil Daru",
+          "day": "Upper Body Power"
+        },
+        {
+          "id": "IeSCKip1wck",
+          "title": "Dumbbells Only | Full Body Workout for MMA & Boxing | Phil Daru",
+          "author": "Phil Daru",
+          "day": "Dumbbells Only"
+        }
+      ]
+    },
+    {
+      "id": "athlete-x",
+      "name": "Cody Bidlow",
+      "discipline": "track",
+      "channelUrl": "https://www.youtube.com/@ATHLETE.X",
+      "channelName": "ATHLETE.X",
+      "match": [
+        "cody",
+        "bidlow"
+      ],
+      "videos": [
+        {
+          "id": "x0fykB2XrUQ",
+          "title": "Strength, Power & Endurance Workout For Sprinters | Workout Walkthrough",
+          "author": "ATHLETE.X",
+          "day": "Strength + Endurance"
+        },
+        {
+          "id": "ytZHsNe1cfE",
+          "title": "Speed & Power Workout For Sprinters | Track & Gym Training",
+          "author": "ATHLETE.X",
+          "day": "Speed + Power"
+        },
+        {
+          "id": "SCI98hvhLqE",
+          "title": "Best Exercises For Speed | Weight Training For Sprinters | ATHLETE.X",
+          "author": "ATHLETE.X",
+          "day": "Weight Room"
+        },
+        {
+          "id": "wUJsVTM8x7Q",
+          "title": "Sprint Specific Strength & Power Training | ATHLETE.X",
+          "author": "ATHLETE.X",
+          "day": "Sprint Strength"
+        }
+      ]
+    },
+    {
+      "id": "become-elite",
+      "name": "Matt Sheldon",
+      "discipline": "soccer",
+      "channelUrl": "https://www.youtube.com/@BecomeElite",
+      "channelName": "Become Elite",
+      "match": [
+        "matt",
+        "sheldon"
+      ],
+      "videos": [
+        {
+          "id": "wCgnUPOY0UI",
+          "title": "The Leg Workout That Built My Pro Footballer Physique",
+          "author": "Become Elite",
+          "day": "Lower Body"
+        },
+        {
+          "id": "GC3m8sllMCc",
+          "title": "How I Gained Strength and Size in my Legs",
+          "author": "Become Elite",
+          "day": "Leg Strength"
+        },
+        {
+          "id": "qrfFgx53NSQ",
+          "title": "What is a Soccer/Football Specific Gym Routine?",
+          "author": "Become Elite",
+          "day": "Soccer Gym Day"
+        }
+      ]
+    },
+    {
+      "id": "tread-athletics",
+      "name": "Tread Athletics",
+      "discipline": "baseball",
+      "channelUrl": "https://www.youtube.com/@treadathletics",
+      "channelName": "Tread Athletics",
+      "match": [
+        "tread"
+      ],
+      "videos": [
+        {
+          "id": "uDb-K_j1W0s",
+          "title": "6 Upper Body Lifts For Pitchers",
+          "author": "Tread Athletics",
+          "day": "Upper Body"
+        },
+        {
+          "id": "zkWWUHsw62M",
+          "title": "Lower Body Workout With A 100 MPH Pitcher",
+          "author": "Tread Athletics",
+          "day": "Lower Body"
+        },
+        {
+          "id": "sBOTw365OIk",
+          "title": "These 6 Lifts are Non-Negotiable For Pitchers",
+          "author": "Tread Athletics",
+          "day": "Full Body"
+        }
+      ]
+    },
+    {
+      "id": "hockey-training",
+      "name": "Hockey Training",
+      "discipline": "hockey",
+      "channelUrl": "https://www.youtube.com/@hockeytraining",
+      "channelName": "Hockey Training",
+      "match": [
+        "hockey",
+        "hockeytraining"
+      ],
+      "videos": [
+        {
+          "id": "NptSA1wjlq8",
+          "title": "Hockey Lower Body Explosive Power Workout 🏒 [Off-Season Training]",
+          "author": "Hockey Training",
+          "day": "Lower Body Power"
+        },
+        {
+          "id": "fzkc9iUKFl4",
+          "title": "STAY STRONG ON THE PUCK 🏒💪 (upper body hockey workout)",
+          "author": "Hockey Training",
+          "day": "Upper Body"
+        },
+        {
+          "id": "Xk6I29zKcvs",
+          "title": "20 min Total Body Strength - Hockey Workout (Follow Along) 🏒",
+          "author": "Hockey Training",
+          "day": "Total Body"
+        },
+        {
+          "id": "Dpk5f8C2GsE",
+          "title": "Hockey Upper Body + Core Workout [Push + Pull] 🏒",
+          "author": "Hockey Training",
+          "day": "Upper Body + Core"
+        }
+      ]
+    },
+    {
+      "id": "thp-strength",
+      "name": "THP Strength",
+      "discipline": "jump",
+      "channelUrl": "https://www.youtube.com/@thpstrength1",
+      "channelName": "THPstrength",
+      "match": [
+        "thp",
+        "isaiah",
+        "john"
+      ],
+      "videos": [
+        {
+          "id": "vLKbAe6SuBA",
+          "title": "Copy This FREE Jump Program If You Want To Jump Higher (Full Sets, Reps, And Progressions)",
+          "author": "THPstrength",
+          "day": "Jump Program"
+        },
+        {
+          "id": "xNwcYm_XfE8",
+          "title": "You Can Copy This Training To Jump Higher Than Ever (Full Screen Share)",
+          "author": "THPstrength",
+          "day": "Jump Higher"
+        },
+        {
+          "id": "7ZpSomLxeA8",
+          "title": "How to Get Jacked AND Jump High",
+          "author": "THPstrength",
+          "day": "Strength + Jump"
+        }
+      ]
     }
   ]
 }

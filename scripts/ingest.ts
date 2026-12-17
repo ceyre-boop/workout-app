@@ -5,6 +5,11 @@
  *   bun scripts/ingest.ts            # watch missing videos, then clean all
  *   bun scripts/ingest.ts --clean    # only re-clean saved raw replies (no network)
  *   bun scripts/ingest.ts --only cbum
+ *   bun scripts/ingest.ts --howto   write missing how-tos only, watch nothing
+ *
+ * After cleaning, any exercise name not yet in content/howto.json gets a short
+ * how-to and a kind (see lib/plan.ts) from a text-only Gemini call. Those are
+ * OFFSEASON's words, shown as "How to do it", never as the coach's.
  *
  * The key comes from the GEMINI_API_KEY env var or the Mac Keychain item
  * GEMINI_API_KEY. It is only ever sent in the x-goog-api-key header.
@@ -14,14 +19,19 @@
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
+import { KINDS, type Kind } from "../lib/plan";
 
 const ROOT = join(import.meta.dir, "..");
 const SOURCES = join(ROOT, "content", "sources.json");
 const RAW = join(ROOT, "content", "raw");
 const OUT = join(ROOT, "content", "routines");
+const HOWTO = join(ROOT, "content", "howto.json");
 const REPORT = join(ROOT, "content", "ingest-report.md");
-const MODEL = "gemini-3.8-flash";
-const API = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`;
+// The free tier allows about 20 requests a day for each model, so when one is used up for the
+// day the next takes over. Which model watched a video is saved with its routine.
+const WATCH_MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash"];
+const TEXT_MODELS = ["gemini-3.5-flash-lite", ...WATCH_MODELS];
+const usedUp = new Set<string>();
 const CONCURRENCY = 3;
 
 type SourceVideo = { id: string; title: string; author: string; day: string };
@@ -41,6 +51,7 @@ Answer with JSON only, in exactly this shape:
   "speaker": "name of the main person training or talking, only if said or shown in the video, else null",
   "isWorkout": true if the video goes through a workout exercise by exercise, else false,
   "summary": "1-2 sentences, in your own words: what this session trains and how",
+  "rounds": integer or null: how many times the whole list of exercises is repeated as a circuit, only if said or shown,
   "warmup": ["short items, only if a warm-up is shown or described"],
   "exercises": [
     {
@@ -70,8 +81,8 @@ function key(): string {
   }
 }
 
-async function watch(videoId: string, apiKey: string): Promise<string> {
-  const body = {
+function watch(videoId: string, apiKey: string) {
+  return ask(videoId, apiKey, WATCH_MODELS, {
     contents: [
       {
         role: "user",
@@ -85,23 +96,42 @@ async function watch(videoId: string, apiKey: string): Promise<string> {
       },
     ],
     generationConfig: { mediaResolution: "MEDIA_RESOLUTION_LOW", responseMimeType: "application/json" },
-  };
-  for (let attempt = 1; attempt <= 4; attempt++) {
-    const r = await fetch(API, {
-      method: "POST",
-      headers: { "content-type": "application/json", "x-goog-api-key": apiKey },
-      body: JSON.stringify(body),
-      signal: AbortSignal.timeout(600_000),
-    });
-    const text = await r.text();
-    if (r.status === 429 || r.status >= 500) {
-      console.log(`  ${videoId}: HTTP ${r.status}, retry ${attempt} in ${30 * attempt}s`);
-      await Bun.sleep(30_000 * attempt);
+  });
+}
+
+async function ask(label: string, apiKey: string, models: string[], body: object): Promise<string> {
+  const reply = (status: number, model: string, text: string) =>
+    JSON.stringify({ status, savedAt: new Date().toISOString(), model, body: text });
+  let attempt = 1;
+  while (attempt <= 4) {
+    const model = models.find((m) => !usedUp.has(m));
+    if (!model) return reply(429, "none", "every model is used up for today");
+    // A request that hangs or drops is retried like a busy one; it must not end the run.
+    let r = { status: 504, text: "no answer" };
+    try {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: "POST",
+        headers: { "content-type": "application/json", "x-goog-api-key": apiKey },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(400_000),
+      });
+      r = { status: res.status, text: await res.text() };
+    } catch (e) {
+      console.log(`  ${label}: ${e instanceof Error ? e.name : "failed"}`);
+    }
+    if (r.status === 429 && r.text.includes("PerDay")) {
+      if (!usedUp.has(model)) console.log(`  ${model}: used up for today`);
+      usedUp.add(model);
       continue;
     }
-    return JSON.stringify({ status: r.status, savedAt: new Date().toISOString(), model: MODEL, body: text });
+    if (r.status === 429 || r.status >= 500) {
+      console.log(`  ${label}: ${model} HTTP ${r.status}, retry ${attempt} in ${30 * attempt}s`);
+      await Bun.sleep(30_000 * attempt++);
+      continue;
+    }
+    return reply(r.status, model, r.text);
   }
-  return JSON.stringify({ status: 429, savedAt: new Date().toISOString(), model: MODEL, body: "gave up after 4 tries" });
+  return reply(429, "none", "gave up after 4 tries");
 }
 
 // ---------------------------------------------------------------- cleaning ---
@@ -116,6 +146,8 @@ async function watch(videoId: string, apiKey: string): Promise<string> {
 //  R5 sets kept only as a whole number 1-10, rest only 10-600 s, reps/tempo only as short
 //     text (<=24 chars); anything else becomes null ("not stated").
 //  R6 cues: at most 4, each at most 160 chars. Notes: at most 5.
+//  R8 rounds kept only as a whole number 2-6. Replies from before the prompt asked for it: taken
+//     from the speaker's own advice when it says "N rounds". The app uses it on circuit days only.
 //  R7 quotes: time must look like M:SS / H:MM:SS; text cut to 25 words.
 const TIME = /^(\d{1,2}:)?\d{1,2}:\d{2}$/;
 
@@ -201,6 +233,8 @@ function clean(
   }
   if (parsed.isWorkout !== true || exercises.length < 2)
     return { ok: false, why: `R2 not a walk-through workout (isWorkout=${parsed.isWorkout}, ${exercises.length} exercises)` };
+  const notes = list(parsed.coachNotes, 5, 200);
+  const rounds = "rounds" in parsed ? parsed.rounds : Number(notes.join(" ").match(/\b(\d) (?:full )?rounds\b/i)?.[1]);
   return {
     ok: true,
     flag,
@@ -212,9 +246,10 @@ function clean(
       author: video.author,
       speaker: speaker || null,
       summary: str(parsed.summary, 400) ?? "",
+      rounds: Number.isInteger(rounds) && (rounds as number) >= 2 && (rounds as number) <= 6 ? (rounds as number) : null,
       warmup: list(parsed.warmup, 6, 120),
       exercises,
-      coachNotes: list(parsed.coachNotes, 5, 200),
+      coachNotes: notes,
       source: { model: env.model, watchedAt: env.savedAt },
     },
   };
@@ -223,11 +258,12 @@ function clean(
 // -------------------------------------------------------------------- main ---
 const args = process.argv.slice(2);
 const cleanOnly = args.includes("--clean");
+const howtoOnly = args.includes("--howto");
 const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : null;
 const coaches: SourceCoach[] = JSON.parse(readFileSync(SOURCES, "utf8")).coaches;
 mkdirSync(RAW, { recursive: true });
 
-if (!cleanOnly) {
+if (!cleanOnly && !howtoOnly) {
   const apiKey = key();
   const todo = coaches
     .filter((c) => !only || c.id === only)
@@ -252,7 +288,7 @@ if (!cleanOnly) {
 const lines = [
   "# Ingest report",
   "",
-  `Run ${new Date().toISOString()}, model ${MODEL}. Rules R1-R7 are at the top of scripts/ingest.ts.`,
+  `Run ${new Date().toISOString()}. Rules R1-R8 are at the top of scripts/ingest.ts.`,
   "",
   "| Coach | Day | Video | Result |",
   "| --- | --- | --- | --- |",
@@ -282,3 +318,43 @@ lines.push("", `${kept} videos kept.`);
 writeFileSync(REPORT, lines.join("\n") + "\n");
 console.log(`${kept} kept; report: content/ingest-report.md`);
 for (const d of existsSync(OUT) ? readdirSync(OUT) : []) console.log(`  ${d}: ${readdirSync(join(OUT, d)).length}`);
+
+// ------------------------------------------------------------------ how-to ---
+// Cleaning: an entry is kept only if its name is one we asked for, its kind is on
+// the list, and it has 2-3 steps of 10-140 characters. The rest is asked again next run.
+const HOWTO_PROMPT = `You write for a gym app used by people who already lift. For each exercise name below give:
+- "kind", one of: "heavy" (big barbell lift: squat, deadlift, clean pull, heavy press), "muscle" (other compound lifts, rows, presses, pull-ups, push-ups, lunges), "small" (single-joint: curls, raises, extensions, calves, flyes), "power" (jumps, throws, Olympic lifts, sprints, hard skills like muscle-ups), "core" (ab moves done for reps), "hold" (static holds), "cardio" (conditioning done for time: jump rope, shadow boxing, bag rounds, mountain climbers), "carry" (loaded carries, sled).
+- "steps": exactly 3 short steps, each under 110 characters: the set-up, the movement, the one thing to get right. Plain words, commands, no hype, no numbers of sets or reps, no medical claims.
+Answer with JSON only: {"moves":[{"name":"exactly the name given","kind":"...","steps":["...","...","..."]}]}
+Names:
+`;
+
+if (!cleanOnly) {
+  const have: Record<string, { kind: Kind; steps: string[] }> = existsSync(HOWTO) ? JSON.parse(readFileSync(HOWTO, "utf8")) : {};
+  const names = new Set<string>();
+  for (const d of existsSync(OUT) ? readdirSync(OUT) : [])
+    for (const f of readdirSync(join(OUT, d)))
+      for (const e of JSON.parse(readFileSync(join(OUT, d, f), "utf8")).exercises as CleanExercise[]) names.add(e.name);
+  const missing = [...names].filter((n) => !have[n]);
+  for (let i = 0; i < missing.length; i += 40) {
+    const batch = missing.slice(i, i + 40);
+    const env = JSON.parse(
+      await ask("how-to", key(), TEXT_MODELS, {
+        contents: [{ role: "user", parts: [{ text: HOWTO_PROMPT + batch.join("\n") }] }],
+        generationConfig: { responseMimeType: "application/json" },
+      }),
+    ) as { status: number; body: string };
+    try {
+      const text = JSON.parse(env.body).candidates[0].content.parts.map((p: { text?: string }) => p.text ?? "").join("");
+      for (const m of JSON.parse(text).moves as { name: string; kind: Kind; steps: string[] }[]) {
+        const steps = list(m.steps, 3, 200).filter((s) => s.length >= 10 && s.length <= 140);
+        if (batch.includes(m.name) && KINDS.includes(m.kind) && steps.length >= 2) have[m.name] = { kind: m.kind, steps };
+      }
+    } catch {
+      console.log(`  how-to batch ${i / 40 + 1}: HTTP ${env.status}, not usable; will ask again next run`);
+    }
+  }
+  const sorted = Object.fromEntries(Object.entries(have).sort(([a], [b]) => a.localeCompare(b)));
+  writeFileSync(HOWTO, JSON.stringify(sorted, null, 2) + "\n");
+  console.log(`how-to: ${missing.filter((n) => have[n]).length} new, ${missing.filter((n) => !have[n]).length} still missing`);
+}

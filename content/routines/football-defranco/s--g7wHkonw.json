@@ -1,0 +1,148 @@
+{
+  "videoId": "s--g7wHkonw",
+  "coachId": "football-defranco",
+  "day": "Dynamic / Rep Upper Body",
+  "title": "DeFrancosGym.com - Dynamic / Rep Upper Body Workout: 4-22-10",
+  "author": "Joe DeFranco",
+  "speaker": null,
+  "summary": "An upper body dynamic and repetition workout targeting explosive chest pressing, upper back endurance, shoulders, and conditioning using free weights, cables, and athletic implements.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Partner Standing Tire Chest Push",
+      "startTime": "00:02",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Push hard and explode"
+      ],
+      "quote": {
+        "time": "00:04",
+        "text": "Come on, real hard, explode!"
+      }
+    },
+    {
+      "name": "Dumbbell Bench Press",
+      "startTime": "00:47",
+      "sets": null,
+      "reps": "20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Push them up fast",
+        "Hold it for a second"
+      ],
+      "quote": {
+        "time": "01:16",
+        "text": "Hold it for a second, get 20."
+      }
+    },
+    {
+      "name": "Feet-Elevated Suspended Inverted Row",
+      "startTime": "01:41",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Band Pull-Apart",
+      "startTime": "01:53",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Feet-Elevated Suspended Inverted Row",
+      "startTime": "02:09",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Band Pull-Apart",
+      "startTime": "02:22",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Single-Arm Cable Lateral Raise",
+      "startTime": "02:37",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep your form"
+      ],
+      "quote": {
+        "time": "02:37",
+        "text": "Keep your form."
+      }
+    },
+    {
+      "name": "Seated Dumbbell Shoulder Press",
+      "startTime": "03:09",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Battle Ropes",
+      "startTime": "03:35",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Single arm, up and down, big waves",
+        "Finish strong"
+      ],
+      "quote": {
+        "time": "03:45",
+        "text": "Switch, single arm, up and down, big waves!"
+      }
+    },
+    {
+      "name": "Dual Cable Lateral Raise Isometric Hold",
+      "startTime": "05:46",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Squeeze"
+      ],
+      "quote": {
+        "time": "06:28",
+        "text": "Squeeze, squeeze!"
+      }
+    }
+  ],
+  "coachNotes": [
+    "Explode with maximum effort during dynamic movements like tire passes.",
+    "Maintain strict form even as fatigue sets in towards the end of sets."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-17T20:49:39.001Z"
+  }
+}

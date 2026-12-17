@@ -1,0 +1,106 @@
+{
+  "videoId": "qu_6_oPQHYE",
+  "coachId": "jay-cutler",
+  "day": "Chest",
+  "title": "FULL CHEST WORKOUT | JAY CUTLER",
+  "author": "JayCutlerTV",
+  "speaker": "Jay Cutler",
+  "summary": "Jay Cutler completes a chest and calves workout utilizing various plate-loaded press machines, dumbbell pullovers, and calf machines.",
+  "rounds": null,
+  "warmup": [
+    "Warm-up set on incline chest press machine"
+  ],
+  "exercises": [
+    {
+      "name": "Machine Incline Chest Press",
+      "startTime": "04:41",
+      "sets": null,
+      "reps": "15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on muscle contraction through a short rep range",
+        "Push purely with the chest rather than everything else"
+      ],
+      "quote": {
+        "time": "06:24",
+        "text": "I'm really just kind of pushing with the chest and not with everything else."
+      }
+    },
+    {
+      "name": "Machine Flat Chest Press",
+      "startTime": "07:02",
+      "sets": null,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep the seat low to maintain an arch in the back",
+        "Squeeze the pecs on every single repetition"
+      ],
+      "quote": {
+        "time": "10:34",
+        "text": "Every rep, I'm squeezing the pecs."
+      }
+    },
+    {
+      "name": "Standing Vertical Chest Press",
+      "startTime": "11:15",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Dumbbell Pullover",
+      "startTime": "14:41",
+      "sets": 2,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Form a triangle with hands to grip the dumbbell",
+        "Focus on stretching the pecs and squeezing at the top"
+      ],
+      "quote": {
+        "time": "14:00",
+        "text": "Gripping it in like a triangle to really pull and get that squeeze."
+      }
+    },
+    {
+      "name": "Leg Press Calf Press",
+      "startTime": "17:28",
+      "sets": null,
+      "reps": "13",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use a distinct one-two cadence motion"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Seated Calf Raise",
+      "startTime": "18:27",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on working the overall calf"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Leave your ego at the door and do not worry about lifting extreme weight.",
+    "Always re-rack and strip your plates off machines when finished.",
+    "Cable work can be beneficial for learning muscle control and isolating target areas."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-17T21:04:22.020Z"
+  }
+}

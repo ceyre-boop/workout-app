@@ -17,6 +17,8 @@ export type SetLog = {
   setIndex: number;
   weight?: number;
   reps?: number;
+  /** Timed sets (planks, rounds) are scored in seconds. */
+  seconds?: number;
   completedAt: string;
   skipped: boolean;
 };
@@ -28,7 +30,7 @@ export type HistoryEntry = {
   day: string;
   startedAt: string;
   completedAt: string;
-  exercises: { name: string; sets: { weight?: number; reps?: number }[] }[];
+  exercises: { name: string; sets: { weight?: number; reps?: number; seconds?: number }[] }[];
 };
 
 const SET_PREFIX = "setlog:";

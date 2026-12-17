@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, X, Pencil } from "lucide-react";
+import { Check, X, Undo2 } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 export interface SetRowValue {
@@ -13,18 +13,24 @@ export interface SetRowValue {
 
 /**
  * Large touch-target weight/reps entry (ISC-77), prefilled from history
- * (ISC-78, handled by the caller passing initial weight/reps), editable
- * after logging (IterativeDepth finding — real users correct entries).
+ * (ISC-78, handled by the caller passing initial weight/reps). A finished
+ * set stays editable, so you can tap Done and type the numbers while you rest.
  */
 export function SetRow({
   value,
   hint = null,
+  timed = false,
+  target = "",
   onChange,
   onComplete,
   onSkip,
 }: {
   value: SetRowValue;
   hint?: string | null;
+  /** Scored in seconds instead of reps. */
+  timed?: boolean;
+  /** Shown in the empty reps box, e.g. "8-12 reps". */
+  target?: string;
   onChange: (next: SetRowValue) => void;
   onComplete: () => void;
   onSkip: () => void;
@@ -63,7 +69,7 @@ export function SetRow({
         <input
           inputMode="decimal"
           value={value.weight}
-          disabled={locked}
+          disabled={value.skipped}
           onChange={(e) => onChange({ ...value, weight: e.target.value })}
           className="font-body h-11 w-full rounded-app border border-border bg-transparent px-3 text-base text-text disabled:opacity-70"
           aria-label={`Set ${value.setIndex} weight`}
@@ -72,26 +78,27 @@ export function SetRow({
 
       <label className="flex flex-1 flex-col gap-1">
         <span className="font-body text-[10px] uppercase tracking-wide text-text-muted">
-          Reps
+          {timed ? "Secs" : "Reps"}
         </span>
         <input
           inputMode="numeric"
+          placeholder={timed ? "" : target.replace(/ reps$/, "")}
           value={value.reps}
-          disabled={locked}
+          disabled={value.skipped}
           onChange={(e) => onChange({ ...value, reps: e.target.value })}
           className="font-body h-11 w-full rounded-app border border-border bg-transparent px-3 text-base text-text disabled:opacity-70"
-          aria-label={`Set ${value.setIndex} reps`}
+          aria-label={`Set ${value.setIndex} ${timed ? "seconds" : "reps"}`}
         />
       </label>
 
       {locked ? (
         <button
           type="button"
-          aria-label={`Edit set ${value.setIndex}`}
+          aria-label={`Undo set ${value.setIndex}`}
           onClick={() => onChange({ ...value, completed: false, skipped: false })}
           className="flex h-11 w-11 shrink-0 items-center justify-center rounded-app border border-border text-text-muted hover:text-text"
         >
-          <Pencil size={16} />
+          <Undo2 size={16} />
         </button>
       ) : (
         <div className="flex shrink-0 gap-2">

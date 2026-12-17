@@ -4,9 +4,10 @@
 
 Colin's own workout app (2026-12-16 remake of an old client demo). For teen
 lifters up to athletes training in the off-season: tap a coach, get their
-days, each exercise with sets/reps, "think about" cues and the coach's own
-words linked to the moment in their YouTube video. Every routine is credited
-to its creator.
+days, press start, and a clock runs every set and rest. Each exercise has a
+how-to, "think about" cues and a short quote, so the app works with no video
+(Colin, 2026-12-16: "the whole app can't be a just watch this youtube video").
+The video is an optional extra at the bottom of the day page, with the credit.
 
 ## Deployment
 
@@ -27,17 +28,23 @@ to its creator.
 - `content/sources.json`: the hand-picked coaches and videos. To add a coach
   or a day, add it there (YouTube id, title, channel author, day name).
 - `bun scripts/ingest.ts` watches every video that has no raw reply yet with
-  Gemini (`gemini-3.8-flash`, YouTube URL passed as `file_data`), then
-  cleans all of them. `--only <coachId>` limits it; `--clean` re-cleans
-  without calling Gemini. To re-watch a video, delete its
+  Gemini (YouTube URL passed as `file_data`), cleans all of them, then writes
+  any missing how-tos to `content/howto.json`. `--only <coachId>` limits it;
+  `--clean` re-cleans without calling Gemini; `--howto` only writes how-tos.
+  Never run two full ingests at once.
+- The free tier allows about 20 requests a day **per model**. `WATCH_MODELS`
+  falls through to the next Flash model when one is used up; when all are,
+  run it again the next day (it only does the missing ones).
+- To re-watch a video, delete its
   `content/raw/<videoId>.json` and run again.
 - Key: env `GEMINI_API_KEY` or Mac Keychain item `GEMINI_API_KEY`. Never print it.
 - `content/raw/` (Gemini's raw replies) is gitignored. `content/routines/`
   (cleaned) and `content/ingest-report.md` (every keep/drop and why) are
   committed and are what the app builds from.
-- Honesty rules: anything the coach didn't say stays null and the UI says
-  "not stated"; the player's 3 default rows and 90 s rest are labelled
-  "not from the video". We store summaries, cues and short quotes, never
+- Honesty rules: anything the coach didn't say stays null in the routine.
+  `lib/plan.ts` fills the gap so the clock can run, and the UI labels it "our
+  pick, not stated in the video". How-tos are OFFSEASON's words ("How to do
+  it"), never shown as the coach's. We store summaries, cues and short quotes, never
   transcripts.
 
 ## Code map
@@ -45,6 +52,10 @@ to its creator.
 - `lib/content.ts`: build-time loader for `content/routines` (server only).
 - `app/(main)/page.tsx` home grid → `coach/[id]` → `day/[id]` (videoId).
 - `app/player/[videoId]` + `components/player/*`: the workout player.
+- `lib/plan.ts` (tests: `bun test`): turns what a coach said into timed sets and
+  rests; circuits and their rounds. `components/player/set-clock.tsx` is the
+  clock: ready 5 s → work → switch sides → rest → next set starts itself. Timed
+  moves roll on to the next exercise, lifts wait for Start.
 - `lib/basics.ts` + `components/train/*` + `app/(main)/train`, `app/player/train/[dayId]`:
   "Train", OFFSEASON's own days (not from a coach). Maxes (best set weight ×
   reps) live in localStorage; Epley e1RM × 0.9 = training max; every set's

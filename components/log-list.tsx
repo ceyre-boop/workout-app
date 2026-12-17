@@ -61,7 +61,7 @@ export function LogList() {
                   <span>{x.name}</span>
                   <span className="text-right text-text-muted">
                     {x.sets
-                      .map((s) => [s.weight, s.reps].filter((v) => v != null).join("×") || "✓")
+                      .map((s) => [s.weight, s.reps, s.seconds != null ? `${s.seconds}s` : null].filter((v) => v != null).join("×") || "✓")
                       .join(", ")}
                   </span>
                 </li>

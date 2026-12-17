@@ -2,11 +2,13 @@
 import Link from "next/link";
 import { X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { prescription } from "@/components/content/prescription";
+import { planMinutes } from "@/lib/plan";
 import type { PlayerDay } from "./player-shell";
 
 /** "Review before starting" screen: the whole day at a glance. */
 export function PlayerReview({ day, onStart }: { day: PlayerDay; onStart: () => void }) {
+  const rounds = day.rounds ?? 1;
+  const oneRound = day.exercises.slice(0, day.exercises.length / rounds);
   return (
     <div className="flex min-h-0 flex-1 flex-col">
       <div className="relative aspect-[16/9] w-full shrink-0 overflow-hidden bg-surface-2">
@@ -36,15 +38,15 @@ export function PlayerReview({ day, onStart }: { day: PlayerDay; onStart: () => 
           <p className="font-body rounded-app border border-primary/50 bg-surface p-3 text-sm leading-snug">{day.before}</p>
         )}
         <p className="font-body text-xs font-semibold uppercase tracking-[0.15em] text-text-muted">
-          {day.exercises.length} exercises
+          {oneRound.length} exercises{rounds > 1 ? ` · ${rounds} rounds` : ""} · ~{planMinutes(day.exercises)} min
         </p>
-        {day.exercises.map((m, i) => (
+        {oneRound.map((m, i) => (
           <div key={m.key} className="flex items-center gap-3">
             <span className="font-display w-6 text-center text-lg text-primary">{i + 1}</span>
             <div className="flex-1">
               <p className="font-body text-sm font-medium text-text">{m.name}</p>
               <p className="font-body text-xs uppercase tracking-wide text-text-muted">
-                {prescription(m)}
+                {m.label}
                 {m.loadLabel ? ` · ${m.loadLabel}` : ""}
               </p>
             </div>

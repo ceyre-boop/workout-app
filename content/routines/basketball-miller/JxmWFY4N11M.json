@@ -1,0 +1,93 @@
+{
+  "videoId": "JxmWFY4N11M",
+  "coachId": "basketball-miller",
+  "day": "Upper Body",
+  "title": "Top 4 Basketball Upper Body Strength Exercises",
+  "author": "Garage Strength",
+  "speaker": "Dane Miller",
+  "summary": "This video breaks down four explosive upper body exercises designed for basketball players. The workout focuses on developing trunk stability, rotational power, and rapid force absorption without adding excessive bulk.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Dumbbell Snatch",
+      "startTime": "02:26",
+      "sets": 5,
+      "reps": "3 on each arm",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Start from a quarter squat position",
+        "Explode through the hips to transfer energy upward",
+        "Finish with a big shrug from the traps",
+        "Catch overhead with thoracic extension and a stable trunk"
+      ],
+      "quote": {
+        "time": "03:50",
+        "text": "I recommend doing this twice a week for five sets of three on each arm."
+      }
+    },
+    {
+      "name": "Side Medball Throws",
+      "startTime": "03:57",
+      "sets": 4,
+      "reps": "5 on each side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use hips in rotation together with the trunk",
+        "Accelerate explosively through the entire pattern into the wall",
+        "Catch and rapidly absorb the ball's energy"
+      ],
+      "quote": {
+        "time": "05:13",
+        "text": "I recommend doing this four sets of five on each side twice a week."
+      }
+    },
+    {
+      "name": "Behind Neck Jerk",
+      "startTime": "05:32",
+      "sets": 4,
+      "reps": "10 on each side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Start light and build up load gradually",
+        "Focus on a big drive, big drop, and rapid foot connection",
+        "Maintain a stable thoracic spine overhead",
+        "Optionally lower eccentrically to overload the triceps and deltoids"
+      ],
+      "quote": {
+        "time": "07:01",
+        "text": "Make sure you're starting light. You could start with tens on each side."
+      }
+    },
+    {
+      "name": "Clap Push Ups To Walrus",
+      "startTime": "08:23",
+      "sets": 4,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Extend rapidly and explode off the floor",
+        "Absorb force and energy quickly upon landing",
+        "Lock into a plank and walk 15 to 20 yards engaging the core",
+        "Finish the set with five more clap push-ups"
+      ],
+      "quote": {
+        "time": "08:33",
+        "text": "We'll do 10 to 12 explosive clap push-ups. Extend rapidly, be explosive."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Avoid training solely for bulk; basketball players need to preserve mobility and shooting finesse.",
+    "Target neurological adaptations over metabolic fatigue to build true speed and explosiveness.",
+    "Pair core and trunk stability with every upper body movement to maximize athletic transfer."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-17T20:44:36.776Z"
+  }
+}

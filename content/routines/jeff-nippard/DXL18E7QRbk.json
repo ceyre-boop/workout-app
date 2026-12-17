@@ -1,0 +1,128 @@
+{
+  "videoId": "DXL18E7QRbk",
+  "coachId": "jeff-nippard",
+  "day": "Pull",
+  "title": "The Perfect Pull Workout (According To Science)",
+  "author": "Jeff Nippard",
+  "speaker": "Jeff Nippard",
+  "summary": "A comprehensive pull workout targeting the back and biceps using evidence-based exercise selection and specific biomechanical cues to maximize hypertrophy.",
+  "rounds": null,
+  "warmup": [
+    "5 minutes treadmill or stairmaster",
+    "Quick dynamic stretches to loosen joints"
+  ],
+  "exercises": [
+    {
+      "name": "1-Arm Half-Kneeling Lat Pulldown",
+      "startTime": "00:19",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Take a half-kneeling stance and brace non-working hand against the knee",
+        "Keep cable and forearm in a straight line",
+        "Stop the range of motion at the torso midline"
+      ],
+      "quote": {
+        "time": "00:44",
+        "text": "With these, you should stop the range of motion at the midline since the lats lose all of their leverage once the arm goes"
+      }
+    },
+    {
+      "name": "Pull-Up",
+      "startTime": "01:46",
+      "sets": 1,
+      "reps": "AMRAP",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use a 1.5 times shoulder-width grip",
+        "Lift your chest up",
+        "Pull your elbows down and in toward your sides",
+        "Get chin over the bar or chest level with hands"
+      ],
+      "quote": {
+        "time": "02:12",
+        "text": "You only have to do one set, but it has to be all out. I think that's fair."
+      }
+    },
+    {
+      "name": "Kroc Row",
+      "startTime": "03:04",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Set up slightly more upright than a strict dumbbell row",
+        "Use controlled body momentum to start the pull from the bottom",
+        "Maintain control of the weight especially on the eccentric"
+      ],
+      "quote": {
+        "time": "03:54",
+        "text": "The most important thing being that you're always in control of the weight, especially on the negative."
+      }
+    },
+    {
+      "name": "Cable Shrug-In",
+      "startTime": "04:38",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Align cable angle with upper trap fiber orientation",
+        "Shrug both up and inward toward the neck"
+      ],
+      "quote": {
+        "time": "04:56",
+        "text": "So shrugging both up and in is likely best for hitting as many of those upper trap fibers as possible."
+      }
+    },
+    {
+      "name": "Reverse Pec Deck",
+      "startTime": "05:08",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Sweep the weight out and back rather than just straight back",
+        "Avoid letting the mid-traps take over the movement",
+        "Vary hand grip positions across sets to find the best rear delt activation"
+      ],
+      "quote": {
+        "time": "05:12",
+        "text": "The main thing to focus on is sweeping the weight out and back, not just back. This will help you target the rear delts"
+      }
+    },
+    {
+      "name": "Overhead Cable Bicep Curl",
+      "startTime": "06:32",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Kneel on the floor with arm extended overhead and out to the side",
+        "Curl hand toward the back of the head",
+        "Maintain shoulder elevation to emphasize the long head of the biceps"
+      ],
+      "quote": {
+        "time": "06:56",
+        "text": "There seemed to be a bias toward the long head of the biceps when the arm was held up overhead"
+      }
+    }
+  ],
+  "coachNotes": [
+    "Progression is key: aim to match or beat previous reps week to week with consistent technique.",
+    "A controlled amount of momentum can help bypass disadvantaged strength curves on heavy rows.",
+    "Upper trap fibers run diagonally, so pulling up and inward lines up best with their anatomy.",
+    "EMG data shows rear delt activation with hand orientation varies significantly between individuals."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-17T20:51:42.640Z"
+  }
+}

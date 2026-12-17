@@ -8,6 +8,8 @@
  * Everything here runs in the browser; maxes live in localStorage.
  */
 
+import { planSet, type SetPlan } from "./plan";
+
 export type Unit = "lb" | "kg";
 export type LiftId = "squat" | "bench" | "deadlift" | "ohp" | "row" | "curl";
 
@@ -83,6 +85,10 @@ type MoveDef = {
   cues: string[];
   /** Seconds a set takes, for the time estimate (default 40). */
   work?: number;
+  /** Held for time, so even a "max" set runs on the clock. */
+  timed?: true;
+  /** Timed sets run once per side. */
+  eachSide?: true;
 };
 
 export type TrainDayDef = {
@@ -378,6 +384,7 @@ export const TRAIN_DAYS: TrainDayDef[] = [
         sets: [{ reps: "60 s" }, { reps: "60 s" }, { reps: "max", max: true }],
         restSeconds: 60,
         work: 60,
+        timed: true,
         cues: ["Squeeze glutes and quads", "Last one: hold until you drop"],
       },
       {
@@ -386,6 +393,8 @@ export const TRAIN_DAYS: TrainDayDef[] = [
         sets: [{ reps: "45 s" }, { reps: "45 s" }, { reps: "45 s" }],
         restSeconds: 45,
         work: 90,
+        timed: true,
+        eachSide: true,
         cues: ["Each side", "Hips high, straight line"],
       },
     ],
@@ -453,6 +462,8 @@ export type PlannedMove = {
   missing: string | null;
   targets: SetTarget[];
   work: number;
+  /** One per set: what the player's clock runs. */
+  setPlans: SetPlan[];
 };
 
 function round(x: number, step: number, min: number) {
@@ -471,12 +482,14 @@ const liftName = (id: LiftId) => LIFTS.find((l) => l.id === id)?.name ?? id;
 
 export function planMove(def: MoveDef, m: Maxes): PlannedMove {
   const u = m.unit;
+  const clockFor = (steps: Step[]) => steps.map((s) => planSet(s.reps, { timed: def.timed, eachSide: def.eachSide }));
   const base = {
     name: def.name,
     restSeconds: def.restSeconds,
     cues: def.cues,
     repsLabel: def.sets.map((s) => s.reps).join(", "),
     work: def.work ?? 40,
+    setPlans: clockFor(def.sets),
   };
   const hintFor = (s: Step, extra: string | null = null) =>
     s.max ? (s.reps === "max" ? "Max effort: everything you have" : `Max effort: ${s.reps.replace("+", "")} or more`) : extra;
@@ -527,6 +540,7 @@ export function planMove(def: MoveDef, m: Maxes): PlannedMove {
     return {
       ...base,
       repsLabel: sets.map((s) => s.reps).join(", "),
+      setPlans: clockFor(sets),
       loadLabel: label,
       missing: null,
       targets: sets.map((s) => ({ weight: "", reps: plainReps(s), hint: hintFor(s) })),

@@ -1,0 +1,99 @@
+{
+  "videoId": "A35U22lXIT0",
+  "coachId": "football-defranco",
+  "day": "Lower Body Strength & Power",
+  "title": "DeFrancosGym.com - Lower Body Strength & Power Workout: 4-13-10",
+  "author": "Joe DeFranco",
+  "speaker": null,
+  "summary": "Athletes perform an intense lower-body strength and power training workout featuring squats, box jumps, sled sprints, kettlebell swings, and core work.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Safety Squat Bar Box Squat",
+      "startTime": "00:14",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Wide stance, push through the heels",
+        "Arch your back, big breath",
+        "Head up",
+        "Drive through"
+      ],
+      "quote": {
+        "time": "00:16",
+        "text": "Wide stance, push through the heels."
+      }
+    },
+    {
+      "name": "Box Jump",
+      "startTime": "00:35",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Get up there"
+      ],
+      "quote": {
+        "time": "00:35",
+        "text": "Come on Dan, get up there."
+      }
+    },
+    {
+      "name": "Sled Sprint",
+      "startTime": "03:20",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Lean and explode",
+        "Push your feet back",
+        "Punch those knees forward, drive back",
+        "Finish strong"
+      ],
+      "quote": {
+        "time": "03:20",
+        "text": "Lean, explode, come on, real fast."
+      }
+    },
+    {
+      "name": "Kettlebell Swing",
+      "startTime": "05:50",
+      "sets": null,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Arch your back, legs are doing the work",
+        "Put it in the hole",
+        "Punch those hips"
+      ],
+      "quote": {
+        "time": "05:57",
+        "text": "12, arch your back, legs are doing the work."
+      }
+    },
+    {
+      "name": "Band-Resisted Sit-Up",
+      "startTime": "07:26",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Focus on leg drive and hip power during kettlebell swings.",
+    "Maintain a forward lean and aggressively drive feet into the ground during sled sprints."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-17T20:50:52.789Z"
+  }
+}

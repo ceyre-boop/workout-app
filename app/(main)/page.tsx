@@ -15,7 +15,7 @@ export default function CoachesPage() {
           {BRAND.name}
         </h1>
         <p className="font-body text-sm text-text-muted">
-          Pick a coach. Get his routine and what he says about every lift.
+          Pick a coach. Every set and rest is timed. Just press start.
         </p>
       </header>
 

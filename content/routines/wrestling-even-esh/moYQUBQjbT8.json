@@ -1,0 +1,106 @@
+{
+  "videoId": "moYQUBQjbT8",
+  "coachId": "wrestling-even-esh",
+  "day": "Upper Body (Rutgers wrestlers)",
+  "title": "Rutgers Wrestling Attacks an Upper Body Workout - Underground Strength Gym",
+  "author": "Zach Even - Esh",
+  "speaker": null,
+  "summary": "This wrestling conditioning session trains explosive power, core stability, and upper body pushing strength through a circuit of gymnastic wall walks, bench jumps, bear crawls, heavy chain-weighted push-ups, and kettlebell push presses.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Lateral Handstand Wall Walk",
+      "startTime": "00:08",
+      "sets": 4,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Switch the angle of your feet",
+        "Keep your abs tight",
+        "Stay light on your hands"
+      ],
+      "quote": {
+        "time": "00:15",
+        "text": "And switch the angle of your feet. Guys, after two sets, we start this way."
+      }
+    },
+    {
+      "name": "Bench Jumps",
+      "startTime": "00:20",
+      "sets": 4,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Don't stop in the middle",
+        "Jump continuously and fast"
+      ],
+      "quote": {
+        "time": "00:44",
+        "text": "Don't stop in the middle, jump jump, fast, good."
+      }
+    },
+    {
+      "name": "Bear Crawl",
+      "startTime": "00:34",
+      "sets": 4,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Put pressure on the hands",
+        "Stay low throughout",
+        "Keep your butt low"
+      ],
+      "quote": {
+        "time": "00:33",
+        "text": "Pressure on the hands on the bear crawl."
+      }
+    },
+    {
+      "name": "Chain-Weighted Deficit Push-Up",
+      "startTime": "02:27",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Leave one or two reps in reserve",
+        "Keep your abs tight"
+      ],
+      "quote": {
+        "time": "02:38",
+        "text": "Leave one or two in the tank on the push-up."
+      }
+    },
+    {
+      "name": "Double Kettlebell Clean And Push Press",
+      "startTime": "06:02",
+      "sets": null,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Dip and lock out overhead",
+        "Keep straight wrists",
+        "Don't squat too much, just dip about two inches",
+        "Pull them in and control the weight"
+      ],
+      "quote": {
+        "time": "06:33",
+        "text": "Fives on presses, six on the row. Don't squat too much, just two inches."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Leave one or two reps in the tank during heavy weighted push-ups.",
+    "Maintain a low hip position during bear crawls.",
+    "On kettlebell push presses, dip only a couple inches rather than doing a full squat."
+  ],
+  "source": {
+    "model": "gemini-3.8-flash",
+    "watchedAt": "2026-12-17T20:45:09.810Z"
+  }
+}

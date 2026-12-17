@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ChevronLeft, Play, Quote } from "lucide-react";
+import { ChevronLeft, Quote } from "lucide-react";
 import { buttonVariants } from "@/components/ui/button-variants";
-import { prescription, restLabel } from "@/components/content/prescription";
-import { getCoaches, getDay, videoAt } from "@/lib/content";
+import { HowTo } from "@/components/content/how-to";
+import { restLabel } from "@/components/content/prescription";
+import { getCoaches, getDay, getPlan, videoUrl } from "@/lib/content";
+import { oursNote, planMinutes, repeatRounds } from "@/lib/plan";
 
 export function generateStaticParams() {
   return getCoaches().flatMap((c) => c.days.map((d) => ({ id: d.videoId })));
@@ -14,6 +16,7 @@ export default async function DayPage({ params }: { params: Promise<{ id: string
   const found = getDay(id);
   if (!found) notFound();
   const { coach, day } = found;
+  const { rounds, moves: plan } = getPlan(day);
 
   return (
     <div className="flex flex-col">
@@ -26,17 +29,6 @@ export default async function DayPage({ params }: { params: Promise<{ id: string
           <ChevronLeft size={22} />
         </Link>
         <span className="font-body text-xs uppercase tracking-[0.15em] text-text-muted">{coach.name}</span>
-      </div>
-
-      <div className="aspect-video w-full bg-surface">
-        <iframe
-          className="h-full w-full"
-          src={`https://www.youtube-nocookie.com/embed/${day.videoId}?rel=0&playsinline=1`}
-          title={day.title}
-          loading="lazy"
-          allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-          allowFullScreen
-        />
       </div>
 
       <div className="flex flex-col gap-6 px-5 pt-5 pb-8">
@@ -67,10 +59,11 @@ export default async function DayPage({ params }: { params: Promise<{ id: string
 
         <section className="flex flex-col gap-3">
           <h2 className="font-body text-xs font-semibold uppercase tracking-[0.15em] text-text-muted">
-            {day.exercises.length} exercises
+            {day.exercises.length} exercises{rounds > 1 ? ` · ${rounds} rounds` : ""} · ~{planMinutes(repeatRounds(plan, rounds))} min
           </h2>
           {day.exercises.map((m, i) => {
-            const rest = restLabel(m.restSeconds);
+            const p = plan[i];
+            const note = oursNote(p.ours);
             return (
               <article key={`${m.name}-${i}`} className="rounded-app border border-border bg-surface p-4">
                 <div className="flex items-start gap-3">
@@ -78,25 +71,19 @@ export default async function DayPage({ params }: { params: Promise<{ id: string
                     {i + 1}
                   </span>
                   <div className="min-w-0 flex-1">
-                    <div className="flex items-start justify-between gap-2">
-                      <h3 className="font-display text-2xl font-bold uppercase leading-none">{m.name}</h3>
-                      {m.startTime && (
-                        <a
-                          href={videoAt(day.videoId, m.startTime)}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          aria-label={`Watch ${m.name} at ${m.startTime}`}
-                          className="font-body inline-flex shrink-0 items-center gap-1 rounded-full border border-border px-2 py-1 text-[11px] text-text-muted"
-                        >
-                          <Play size={10} /> {m.startTime}
-                        </a>
-                      )}
-                    </div>
+                    <h3 className="font-display text-2xl font-bold uppercase leading-none">{m.name}</h3>
                     <p className="font-body mt-1.5 text-xs uppercase tracking-wide text-text">
-                      {prescription(m)}
-                      {rest ? <span className="text-text-muted"> · {rest}</span> : null}
+                      {p.label}
+                      <span className="text-text-muted"> · {restLabel(p.restSeconds)}</span>
                       {m.tempo ? <span className="text-text-muted"> · tempo {m.tempo}</span> : null}
                     </p>
+                    {note && <p className="font-body mt-1 text-[11px] text-text-muted">{note}</p>}
+
+                    {p.howTo.length > 0 && (
+                      <div className="mt-3">
+                        <HowTo steps={p.howTo} />
+                      </div>
+                    )}
 
                     {m.cues.length > 0 && (
                       <div className="mt-3">
@@ -115,20 +102,10 @@ export default async function DayPage({ params }: { params: Promise<{ id: string
                     )}
 
                     {m.quote && (
-                      <a
-                        href={videoAt(day.videoId, m.quote.time)}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-3 flex gap-2 border-l-2 border-primary pl-3"
-                      >
+                      <p className="mt-3 flex gap-2 border-l-2 border-primary pl-3">
                         <Quote size={12} className="mt-1 shrink-0 text-text-muted" aria-hidden />
-                        <span className="font-body text-sm italic leading-snug text-text-muted">
-                          {m.quote.text}{" "}
-                          <span className="not-italic text-[11px] uppercase tracking-wide text-primary-soft">
-                            {m.quote.time}
-                          </span>
-                        </span>
-                      </a>
+                        <span className="font-body text-sm italic leading-snug text-text-muted">{m.quote.text}</span>
+                      </p>
                     )}
                   </div>
                 </div>
@@ -151,16 +128,28 @@ export default async function DayPage({ params }: { params: Promise<{ id: string
           </section>
         )}
 
-        <a
-          href={videoAt(day.videoId)}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="font-body text-xs uppercase tracking-[0.15em] text-text-muted underline underline-offset-4"
-        >
-          Watch the full video on YouTube
-        </a>
+        <section className="flex flex-col gap-3 border-t border-border pt-6">
+          <h2 className="font-display text-lg font-bold uppercase tracking-wide">Want to see it done?</h2>
+          <div className="aspect-video w-full bg-surface">
+            <iframe
+              className="h-full w-full"
+              src={`https://www.youtube-nocookie.com/embed/${day.videoId}?rel=0&playsinline=1`}
+              title={day.title}
+              loading="lazy"
+              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+              allowFullScreen
+            />
+          </div>
+          <a
+            href={videoUrl(day.videoId)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-body text-xs text-text-muted underline underline-offset-4"
+          >
+            &ldquo;{day.title}&rdquo; by {day.author} on YouTube
+          </a>
+        </section>
       </div>
-
     </div>
   );
 }

@@ -24,6 +24,10 @@ export function useWakeLock() {
           return;
         }
         lockRef.current = lock;
+        // The browser drops the lock when the tab hides; forget it so we ask again on return.
+        lock.addEventListener("release", () => {
+          if (lockRef.current === lock) lockRef.current = null;
+        });
       } catch {
         // Permission denied or unsupported context — fail silently, the
         // player still works, it just won't keep the screen awake.

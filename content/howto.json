@@ -1,0 +1,1258 @@
+{
+  "1-Arm Half-Kneeling Lat Pulldown": {
+    "kind": "muscle",
+    "steps": [
+      "Kneel on one knee facing a cable stack holding a single handle.",
+      "Pull the handle down to your hip by driving your elbow down.",
+      "Keep your torso upright and avoid leaning sideways."
+    ]
+  },
+  "2 Box Power Snatch": {
+    "kind": "power",
+    "steps": [
+      "Rest a loaded barbell across two blocks at knee height and take a wide snatch grip.",
+      "Drive aggressively through your legs and hips to catch the bar overhead in a partial squat.",
+      "Keep the bar close to your body and punch up firmly under the barbell."
+    ]
+  },
+  "45-Degree Seated Dumbbell Hammer Curl": {
+    "kind": "small",
+    "steps": [
+      "Sit on a 45-degree incline bench with dumbbells hanging at your sides in a neutral grip.",
+      "Curl the dumbbells toward your shoulders while keeping palms facing each other throughout.",
+      "Keep your upper arms pointing straight down; do not let your elbows drift forward."
+    ]
+  },
+  "Alternating Single Leg Wall Sit": {
+    "kind": "hold",
+    "steps": [
+      "Sit against a wall with thighs parallel to the ground and knees at ninety degrees.",
+      "Extend one leg straight out while holding the position on the grounded foot, then switch.",
+      "Keep your hips level on the wall without shifting your torso side to side."
+    ]
+  },
+  "Assisted Pistol Squats": {
+    "kind": "muscle",
+    "steps": [
+      "Stand on one foot while holding straps or a sturdy upright lightly for balance.",
+      "Extend the free leg forward and squat on the standing leg until the hip passes parallel.",
+      "Use minimal assistance from your hands and drive through the heel to stand."
+    ]
+  },
+  "Back And Forth Jump Squats": {
+    "kind": "power",
+    "steps": [
+      "Stand with feet shoulder-width apart, knees slightly bent, and chest upright.",
+      "Drop into a quarter squat and jump forward, landing softly, then immediately jump backward.",
+      "Absorb every landing through the midfoot and minimize ground contact time."
+    ]
+  },
+  "Back Extension": {
+    "kind": "muscle",
+    "steps": [
+      "Lock your ankles into the hyperextension bench with hips just off the front pad.",
+      "Hinge forward at the hips toward the floor, then extend until your body forms a straight line.",
+      "Squeeze your glutes and hamstrings to lift instead of hyperextending your lumbar spine."
+    ]
+  },
+  "Band Pull-Apart": {
+    "kind": "small",
+    "steps": [
+      "Hold a resistance band straight out in front of you with both hands.",
+      "Pull the band apart horizontally by squeezing your shoulder blades together.",
+      "Keep your arms straight and your ribcage tucked down during the pull."
+    ]
+  },
+  "Band-Resisted Sit-Up": {
+    "kind": "core",
+    "steps": [
+      "Anchor a resistance band behind you and hold the ends across your chest.",
+      "Lie on your back with knees bent, then curl your torso up off the floor.",
+      "Roll down slowly vertebra by vertebra against the tension of the band."
+    ]
+  },
+  "Barbell Back Squat": {
+    "kind": "heavy",
+    "steps": [
+      "Rest the bar across your upper back, brace your core, and stand with feet shoulder-width apart.",
+      "Break at the hips and knees together, squatting until thighs reach parallel to the floor.",
+      "Drive through your midfoot while keeping your knees aligned with your toes."
+    ]
+  },
+  "Barbell Curl": {
+    "kind": "small",
+    "steps": [
+      "Stand tall holding a barbell with a shoulder-width underhand grip, arms fully extended.",
+      "Curl the bar toward your shoulders by bending your elbows while keeping your upper arms stationary.",
+      "Avoid swinging your hips or leaning back to generate momentum."
+    ]
+  },
+  "Barbell Front Raise": {
+    "kind": "small",
+    "steps": [
+      "Stand upright holding a barbell across your thighs with an overhand, shoulder-width grip.",
+      "Raise the bar straight out in front of you with soft elbows until it reaches eye level.",
+      "Keep your torso rigid and resist leaning backward as the bar ascends."
+    ]
+  },
+  "Barbell Front Squat": {
+    "kind": "heavy",
+    "steps": [
+      "Rest the bar on your front delts with high elbows and set feet just outside shoulder width.",
+      "Descend between your hips until your thigh crease drops below your knees, then stand tall.",
+      "Drive your elbows up aggressively through the entire rep to stop the chest from caving."
+    ]
+  },
+  "Barbell Walking Lunge": {
+    "kind": "muscle",
+    "steps": [
+      "Rest a barbell across your upper back and stand tall with feet hip-width and core braced.",
+      "Step forward into a deep lunge until your back knee gently taps the floor, then step through.",
+      "Keep your torso upright and do not let the front knee collapse inward."
+    ]
+  },
+  "Battle Ropes": {
+    "kind": "cardio",
+    "steps": [
+      "Grab the rope ends with a firm grip in a strong athletic quarter squat.",
+      "Alternately wave your arms up and down to create continuous waves in the ropes.",
+      "Drive the movement from your shoulders while keeping your torso stable."
+    ]
+  },
+  "Bear Crawl": {
+    "kind": "cardio",
+    "steps": [
+      "Start on all fours with your knees hovering two inches above the ground under your hips.",
+      "Crawl forward by moving opposite hands and feet simultaneously in short, controlled steps.",
+      "Keep your hips level with your shoulders and prevent your torso from swaying side to side."
+    ]
+  },
+  "Behind Neck Jerk": {
+    "kind": "power",
+    "steps": [
+      "Rack the barbell securely across your upper traps with your jerk grip.",
+      "Dip straight down through your knees, drive up violently, and split or squat under the bar.",
+      "Lock arms instantly overhead with head pushed forward and recover feet together."
+    ]
+  },
+  "Bench Dips": {
+    "kind": "muscle",
+    "steps": [
+      "Place your hands on the edge of a bench with your legs extended straight out.",
+      "Lower your body by bending your arms until your elbows reach a ninety-degree angle.",
+      "Keep your back close to the bench as you press yourself back up."
+    ]
+  },
+  "Bench Dips + Reverse Plank": {
+    "kind": "muscle",
+    "steps": [
+      "Place hands on a bench edge, lower hips, then press back up.",
+      "Flip over into a reverse plank, holding a straight bodyline.",
+      "Keep your shoulders pulled down away from your ears."
+    ]
+  },
+  "Bench Jumps": {
+    "kind": "power",
+    "steps": [
+      "Stand facing a sturdy gym bench with feet hip-width apart and arms relaxed at your sides.",
+      "Swing your arms back, hinge your hips, and jump explosively to land softly on top of the bench.",
+      "Land with soft knees and step down one foot at a time rather than rebounding backward."
+    ]
+  },
+  "Bent Arm Lat Pull Downs": {
+    "kind": "muscle",
+    "steps": [
+      "Sit at a lat pulldown station and grip the bar slightly wider than shoulder-width.",
+      "Pull the bar to your upper chest by driving your elbows down and back.",
+      "Keep a slight arch in your upper back and squeeze your lats at the bottom."
+    ]
+  },
+  "Bent Over Rows": {
+    "kind": "muscle",
+    "steps": [
+      "Hinge at the hips with a flat back and grip the barbell.",
+      "Pull the bar to your lower ribs by driving elbows up.",
+      "Keep your torso steady and resist the urge to use momentum."
+    ]
+  },
+  "Bent-Over Barbell Row": {
+    "kind": "muscle",
+    "steps": [
+      "Hinge at the hips with a flat back at a 45-degree angle, gripping the bar just outside knees.",
+      "Pull the bar toward your lower ribcage by driving your elbows up and back.",
+      "Keep your torso fixed in place; do not use hip drive to heave the weight."
+    ]
+  },
+  "Bent-Over Dumbbell Rear Delt Raise": {
+    "kind": "small",
+    "steps": [
+      "Hinge at your hips until your torso is nearly parallel to the floor, weights hanging down.",
+      "Raise the dumbbells out to the sides with soft elbows, leading with your pinkies.",
+      "Initiate the movement with your rear delts instead of pulling with your upper back."
+    ]
+  },
+  "Bicep + Hammer Curls": {
+    "kind": "small",
+    "steps": [
+      "Hold dumbbells at sides with palms forward or neutral.",
+      "Flex elbows to curl the weight up toward shoulders without swinging.",
+      "Keep upper arms pinned to your sides throughout the entire range."
+    ]
+  },
+  "Bicycles": {
+    "kind": "core",
+    "steps": [
+      "Lie on your back with hands behind your head and knees bent at ninety degrees.",
+      "Rotate your torso to bring one elbow to the opposite knee while extending the other leg.",
+      "Alternate sides smoothly without pulling on your neck or letting your lower back lift."
+    ]
+  },
+  "Box Jump": {
+    "kind": "power",
+    "steps": [
+      "Stand a short distance away from a sturdy box with your feet hip-width apart.",
+      "Swing your arms and jump explosively onto the center of the box.",
+      "Land softly with bent knees and absorb the impact through your entire foot."
+    ]
+  },
+  "Box Squat To Carry": {
+    "kind": "carry",
+    "steps": [
+      "Rack the load and stand in front of a box with feet shoulder-width apart.",
+      "Squat to sit briefly on the box, stand up powerfully, and immediately walk forward with steady strides.",
+      "Keep your torso rigid and bracing tight throughout the transition from squat to walk."
+    ]
+  },
+  "Bulgarian Split Squats": {
+    "kind": "muscle",
+    "steps": [
+      "Stand two feet in front of a bench and place the top of your rear foot on it.",
+      "Lower your hips down and slightly back until your front thigh is parallel to the floor.",
+      "Keep your front knee aligned with your toes and drive through the front heel."
+    ]
+  },
+  "Cable Shrug-In": {
+    "kind": "small",
+    "steps": [
+      "Stand between two low cables and hold handles across your body.",
+      "Shrug your shoulders up and back toward your ears.",
+      "Squeeze your traps hard at the top before a controlled return."
+    ]
+  },
+  "Cable Straight-Arm Pulldown": {
+    "kind": "small",
+    "steps": [
+      "Stand facing a high cable pulley holding a straight bar with straight arms and a forward hinge.",
+      "Pull the bar down in an arc to your upper thighs while keeping your arms almost fully extended.",
+      "Isolate the movement to your lats; do not turn the exercise into a triceps pressdown."
+    ]
+  },
+  "Chain-Weighted Deficit Push-Up": {
+    "kind": "muscle",
+    "steps": [
+      "Place hands on weight plates with chains across your back in a high plank position.",
+      "Lower your chest down between the plates past hand level, then press forcefully back to lockout.",
+      "Maintain full core tension and do not allow your shoulders to roll forward in the deep stretch."
+    ]
+  },
+  "Chain-Weighted Push-Up": {
+    "kind": "muscle",
+    "steps": [
+      "Drape heavy chains across your mid-back and assume a standard push-up plank.",
+      "Lower your chest until it nears the floor, then press back up until your elbows lock out.",
+      "Keep your core braced and hips level so the chains do not slip off your back."
+    ]
+  },
+  "Chest Flys": {
+    "kind": "small",
+    "steps": [
+      "Lie on a flat bench holding dumbbells straight up over your chest.",
+      "Lower the weights out to the sides in a wide arc with a slight bend in your elbows.",
+      "Squeeze your chest muscles to bring the dumbbells back together at the top."
+    ]
+  },
+  "Chest-Supported Dumbbell Row": {
+    "kind": "muscle",
+    "steps": [
+      "Lie face down on an incline bench with dumbbells hanging straight down below your shoulders.",
+      "Row the dumbbells toward your hips, driving your elbows back and squeezing shoulder blades.",
+      "Keep your chest glued to the bench throughout; eliminate all momentum from the lift."
+    ]
+  },
+  "Clap Push Ups To Walrus": {
+    "kind": "power",
+    "steps": [
+      "Set up in a standard push-up position with hands slightly wider than shoulders.",
+      "Lower your chest, explode upward to clap mid-air, land, and press hips into the floor.",
+      "Absorb the landing softly with bent elbows and transition smoothly into the hip drop."
+    ]
+  },
+  "Corner T-Bar Row": {
+    "kind": "muscle",
+    "steps": [
+      "Straddle the landmine bar, hinge over with a flat back, and secure a V-grip handle under the bar.",
+      "Pull the handles toward your abdomen, driving your elbows back along your sides.",
+      "Hold your torso steady throughout the pull without rising up out of your hinge."
+    ]
+  },
+  "Crucifix": {
+    "kind": "hold",
+    "steps": [
+      "Stand upright holding light weights with arms extended straight out at shoulder height.",
+      "Lock your elbows, pull your shoulders down, and keep your body completely still.",
+      "Keep your ribs pulled down and do not let your arms drop below parallel."
+    ]
+  },
+  "Crunch Reach Through": {
+    "kind": "core",
+    "steps": [
+      "Lie on your back with knees bent and your arms extended between your knees.",
+      "Crunch your upper torso up and reach your hands forward past your knees.",
+      "Exhale all your air at the top peak of the contraction."
+    ]
+  },
+  "Deadlift": {
+    "kind": "heavy",
+    "steps": [
+      "Stand with feet hip-width, bar over midfoot, and hinge down to grip the bar outside your legs.",
+      "Set your back flat, pull slack from the bar, and drive through the floor to stand tall.",
+      "Keep the barbell skimming your legs and maintain a neutral spine throughout the pull."
+    ]
+  },
+  "Deadlift Bent Over Rows": {
+    "kind": "muscle",
+    "steps": [
+      "Hinge forward at the hips with a flat back holding a barbell at shin height.",
+      "Pull the barbell straight up into your lower belly or hip crease.",
+      "Hold your torso angle completely still throughout the rowing motion."
+    ]
+  },
+  "Deadlifts": {
+    "kind": "heavy",
+    "steps": [
+      "Stand with mid-foot under the bar, grip it, and drop hips.",
+      "Drive the floor away, keeping the bar close to your shins.",
+      "Lock your hips and knees at the top with a neutral spine."
+    ]
+  },
+  "Double Kettlebell Bent-Over Row": {
+    "kind": "muscle",
+    "steps": [
+      "Hinge at the hips with a flat back, gripping a kettlebell in each hand below your shoulders.",
+      "Pull the kettlebells to your ribcage by driving your elbows back, then lower with control.",
+      "Maintain a solid hip hinge without letting your lower back round as you row."
+    ]
+  },
+  "Double Kettlebell Clean And Push Press": {
+    "kind": "power",
+    "steps": [
+      "Stand behind two kettlebells, hinge down, and grip the handles with arms loose.",
+      "Clean the bells to your rack, dip your knees, and drive through your heels to press them overhead.",
+      "Use explosive leg drive to pop the bells upward instead of pressing strictly with your shoulders."
+    ]
+  },
+  "Double Kettlebell Front Squat": {
+    "kind": "heavy",
+    "steps": [
+      "Clean two kettlebells to the rack position on your chest.",
+      "Squat down by breaking at the knees and hips simultaneously.",
+      "Keep your elbows high and chest lifted out of the bottom."
+    ]
+  },
+  "Double Kettlebell Squat": {
+    "kind": "muscle",
+    "steps": [
+      "Clean two kettlebells to the front rack position and set your feet shoulder-width apart.",
+      "Sit your hips back and down between your knees until your thighs hit parallel, then drive back up.",
+      "Keep your elbows high and chest tall to prevent the bells from pulling you forward."
+    ]
+  },
+  "Dual Cable Lateral Raise Isometric Hold": {
+    "kind": "hold",
+    "steps": [
+      "Stand between two low cable pulleys holding the handles out at shoulder height.",
+      "Hold the handles completely still at the top position against the resistance.",
+      "Keep your arms parallel to the floor and prevent your shoulders from shrugging."
+    ]
+  },
+  "Dumbbell Bench Press": {
+    "kind": "muscle",
+    "steps": [
+      "Lie flat on a bench holding dumbbells at chest level with feet planted firmly.",
+      "Press the dumbbells straight up over your chest until your arms lock out.",
+      "Lower the weights with control until a deep chest stretch is felt."
+    ]
+  },
+  "Dumbbell Kick Backs": {
+    "kind": "small",
+    "steps": [
+      "Hinge forward with one hand supported on a bench and hold a dumbbell by your ribs.",
+      "Extend your arm straight back behind you until it locks out fully.",
+      "Keep your upper arm pinned parallel to your torso the entire time."
+    ]
+  },
+  "Dumbbell Lateral Raise": {
+    "kind": "small",
+    "steps": [
+      "Stand tall holding dumbbells at your sides with soft knees and slightly unlocked elbows.",
+      "Raise the weights out to your sides leading with your elbows until parallel to the floor.",
+      "Do not shrug your traps or use hip momentum to swing the weights up."
+    ]
+  },
+  "Dumbbell Pullover": {
+    "kind": "muscle",
+    "steps": [
+      "Lie upper back across a flat bench holding one dumbbell straight up over your chest.",
+      "Lower the dumbbell in a smooth arc backward behind your head.",
+      "Keep a slight bend in your elbows and stretch your lats at the bottom."
+    ]
+  },
+  "Dumbbell Shrug": {
+    "kind": "small",
+    "steps": [
+      "Stand tall holding dumbbells at your sides with a neutral grip and fully extended arms.",
+      "Elevate your shoulders straight up toward your ears as high as possible and pause briefly.",
+      "Move strictly straight up and down; do not roll your shoulders backward or forward."
+    ]
+  },
+  "Dumbbell Single Leg RDL": {
+    "kind": "muscle",
+    "steps": [
+      "Stand on one foot holding a dumbbell in the opposite hand with a braced core.",
+      "Hinge forward at the hips, reaching the free leg straight back until torso is parallel.",
+      "Keep your hips square to the ground and maintain a soft bend in the standing knee."
+    ]
+  },
+  "Dumbbell Snatch": {
+    "kind": "power",
+    "steps": [
+      "Stand over a dumbbell with feet shoulder-width and hinge to grip it with one hand.",
+      "Drive through your hips violently, pulling and punching the weight overhead in one motion.",
+      "Lock the dumbbell out directly over your shoulder and stand tall."
+    ]
+  },
+  "Dumbbell Triceps Kickback": {
+    "kind": "small",
+    "steps": [
+      "Hinge forward at the hips with a flat back, pulling your elbow high against your ribs.",
+      "Extend your forearm straight backward until your arm fully locks out parallel to your torso.",
+      "Keep your upper arm completely motionless; hinge strictly at the elbow."
+    ]
+  },
+  "Elevated Diamond Squeeze Push Ups": {
+    "kind": "muscle",
+    "steps": [
+      "Place your feet on an elevated surface and put your hands close together into a diamond shape.",
+      "Lower your chest down toward your hands while keeping your elbows tucked close.",
+      "Squeeze your palms inward against each other as you press back up."
+    ]
+  },
+  "Explosive Push Ups": {
+    "kind": "power",
+    "steps": [
+      "Set up in a standard plank position with hands under shoulders.",
+      "Lower your chest, then press up forcefully to lift hands off the floor.",
+      "Land softly and immediately absorb the impact into the next rep."
+    ]
+  },
+  "Explosive Switching Lunges": {
+    "kind": "power",
+    "steps": [
+      "Step into a lunge stance with both knees bent to ninety degrees.",
+      "Explode upward into the air, switch leg positions mid-flight, and land softly.",
+      "Land quietly on the balls of your feet and absorb shock directly into the next rep."
+    ]
+  },
+  "Feet-Elevated Suspended Inverted Row": {
+    "kind": "muscle",
+    "steps": [
+      "Set suspension straps at waist height and place your feet up on a sturdy box.",
+      "Pull your chest up to the handles by driving your elbows down and back.",
+      "Maintain a rigid plank position from your heels to the top of your head."
+    ]
+  },
+  "Flat Dumbbell Bench Press": {
+    "kind": "muscle",
+    "steps": [
+      "Lie flat on a bench holding dumbbells over your chest with feet firmly planted on the floor.",
+      "Lower the weights with elbows tucked at 45 degrees until dumbbells reach chest level, then press.",
+      "Maintain tight upper-back contact with the bench and keep your wrists straight."
+    ]
+  },
+  "Flat Dumbbell Fly": {
+    "kind": "small",
+    "steps": [
+      "Lie on a flat bench with dumbbells held above your chest, palms facing each other and elbows soft.",
+      "Open your arms out wide in an arc until you feel a comfortable stretch across your chest.",
+      "Maintain the exact same slight elbow bend throughout the entire repetition."
+    ]
+  },
+  "Front Lever Raises": {
+    "kind": "power",
+    "steps": [
+      "Hang from a pull-up bar with straight arms and tight core.",
+      "Raise your straight body up until parallel to the floor.",
+      "Pull down hard on the bar to initiate the movement."
+    ]
+  },
+  "Front Squat": {
+    "kind": "heavy",
+    "steps": [
+      "Rack the bar across your front delts with high elbows and a shoulder-width stance.",
+      "Squat down between your thighs until hip crease drops below knees, keeping chest upright.",
+      "Drive your elbows upward during the ascent to keep the barbell from sliding forward."
+    ]
+  },
+  "Glute-Ham Raise": {
+    "kind": "muscle",
+    "steps": [
+      "Secure your feet between the ankle rollers with knees resting just behind the thigh pad.",
+      "Lower your torso forward under control until horizontal, then curl back up using hamstrings.",
+      "Keep your hips extended and back flat; avoid breaking at the waist to pull yourself up."
+    ]
+  },
+  "Goblet Squat Calf Raises": {
+    "kind": "small",
+    "steps": [
+      "Hold a kettlebell or dumbbell at your chest and sink into a deep squat.",
+      "Rise up onto the balls of your feet to perform a calf raise while holding the squat.",
+      "Lower your heels back down flat while maintaining the deep squat position."
+    ]
+  },
+  "Gymnastic Ring Push-Up": {
+    "kind": "muscle",
+    "steps": [
+      "Set rings low to the ground and grip them firmly in a straight-arm plank position.",
+      "Lower your chest between the rings by bending your elbows, then press back up to lockout.",
+      "Turn the rings slightly outward at the top of each rep to maximize chest and shoulder stability."
+    ]
+  },
+  "Hack Squat": {
+    "kind": "muscle",
+    "steps": [
+      "Position your back and shoulders flat against the pad with feet shoulder-width on the platform.",
+      "Release the safety catches and lower the sled smoothly until your knees bend to ninety degrees.",
+      "Keep your lower back pressed to the pad; do not let your pelvis tuck forward at the bottom."
+    ]
+  },
+  "High Plank To Low Plank": {
+    "kind": "core",
+    "steps": [
+      "Start in a top push-up position with your hands directly under your shoulders.",
+      "Drop down onto one forearm at a time until you are in a low plank.",
+      "Push back up one hand at a time while keeping your torso stable."
+    ]
+  },
+  "High Side Plank Raises": {
+    "kind": "core",
+    "steps": [
+      "Get into a side plank position supported by one hand and the side of your foot.",
+      "Lower your hips toward the floor until they hover just above the ground.",
+      "Drive your hips back up to form a completely straight line from head to heels."
+    ]
+  },
+  "Hyperextension": {
+    "kind": "small",
+    "steps": [
+      "Position yourself face down on the bench with the hip pad just below your pelvic crease.",
+      "Hinge forward at the hips to lower your torso, then raise back up to form a straight line.",
+      "Squeeze your glutes and hamstrings to lift; avoid hyperextending your lumbar spine at the top."
+    ]
+  },
+  "Incline Dumbbell Bench Press": {
+    "kind": "muscle",
+    "steps": [
+      "Lie on an incline bench holding dumbbells over your upper chest with wrists stacked over elbows.",
+      "Lower the weights under control to your upper chest, then drive them back up to lockout.",
+      "Keep your shoulder blades pinched and drive through your chest, not your neck."
+    ]
+  },
+  "Incline Dumbbell Press": {
+    "kind": "muscle",
+    "steps": [
+      "Lie on an incline bench with dumbbells held at the sides of your upper chest.",
+      "Press the dumbbells upward and slightly inward until arms are fully extended.",
+      "Keep your shoulder blades pinned back and elbows tucked at forty-five degrees."
+    ]
+  },
+  "Jumping Muscle Ups": {
+    "kind": "power",
+    "steps": [
+      "Stand on a box under a pull-up bar so the bar rests around forehead height.",
+      "Jump to assist the pull, pull the bar to your sternum, whip your chest over, and press out.",
+      "Turn your wrists over the bar aggressively at the top of the jump."
+    ]
+  },
+  "Kettlebell Swing": {
+    "kind": "power",
+    "steps": [
+      "Stand with feet wider than shoulder-width and grip the kettlebell with both hands.",
+      "Hike the bell back between your legs, then snap your hips forward explosively.",
+      "Let the bell float up to chest height driven entirely by your hip power."
+    ]
+  },
+  "Kroc Row": {
+    "kind": "muscle",
+    "steps": [
+      "Brace one hand on a rack, take a wide stance, and let the dumbbell hang.",
+      "Use your entire body to explosively row the heavy dumbbell to your hip.",
+      "Allow your shoulder blade to fully protract at the bottom of each rep."
+    ]
+  },
+  "L-Sit High Pullups": {
+    "kind": "muscle",
+    "steps": [
+      "Hang from a bar and lift straight legs out to form an L-shape.",
+      "Pull your chest up to the bar while holding the leg position.",
+      "Keep legs locked out parallel to the floor the entire time."
+    ]
+  },
+  "Lateral Handstand Wall Walk": {
+    "kind": "muscle",
+    "steps": [
+      "Kick or walk up into a handstand facing the wall with arms locked out.",
+      "Shift your weight sideways, taking small alternating hand steps along the wall.",
+      "Keep your core hollow and body rigid without arching your lower back."
+    ]
+  },
+  "Lateral To Frontal Raises": {
+    "kind": "small",
+    "steps": [
+      "Stand tall holding two light dumbbells down by your sides.",
+      "Raise the weights out to your sides, bring them together in front, then lower down.",
+      "Keep your arms nearly straight with a soft bend in the elbows throughout."
+    ]
+  },
+  "Laying Hip Raises": {
+    "kind": "core",
+    "steps": [
+      "Lie flat on your back with arms by your sides and legs pointing straight up.",
+      "Contract your lower abs to lift your hips vertically off the floor toward the ceiling.",
+      "Lift straight up using your abs rather than swinging your legs backward."
+    ]
+  },
+  "Laying Leg Flutters": {
+    "kind": "core",
+    "steps": [
+      "Lie on your back with hands under your glutes and lower back pressed down.",
+      "Hover your legs a few inches off the floor and kick in small, rapid alternating pulses.",
+      "Keep your legs straight and toes pointed while maintaining constant core tension."
+    ]
+  },
+  "Laying Leg Raises": {
+    "kind": "core",
+    "steps": [
+      "Lie flat on your back with your legs extended and hands beside your hips.",
+      "Raise both legs together toward the ceiling until hips are at ninety degrees.",
+      "Lower slowly until your heels hover above the floor without arching your lower back."
+    ]
+  },
+  "Leg Extension": {
+    "kind": "small",
+    "steps": [
+      "Sit back into the pad with the padded lever resting across the tops of your lower shins.",
+      "Extend your knees to lift the pad until your legs are straight, pausing briefly at the top.",
+      "Keep your hips down on the seat and avoid kicking the weight up with momentum."
+    ]
+  },
+  "Leg Press": {
+    "kind": "muscle",
+    "steps": [
+      "Sit back in the seat and place your feet shoulder-width apart in the center of the sled.",
+      "Unlock the sled and lower the weight until your knees reach a ninety-degree angle.",
+      "Keep your lower back flat against the pad; never allow your tailbone to tuck or lift."
+    ]
+  },
+  "Leg Press Calf Press": {
+    "kind": "small",
+    "steps": [
+      "Sit in a leg press machine and place the balls of your feet on the lower edge.",
+      "Press the platform away by extending your ankles as far as possible.",
+      "Lower the weight back down slowly until your calves achieve a full stretch."
+    ]
+  },
+  "Legs Down Hold": {
+    "kind": "hold",
+    "steps": [
+      "Lie flat on your back and press your lumbar spine firmly into the floor.",
+      "Hover both straight legs a few inches above the floor and brace your abs hard.",
+      "Keep your lower back glued to the floor without letting it arch upward."
+    ]
+  },
+  "Low Cable Biceps Curl": {
+    "kind": "small",
+    "steps": [
+      "Stand facing a low cable pulley holding the straight bar attachment with an underhand grip.",
+      "Curl the bar toward your chest while keeping your elbows pinned firmly to your sides.",
+      "Control the eccentric descent; do not let the cable pull your arms up or forward."
+    ]
+  },
+  "Lying Barbell Triceps Extension": {
+    "kind": "small",
+    "steps": [
+      "Lie on a flat bench holding a barbell directly above your forehead with an overhand grip.",
+      "Hinge only at your elbows to lower the bar toward the crown of your head, then extend back up.",
+      "Keep your upper arms locked vertical and prevent your elbows from flaring out."
+    ]
+  },
+  "Lying Cable Triceps Extension": {
+    "kind": "small",
+    "steps": [
+      "Lie back on a flat bench facing a low cable with a bar or rope attachment.",
+      "Extend your elbows to press the handle toward the ceiling until locked out.",
+      "Keep your upper arms vertical and fixed in space throughout the rep."
+    ]
+  },
+  "Lying Leg Curl": {
+    "kind": "small",
+    "steps": [
+      "Lie facedown on the machine with the roller pad set just below your calves, holding the handles.",
+      "Curl your heels toward your glutes in a smooth arc through a complete range of motion.",
+      "Keep your hips flat against the bench; do not arch your lower back to hoist the weight."
+    ]
+  },
+  "Machine Flat Chest Press": {
+    "kind": "muscle",
+    "steps": [
+      "Sit back against the pad of a flat chest press machine with handles at mid-chest.",
+      "Press the handles straight out until your arms lock out fully.",
+      "Keep your shoulders pinned back against the pad throughout the movement."
+    ]
+  },
+  "Machine High Row": {
+    "kind": "muscle",
+    "steps": [
+      "Sit tall with chest braced against the support pad and reach up to grip the machine handles.",
+      "Pull the handles down and back toward your lower ribs, driving down through the elbows.",
+      "Keep your chest pinned to the pad so your lats do the work rather than your lower back."
+    ]
+  },
+  "Machine Incline Chest Press": {
+    "kind": "muscle",
+    "steps": [
+      "Sit on an incline chest press machine with your feet flat on the floor.",
+      "Press the handles forward until your arms are fully extended.",
+      "Return the handles with control until your hands align with your upper chest."
+    ]
+  },
+  "Machine Lateral Raise": {
+    "kind": "small",
+    "steps": [
+      "Sit firmly against the back pad with your elbows against the lever pads.",
+      "Raise your elbows outward until they reach shoulder level.",
+      "Pause at parallel and resist the weight on the way down without shrugging."
+    ]
+  },
+  "Machine Overhead Shoulder Press": {
+    "kind": "muscle",
+    "steps": [
+      "Adjust the seat so the handles sit just below shoulder height and brace your core.",
+      "Press the handles overhead until your arms are fully extended without locking elbows.",
+      "Control the descent back to ear level without letting your lower back arch off the pad."
+    ]
+  },
+  "Machine Rear Delt Fly": {
+    "kind": "small",
+    "steps": [
+      "Sit facing the pad with chest braced and handles adjusted level with your shoulders.",
+      "Sweep your hands outward and back in a wide arc, maintaining a fixed soft elbow bend.",
+      "Squeeze the backs of your shoulders without pinching your shoulder blades together early."
+    ]
+  },
+  "Medicine Ball Squat And Throw": {
+    "kind": "power",
+    "steps": [
+      "Stand with feet shoulder-width apart, holding a medicine ball tight against your chest.",
+      "Squat down to parallel, then explode upward and launch the ball straight overhead.",
+      "Use the drive from your legs and hips to propel the ball rather than just pushing with your arms."
+    ]
+  },
+  "Mountain Climbers": {
+    "kind": "cardio",
+    "steps": [
+      "Start in a strong push-up position with a braced core.",
+      "Drive one knee toward your chest, then quickly switch legs.",
+      "Keep your hips level and avoid bouncing up and down."
+    ]
+  },
+  "Negative Muscle Ups": {
+    "kind": "power",
+    "steps": [
+      "Step or jump onto a bar or rings into the top support position with arms locked.",
+      "Lower down slowly through the dip, transition your torso back as chest passes the bar, and hang.",
+      "Fight gravity through the turnover rather than dropping straight into the hang."
+    ]
+  },
+  "Neutral-Grip Lat Pulldown": {
+    "kind": "muscle",
+    "steps": [
+      "Sit with thighs locked under the roller pads, holding a neutral-grip attachment overhead.",
+      "Pull the handle straight down to your upper chest by driving your elbows down and back.",
+      "Keep your torso nearly upright and avoid leaning back excessively to move the load."
+    ]
+  },
+  "Object Carry": {
+    "kind": "carry",
+    "steps": [
+      "Squat down and secure a tight hug or hook grip around the heavy odd object against your chest.",
+      "Stand tall, brace your abdomen, and walk forward using short, controlled strides.",
+      "Keep your torso upright and avoid leaning backward to compensate for the front load."
+    ]
+  },
+  "Overhead Cable Bicep Curl": {
+    "kind": "small",
+    "steps": [
+      "Stand in the center of a dual cable machine with arms raised high.",
+      "Curl the handles toward your ears by flexing your elbows.",
+      "Keep your upper arms parallel to the floor the entire time."
+    ]
+  },
+  "Partner Standing Tire Chest Push": {
+    "kind": "power",
+    "steps": [
+      "Face your partner while holding a heavy tire against your chest in a split stance.",
+      "Explosively press the tire forward away from your chest as hard as possible.",
+      "Keep your core braced tight and your lower back flat throughout the push."
+    ]
+  },
+  "Pike Push Ups": {
+    "kind": "muscle",
+    "steps": [
+      "Assume a push-up position, then walk your feet forward to lift your hips high.",
+      "Lower the top of your head toward the floor by bending your elbows forward.",
+      "Press yourself back up to the starting position by driving through your palms."
+    ]
+  },
+  "Plank Hold": {
+    "kind": "hold",
+    "steps": [
+      "Rest your weight on your forearms and toes with elbows under your shoulders.",
+      "Squeeze your glutes and brace your abs to hold your body rigid.",
+      "Keep your neck neutral by looking straight down at the floor."
+    ]
+  },
+  "Plank Knees To Elbow": {
+    "kind": "core",
+    "steps": [
+      "Assume a standard forearm plank position with your body in a straight line.",
+      "Bring your right knee forward on the outside to touch your right elbow.",
+      "Return your foot to the floor and repeat on the opposite side."
+    ]
+  },
+  "Plank Open And Close": {
+    "kind": "core",
+    "steps": [
+      "Start in a forearm plank position with your feet together on the floor.",
+      "Jump your feet apart wide, then immediately jump them back together.",
+      "Keep your hips completely level and prevent your lower back from sagging."
+    ]
+  },
+  "Plate Loaded Chest Press": {
+    "kind": "muscle",
+    "steps": [
+      "Set seat height so handles align with mid-chest, plant feet, and retract your scapulae.",
+      "Drive the handles forward until your arms reach full extension.",
+      "Lower slowly until you feel a deep chest stretch while keeping shoulders pinned."
+    ]
+  },
+  "Plate-Loaded Leg Extension": {
+    "kind": "small",
+    "steps": [
+      "Sit firmly against the back pad with your shins tucked behind the lower padded roller.",
+      "Extend your legs fully by contracting your quads until your knees lock out straight.",
+      "Keep your pelvis anchored to the seat without bucking your hips off the pad."
+    ]
+  },
+  "Poliquin Lateral Raise": {
+    "kind": "small",
+    "steps": [
+      "Stand upright holding dumbbells at your sides with palms inward.",
+      "Bend elbows to ninety degrees, raise to shoulder height, extend arms straight, and lower.",
+      "Control the eccentric descent with straight arms without shrugging."
+    ]
+  },
+  "Pseudo Push Ups + Pike Hold": {
+    "kind": "muscle",
+    "steps": [
+      "Place hands lower on your ribs in a plank, lean forward, and press up.",
+      "Walk feet in, pike your hips high, and hold a static top position.",
+      "Keep elbows tucked in close to your ribs during the push-up."
+    ]
+  },
+  "Pull-Up": {
+    "kind": "muscle",
+    "steps": [
+      "Grip an overhead bar with hands slightly wider than shoulder width and hang with straight arms.",
+      "Pull yourself up by driving elbows down toward your ribs until your chin clears the bar.",
+      "Avoid swinging or kipping; keep your legs still and your core engaged throughout."
+    ]
+  },
+  "Pull-Up Superset": {
+    "kind": "muscle",
+    "steps": [
+      "Set up under a pull-up bar with your paired movement equipment ready within arm's reach.",
+      "Complete pull-ups with full range of motion, then transition immediately to the paired lift.",
+      "Maintain strict technique on both movements without using momentum as fatigue builds."
+    ]
+  },
+  "Push Ups": {
+    "kind": "muscle",
+    "steps": [
+      "Place your hands slightly wider than shoulder-width apart in a plank position.",
+      "Lower your chest to the floor by bending your elbows at a forty-five-degree angle.",
+      "Press the floor away to return to full arm extension."
+    ]
+  },
+  "Push Ups + Wall Walks": {
+    "kind": "muscle",
+    "steps": [
+      "Perform a standard push-up, then walk feet up a wall into a handstand.",
+      "Walk feet back down and return to the floor for the next rep.",
+      "Keep your core tight and glutes squeezed throughout the transition."
+    ]
+  },
+  "Push-Up": {
+    "kind": "muscle",
+    "steps": [
+      "Set your hands slightly wider than shoulder-width in a rigid high plank position.",
+      "Lower your chest to hover just above the floor, then press through your palms to full lockout.",
+      "Keep your glutes squeezed and spine straight without letting your hips sag."
+    ]
+  },
+  "Reach Ups": {
+    "kind": "core",
+    "steps": [
+      "Lie flat on your back and extend both arms straight up toward the ceiling.",
+      "Lift your shoulder blades off the floor by reaching your fingertips upward.",
+      "Keep your legs still and isolate the contraction entirely in your upper abs."
+    ]
+  },
+  "Rear Delt Flys With Skis": {
+    "kind": "small",
+    "steps": [
+      "Hinge forward at the hips with a flat back holding dumbbells with palms facing back.",
+      "Raise the dumbbells up and back in a sweeping motion resembling ski poles.",
+      "Squeeze your rear deltoids at the top without using momentum from your torso."
+    ]
+  },
+  "Renegade Rows": {
+    "kind": "muscle",
+    "steps": [
+      "Get into a push-up position holding two hexagonal dumbbells on the floor.",
+      "Row one dumbbell up to your ribcage while keeping your torso completely flat.",
+      "Lower the weight slowly and switch arms without letting your hips twist."
+    ]
+  },
+  "Reverse Hyper": {
+    "kind": "muscle",
+    "steps": [
+      "Lie face down with your hips on the edge of the pad and ankles strapped to the lever.",
+      "Squeeze your glutes and hamstrings to lift your legs until in line with your torso.",
+      "Control the swing back under your hips without hyper-extending your lower back."
+    ]
+  },
+  "Reverse Leg Raises": {
+    "kind": "core",
+    "steps": [
+      "Lie face down on a bench with your hips hanging off the edge.",
+      "Lift your legs straight up behind you until they align with your torso.",
+      "Squeeze your glutes and lower back at the top before descending."
+    ]
+  },
+  "Reverse Pec Deck": {
+    "kind": "small",
+    "steps": [
+      "Sit facing the machine pad with hands grasping the handles.",
+      "Sweep your arms straight back by squeezing your rear delts.",
+      "Keep a slight bend in your elbows and avoid using momentum."
+    ]
+  },
+  "Russian Twist": {
+    "kind": "core",
+    "steps": [
+      "Sit on floor, lean back slightly, and lift feet off the ground.",
+      "Rotate your torso to tap the floor or weight beside your hip.",
+      "Keep your chest proud and move from the ribs, not just the arms."
+    ]
+  },
+  "Russian Twists": {
+    "kind": "core",
+    "steps": [
+      "Sit with knees bent, feet elevated slightly, and torso leaned back forty-five degrees.",
+      "Rotate your ribcage from side to side, bringing your hands across your hips.",
+      "Turn with your core rather than just waving your arms back and forth."
+    ]
+  },
+  "Safety Squat Bar Box Squat": {
+    "kind": "heavy",
+    "steps": [
+      "Position a safety squat bar across your upper back and stand in front of a box.",
+      "Push your hips back to sit fully onto the box while keeping your torso upright.",
+      "Pause briefly on the box, then reverse the motion to stand straight up."
+    ]
+  },
+  "Seated Barbell Shoulder Press": {
+    "kind": "heavy",
+    "steps": [
+      "Sit upright on a bench, gripping the bar just outside shoulder width at collarbone height.",
+      "Press the bar vertically overhead to lockout, moving your head slightly back as the bar clears.",
+      "Keep forearms vertical throughout the press and avoid hyperextending your lower back."
+    ]
+  },
+  "Seated Calf Raise": {
+    "kind": "small",
+    "steps": [
+      "Sit with the thigh pad secured across your lower thighs and balls of feet on the platform.",
+      "Lower your heels for a full stretch, then press through the balls of your feet to full height.",
+      "Pause for a beat at the bottom and top instead of bouncing through the reps."
+    ]
+  },
+  "Seated Dumbbell Shoulder Press": {
+    "kind": "muscle",
+    "steps": [
+      "Sit on an upright bench with dumbbells at shoulder height and palms facing forward.",
+      "Press the weights straight overhead until your arms extend fully over your shoulders.",
+      "Lower with control to ear level while keeping your ribs pulled down."
+    ]
+  },
+  "Seated In And Outs": {
+    "kind": "core",
+    "steps": [
+      "Sit on the floor, lean back slightly with hands braced, and hover your bent knees.",
+      "Extend your legs straight out while leaning back, then pull knees back into your chest.",
+      "Move your torso and legs in sync while maintaining continuous tension on the abs."
+    ]
+  },
+  "Seated Leg Curl": {
+    "kind": "small",
+    "steps": [
+      "Sit with knees aligned to the machine pivot and thigh pad locked down snugly over your lap.",
+      "Curl your heels down and back under your seat until your hamstrings reach full contraction.",
+      "Control the weight back up slowly; do not let the weight stack slam between reps."
+    ]
+  },
+  "Seated Leg Flutters": {
+    "kind": "core",
+    "steps": [
+      "Sit tall, lean back slightly with hands braced behind hips, and hover your feet.",
+      "Kick your legs up and down in quick, alternating flutter motions.",
+      "Keep your chest proud and brace your abs without slumping into your shoulders."
+    ]
+  },
+  "Seated Overhead Dumbbell Triceps Extension": {
+    "kind": "small",
+    "steps": [
+      "Sit upright on a low-back bench holding one dumbbell vertically overhead with both hands.",
+      "Bend your elbows to lower the weight behind your head until forearms pass horizontal.",
+      "Keep your upper arms pinned close to your head and avoid arching your lower back."
+    ]
+  },
+  "Side Boat Hold Crunches": {
+    "kind": "core",
+    "steps": [
+      "Balance on one glute cheek with torso leaned back and straight legs hovering at an angle.",
+      "Pull your knees toward your chest while crunching your side torso toward your thighs.",
+      "Extend your body back out to the hover without letting your feet touch the floor."
+    ]
+  },
+  "Side Medball Throws": {
+    "kind": "power",
+    "steps": [
+      "Stand perpendicular to a solid wall holding a medicine ball at your back hip.",
+      "Rotate your hips violently toward the wall and throw the ball with maximum intent.",
+      "Pivot off your back foot and transfer power from your hips into your hands."
+    ]
+  },
+  "Side Plank Reach Throughs": {
+    "kind": "core",
+    "steps": [
+      "Set up in a forearm side plank with feet stacked and hips lifted high.",
+      "Reach your top hand under your ribs, rotating your torso toward the floor, then open back up.",
+      "Keep your hips elevated and stable throughout the entire rotation."
+    ]
+  },
+  "Side To Side Jump Squats": {
+    "kind": "power",
+    "steps": [
+      "Stand with feet shoulder-width apart and arms in front of your chest.",
+      "Lower into a partial squat and explosively jump laterally, landing softly in a squat.",
+      "Reverse direction immediately upon landing while keeping your knees tracking out."
+    ]
+  },
+  "Single Leg Deadlift": {
+    "kind": "muscle",
+    "steps": [
+      "Stand tall on one leg with a slight knee bend, holding weights at your sides.",
+      "Hinge forward at the hips while kicking your back leg straight behind your torso.",
+      "Keep your hips level and back flat, then squeeze your glute to return upright."
+    ]
+  },
+  "Single Leg Squat": {
+    "kind": "muscle",
+    "steps": [
+      "Stand on one leg with the opposite foot hovering off the floor in front of you.",
+      "Push your hips back and bend your standing knee to lower down with control.",
+      "Drive through the midfoot to stand, keeping your knee tracking over your toes."
+    ]
+  },
+  "Single-Arm Cable Lateral Raise": {
+    "kind": "small",
+    "steps": [
+      "Stand sideways to a low cable pulley and grab the handle with your outside hand.",
+      "Raise your arm out to the side until it reaches shoulder height.",
+      "Control the weight smoothly back down without swinging your torso."
+    ]
+  },
+  "Single-Arm Kettlebell Row": {
+    "kind": "muscle",
+    "steps": [
+      "Support your upper body on a bench with one hand and knee.",
+      "Pull the kettlebell to your hip by driving your elbow past your ribs.",
+      "Keep your torso square to the floor without twisting your spine."
+    ]
+  },
+  "Skull Crushers": {
+    "kind": "small",
+    "steps": [
+      "Lie on a bench holding an ez-bar or dumbbells straight up over your shoulders.",
+      "Bend your elbows to lower the weight down toward your forehead.",
+      "Keep your upper arms completely still and extend only from your elbows."
+    ]
+  },
+  "Skull Crushers + Diamond Elevated Push Ups": {
+    "kind": "muscle",
+    "steps": [
+      "Lie on a bench, lower the bar toward your forehead, and press up.",
+      "Move to the floor with hands close together on an elevated surface for push-ups.",
+      "Keep your upper arms locked in place during the tricep extension."
+    ]
+  },
+  "Sled Sprint": {
+    "kind": "carry",
+    "steps": [
+      "Attach a harness to your waist or grip the handles of a loaded sled.",
+      "Drive hard into the floor and sprint forward as fast as possible.",
+      "Keep your chest leaning slightly forward and maintain a high step frequency."
+    ]
+  },
+  "Spider Bench Dumbbell Front Raise": {
+    "kind": "small",
+    "steps": [
+      "Lie chest-down on an incline bench with dumbbells hanging down in an overhand grip.",
+      "Raise both dumbbells forward and upward until parallel to the floor.",
+      "Pause briefly at the top without lifting your chest off the pad."
+    ]
+  },
+  "Staggered Romanian Deadlift": {
+    "kind": "muscle",
+    "steps": [
+      "Stand with one foot stepped slightly back and resting on its toes for balance.",
+      "Hinge at your hips and push your butt back while lowering the weights down.",
+      "Keep most of your weight on your front leg and feel a stretch in your hamstring."
+    ]
+  },
+  "Standing Cable Crossover Curl": {
+    "kind": "small",
+    "steps": [
+      "Stand centered between two high pulleys holding the stirrup handles with arms outstretched.",
+      "Curl the handles toward your ears while keeping your upper arms parallel to the floor.",
+      "Lock your elbows in place; do not let your upper arms drop down or drift forward."
+    ]
+  },
+  "Standing Cross-Body Dumbbell Hammer Curl": {
+    "kind": "small",
+    "steps": [
+      "Stand tall holding dumbbells at your sides with a neutral grip.",
+      "Curl one dumbbell across your torso toward the opposite collarbone.",
+      "Keep your elbow pinned in place and avoid swinging your shoulders."
+    ]
+  },
+  "Standing Dumbbell Preacher Curl": {
+    "kind": "small",
+    "steps": [
+      "Stand behind a preacher bench with the back of your upper arm flush against the angled pad.",
+      "Curl the dumbbell upward toward your shoulder while keeping your arm glued to the pad.",
+      "Lower the weight fully under control without letting the elbow hyperextend at the bottom."
+    ]
+  },
+  "Standing Vertical Chest Press": {
+    "kind": "muscle",
+    "steps": [
+      "Stand facing away from a cable station or leverage machine holding the handles.",
+      "Press the handles straight forward at chest height in a split stance.",
+      "Brace your core hard to prevent your lower back from arching."
+    ]
+  },
+  "Star Crunches": {
+    "kind": "core",
+    "steps": [
+      "Lie on your back with arms and legs spread out wide in an X shape.",
+      "Contract your abs to lift your torso and pull your knees into your chest simultaneously.",
+      "Open back up under control without letting your heels or shoulders rest on the floor."
+    ]
+  },
+  "Switching Mountain Climbers": {
+    "kind": "cardio",
+    "steps": [
+      "Set up in a high plank position with hands directly under your shoulders.",
+      "Drive one knee toward your chest and switch leg positions rapidly in a running motion.",
+      "Keep your hips level and shoulders pinned directly over your wrists."
+    ]
+  },
+  "Thrusters": {
+    "kind": "power",
+    "steps": [
+      "Hold a barbell at your shoulders and squat down until your hip crease breaks parallel.",
+      "Drive up explosively out of the hole and use that momentum to press the bar overhead.",
+      "Lock your arms out directly overhead as you finish standing."
+    ]
+  },
+  "Trap Bar Deadlift": {
+    "kind": "heavy",
+    "steps": [
+      "Step inside the trap bar, grip the handles, and drop your hips.",
+      "Drive through the floor to stand tall with shoulders back.",
+      "Keep your chest up and shins relatively vertical."
+    ]
+  },
+  "Triceps Cable Pushdown & French Press Superset": {
+    "kind": "small",
+    "steps": [
+      "Attach a rope to a high cable and stand upright with elbows pinned to your sides.",
+      "Perform pushdowns to lockout, then immediately face away and press the rope overhead.",
+      "Keep your upper arms stationary in both positions; isolate strictly at the elbows."
+    ]
+  },
+  "Typewriter Archer Push Ups": {
+    "kind": "muscle",
+    "steps": [
+      "Take a wide hand stance on the floor.",
+      "Lower your chest toward one hand while straightening the opposite arm.",
+      "Slide across the bottom position to press up from the other side."
+    ]
+  },
+  "Underhand Barbell Row": {
+    "kind": "muscle",
+    "steps": [
+      "Hinge at your hips with a flat back, gripping the bar underhand at shoulder width.",
+      "Pull the bar into your lower belly, keeping your elbows tucked tight against your sides.",
+      "Maintain your hip hinge angle; do not stand up as the barbell reaches your body."
+    ]
+  },
+  "Weighted Pull Ups": {
+    "kind": "muscle",
+    "steps": [
+      "Attach weight to a belt or hold a dumbbell between your feet.",
+      "Pull your chest to the bar by driving elbows down and back.",
+      "Control the descent all the way to a full dead hang."
+    ]
+  },
+  "Wide Rows": {
+    "kind": "muscle",
+    "steps": [
+      "Bend over at the hips with a flat back holding a barbell or cable bar wide.",
+      "Pull the weight toward your upper chest by flaring your elbows straight out.",
+      "Squeeze your upper back and rear delts hard at the top of the pull."
+    ]
+  }
+}
