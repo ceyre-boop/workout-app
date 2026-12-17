@@ -1,0 +1,114 @@
+{
+  "videoId": "uDb-K_j1W0s",
+  "coachId": "tread-athletics",
+  "day": "Upper Body",
+  "title": "6 Upper Body Lifts For Pitchers",
+  "author": "Tread Athletics",
+  "speaker": "John Lantigua",
+  "summary": "This session outlines six essential upper body exercises for pitchers, focusing on shoulder deceleration, scapular mobility, and elbow stability to improve performance and prevent injury.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Shoulder Internal Rotation Eccentric",
+      "startTime": "01:26",
+      "sets": null,
+      "reps": "accumulate 1 minute",
+      "restSeconds": null,
+      "tempo": "slow on the way down",
+      "cues": [
+        "Strengthen the posterior capsule",
+        "Rib cage and abdominals down",
+        "Use bench for support",
+        "Help yourself on the way up"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Full Range Of Motion Pull Up",
+      "startTime": "04:14",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": "Slow down",
+      "cues": [
+        "Teach scaps to flow upward",
+        "Strengthen the lats",
+        "Go through full range",
+        "Use straps to save forearms"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Parallette Push Up",
+      "startTime": "08:05",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Lock out the wrists",
+        "Deep range of motion",
+        "45-degree angle for bars",
+        "Full scap retraction/protraction"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Corkscrew Row",
+      "startTime": "10:59",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": "Slow down",
+      "cues": [
+        "Three point setup",
+        "Full scapular movement",
+        "Internal rotation at bottom",
+        "Tension through the core"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Landmine Press",
+      "startTime": "12:07",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": "Hold for a second at top",
+      "cues": [
+        "Target the serratus anterior",
+        "Brace abdominals",
+        "Bar in line with shoulder",
+        "Can use bamboo bar variation"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Single Arm Bicep Eccentric",
+      "startTime": "15:27",
+      "sets": null,
+      "reps": "accumulate 1 minute",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Help the arm decelerate",
+        "Incline bench at 45-65 degrees",
+        "Resist the load",
+        "Protect the UCL"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Upper body work provides arm health and more output if done correctly.",
+    "Timing of lifts relative to your throwing cycle is critical.",
+    "Focus on quality and range of motion over just counting reps.",
+    "The weight room should help in-game performance, not just build muscle.",
+    "Advanced variations like the bamboo bar require significant prior gym experience."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:22:53.868Z"
+  }
+}

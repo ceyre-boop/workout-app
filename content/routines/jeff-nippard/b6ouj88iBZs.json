@@ -1,0 +1,146 @@
+{
+  "videoId": "b6ouj88iBZs",
+  "coachId": "jeff-nippard",
+  "day": "Push",
+  "title": "The Perfect Push Workout (According To Science)",
+  "author": "Jeff Nippard",
+  "speaker": "Jeff Nippard",
+  "summary": "A 7-exercise push workout routine focusing on the chest, shoulders, and triceps with a mix of heavy compound lifts, isolation exercises, and an intensity finisher.",
+  "rounds": null,
+  "warmup": [
+    "5 minutes on treadmill or StairMaster",
+    "Dynamic stretches (arm swings and cable external rotations)"
+  ],
+  "exercises": [
+    {
+      "name": "Incline Barbell Press",
+      "startTime": "00:21",
+      "sets": 3,
+      "reps": "8, 5, 15",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Use a grip just outside shoulder width",
+        "Bring the bar down to the highest contact point on upper chest",
+        "Keep the barbell stacked over your shoulder joint",
+        "Find an elbow tuck angle that feels comfortable (0 to 30 degrees)"
+      ],
+      "quote": {
+        "time": "00:27",
+        "text": "This is a unique undulating set pattern where the first working set uses your moderate weight for 8 reps"
+      }
+    },
+    {
+      "name": "Machine Shoulder Press",
+      "startTime": "03:04",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Lower arms to break parallel with the floor or slightly below",
+        "Set seat high enough for a deep stretch",
+        "Use a thumbless grip for better mind-muscle connection",
+        "Maintain constant tension without fully locking out at the top"
+      ],
+      "quote": {
+        "time": "03:14",
+        "text": "I opted for a machine press here, just tends to be less fatiguing on the body as a whole"
+      }
+    },
+    {
+      "name": "Floor Reset Skullcrusher",
+      "startTime": "04:18",
+      "sets": 3,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep the bar behind your eye line at full elbow extension",
+        "Control the negative at least halfway down",
+        "Let the weight come to a complete dead stop on the floor between reps"
+      ],
+      "quote": {
+        "time": "04:27",
+        "text": "This is a much more strength-focused movement for the triceps"
+      }
+    },
+    {
+      "name": "Bent-Over Cable Flye",
+      "startTime": "05:39",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Bend forward at the hips",
+        "Fly in a straight downward motion relative to your torso",
+        "Lean forward over cables to maintain balance and chest tension"
+      ],
+      "quote": {
+        "time": "05:44",
+        "text": "For this one, you want to bend forward at the hips and fly in a straight downward motion"
+      }
+    },
+    {
+      "name": "Machine Lateral Raise",
+      "startTime": "06:34",
+      "sets": 3,
+      "reps": "20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Perform reps 1 to 5 with a slow 5-second lowering phase",
+        "Perform reps 6 to 20 with constant tension",
+        "Avoid pausing at the top or bottom of the movement"
+      ],
+      "quote": {
+        "time": "06:41",
+        "text": "We're splitting the reps up so that the first five reps are slow eccentrics"
+      }
+    },
+    {
+      "name": "Plate Front Raise",
+      "startTime": "07:16",
+      "sets": 2,
+      "reps": "15-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Steer the wheel plate while lifting to internally rotate the shoulder",
+        "Target the middle segment between front and side delts"
+      ],
+      "quote": {
+        "time": "07:49",
+        "text": "We're aiming for here by steering the wheel as we do front raises with the plate"
+      }
+    },
+    {
+      "name": "Diamond Push-Up",
+      "startTime": "08:25",
+      "sets": 1,
+      "reps": "to failure",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Position hands in a diamond shape to maximize triceps engagement",
+        "Control the tempo without free-falling on the descent",
+        "Keep strict form until reaching full failure"
+      ],
+      "quote": {
+        "time": "08:26",
+        "text": "We're finishing things off with one all-out set to failure on the diamond push-up"
+      }
+    }
+  ],
+  "coachNotes": [
+    "Prioritize incline press over flat bench press if upper chest growth is your primary goal.",
+    "Use machine exercises after heavy compounds to push close to failure with less fatigue.",
+    "Internal rotation during front raises shifts work away from front delts onto side delts.",
+    "Finish workouts with an AMRAP set to maximize volume without affecting subsequent sets."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:13:43.837Z"
+  }
+}

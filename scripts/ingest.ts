@@ -29,12 +29,27 @@ const HOWTO = join(ROOT, "content", "howto.json");
 const REPORT = join(ROOT, "content", "ingest-report.md");
 // The free tier allows about 20 requests a day for each model, so when one is used up for the
 // day the next takes over. Which model watched a video is saved with its routine.
-const WATCH_MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash", "gemini-3.5-flash"];
-const TEXT_MODELS = ["gemini-3.5-flash-lite", ...WATCH_MODELS];
+// QUOTE_MODELS write down what the coach says word for word. The two after them got the same
+// exercises, sets and reps on a test video (DXL18E7QRbk, 2026-12-17), but their quotes were
+// paraphrased or read off the screen, so those are dropped (R9).
+const QUOTE_MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-3.6-flash"];
+const WATCH_MODELS = [...QUOTE_MODELS, "gemini-3-flash-preview", "gemini-3.5-flash-lite"];
+const TEXT_MODELS = ["gemini-3.5-flash-lite", ...QUOTE_MODELS];
 const usedUp = new Set<string>();
 const CONCURRENCY = 3;
 
-type SourceVideo = { id: string; title: string; author: string; day: string };
+type SourceVideo = {
+  id: string;
+  title: string;
+  author: string;
+  day: string;
+  /** The video holds several sessions: keep only this many exercises, the first session. */
+  first?: number;
+  /** One work time the coach gives for every round, used where an exercise has no reps. */
+  work?: string;
+  /** Looked at by hand and left out, with the reason. */
+  skip?: string;
+};
 type SourceCoach = {
   id: string;
   name: string;
@@ -149,6 +164,10 @@ async function ask(label: string, apiKey: string, models: string[], body: object
 //  R8 rounds kept only as a whole number 2-6. Replies from before the prompt asked for it: taken
 //     from the speaker's own advice when it says "N rounds". The app uses it on circuit days only.
 //  R7 quotes: time must look like M:SS / H:MM:SS; text cut to 25 words.
+//  R9 quotes are kept only from QUOTE_MODELS; the other models don't quote word for word.
+//  R10 a video with several workouts can come back as a list: the first is used, and the report says so.
+//  R11 hand notes in sources.json: "skip" drops a video, "first" keeps the first session of
+//     several, "work" is the round length the coach gives once for every round.
 const TIME = /^(\d{1,2}:)?\d{1,2}:\d{2}$/;
 
 function titleCase(s: string) {
@@ -182,6 +201,7 @@ function clean(
   video: SourceVideo,
 ): { ok: true; data: object; flag: string } | { ok: false; why: string } {
   const env = JSON.parse(raw) as { status: number; body: string; model: string; savedAt: string };
+  if (video.skip) return { ok: false, why: `R11 ${video.skip}` };
   if (env.status !== 200) return { ok: false, why: `R1 HTTP ${env.status}` };
   let parsed: Record<string, unknown>;
   try {
@@ -191,11 +211,14 @@ function clean(
   } catch {
     return { ok: false, why: "R1 reply was not JSON" };
   }
+  const several = Array.isArray(parsed) ? parsed.length : 1;
+  if (Array.isArray(parsed)) parsed = (parsed[0] ?? {}) as Record<string, unknown>;
   const speaker = typeof parsed.speaker === "string" ? parsed.speaker.trim() : "";
   const flag =
-    speaker && !coach.match.some((m) => speaker.toLowerCase().includes(m.toLowerCase()))
+    (several > 1 ? `; first of ${several} workouts in the video` : "") +
+    (speaker && !coach.match.some((m) => speaker.toLowerCase().includes(m.toLowerCase()))
       ? `; check: speaker named "${speaker}"`
-      : "";
+      : "");
   const exercises: CleanExercise[] = [];
   for (const e of (Array.isArray(parsed.exercises) ? parsed.exercises : []) as Record<string, unknown>[]) {
     const name = str(e.name, 60);
@@ -208,7 +231,7 @@ function clean(
     const q = e.quote as { time?: unknown; text?: unknown } | null;
     const qText = q && typeof q.text === "string" ? q.text.trim().split(/\s+/) : [];
     const quote =
-      q && time(q.time) && qText.length && qText[0]
+      q && QUOTE_MODELS.includes(env.model) && time(q.time) && qText.length && qText[0]
         ? { time: time(q.time)!, text: qText.length > 25 ? qText.slice(0, 25).join(" ") + "…" : qText.join(" ") }
         : null;
     const item: CleanExercise = {
@@ -233,6 +256,8 @@ function clean(
   }
   if (parsed.isWorkout !== true || exercises.length < 2)
     return { ok: false, why: `R2 not a walk-through workout (isWorkout=${parsed.isWorkout}, ${exercises.length} exercises)` };
+  if (video.first) exercises.splice(video.first);
+  if (video.work) for (const e of exercises) e.reps ??= video.work;
   const notes = list(parsed.coachNotes, 5, 200);
   const rounds = "rounds" in parsed ? parsed.rounds : Number(notes.join(" ").match(/\b(\d) (?:full )?rounds\b/i)?.[1]);
   return {
@@ -265,10 +290,12 @@ mkdirSync(RAW, { recursive: true });
 
 if (!cleanOnly && !howtoOnly) {
   const apiKey = key();
+  const watched = (c: SourceCoach) => c.videos.filter((v) => existsSync(join(RAW, `${v.id}.json`))).length;
   const todo = coaches
     .filter((c) => !only || c.id === only)
-    .flatMap((c) => c.videos.map((v) => ({ c, v })))
-    .filter(({ v }) => !existsSync(join(RAW, `${v.id}.json`)));
+    .flatMap((c) => c.videos.filter((v) => !existsSync(join(RAW, `${v.id}.json`))).map((v, i) => ({ c, v, i })))
+    // One video per coach first, coaches with no day yet at the front, so a short day of quota still adds sports.
+    .sort((a, b) => a.i + watched(a.c) - (b.i + watched(b.c)));
   console.log(`${todo.length} videos to watch`);
   let i = 0;
   await Promise.all(
@@ -288,7 +315,7 @@ if (!cleanOnly && !howtoOnly) {
 const lines = [
   "# Ingest report",
   "",
-  `Run ${new Date().toISOString()}. Rules R1-R8 are at the top of scripts/ingest.ts.`,
+  `Run ${new Date().toISOString()}. Rules R1-R11 are at the top of scripts/ingest.ts.`,
   "",
   "| Coach | Day | Video | Result |",
   "| --- | --- | --- | --- |",

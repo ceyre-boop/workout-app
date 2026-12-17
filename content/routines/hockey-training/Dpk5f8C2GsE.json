@@ -1,0 +1,157 @@
+{
+  "videoId": "Dpk5f8C2GsE",
+  "coachId": "hockey-training",
+  "day": "Upper Body + Core",
+  "title": "Hockey Upper Body + Core Workout [Push + Pull] 🏒",
+  "author": "Hockey Training",
+  "speaker": "Coach Connor",
+  "summary": "This video runs through a push-pull core workout designed for hockey players to build upper body strength and improve shot power.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Flat DB Bench Press",
+      "startTime": "00:45",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "increase working range of motion",
+        "strengthen chest, anterior deltoids and triceps",
+        "stay strong on the puck",
+        "stay strong in front of the net"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bent Over BB Row",
+      "startTime": "01:12",
+      "sets": null,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "utilize a pronated or overhand grip",
+        "train posterior chain of the body",
+        "drive elbows straight back",
+        "pinch shoulder blades at the top"
+      ],
+      "quote": null
+    },
+    {
+      "name": "One Hand Elevated MB Push Ups",
+      "startTime": "01:57",
+      "sets": null,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "exercise for your pressing muscles",
+        "excellent for shoulder stability",
+        "train shoulder stabilizers"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Seated Cable Rows",
+      "startTime": "03:36",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "feel a stretch in your lat",
+        "full length range of motion",
+        "drive elbows straight back",
+        "pinch shoulder blades at the back"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Standing DB Shoulder Press",
+      "startTime": "04:09",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "stand up, stand strong",
+        "have a good posture",
+        "drive the dumbbells straight up",
+        "lower them down with control"
+      ],
+      "quote": null
+    },
+    {
+      "name": "One Arm DB Rows",
+      "startTime": "04:51",
+      "sets": null,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "train lats, rotator cuffs and grip strength",
+        "additional core stability training stimulus",
+        "full range of motion",
+        "pull your shoulder blade towards your spine"
+      ],
+      "quote": null
+    },
+    {
+      "name": "DB Renegade Row",
+      "startTime": "05:50",
+      "sets": null,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "get in a push-up position holding dumbbells",
+        "force you to have extreme core stability",
+        "massive core stiffness"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Alt. Stability Ball Step Offs",
+      "startTime": "06:30",
+      "sets": null,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "inner core muscles are getting hit",
+        "training the body in a unilateral sense",
+        "keep your butt in the air",
+        "touch your toes to the ground"
+      ],
+      "quote": null
+    },
+    {
+      "name": "DB Squat-Curl-Press",
+      "startTime": "07:12",
+      "sets": null,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "using our pulling muscles",
+        "using our pushing muscles",
+        "using our core muscles",
+        "total body conditioning effect"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Rest 2 to 3 minutes between triplexes, and repeat each triplex 3 to 4 times.",
+    "Sets, reps, and rest time can be found in the video description.",
+    "When you have a strong back, you have a hard shot.",
+    "Standing versions of overhead presses are better than seated versions because they force you to keep your core stable.",
+    "Click the link in the comment section for more hockey training programs."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:30:16.375Z"
+  }
+}

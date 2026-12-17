@@ -69,7 +69,10 @@ export function planSet(reps: string, opts: { timed?: boolean; eachSide?: boolea
 
 type Said = { sets: number | null; reps: string | null; restSeconds: number | null };
 
-export function planCoachMove(m: Said, kind: Kind, isCircuit: boolean): MovePlan {
+/** From this many exercises on, a set count we pick is 2, so the day still fits in a gym visit. */
+export const LONG_DAY = 10;
+
+export function planCoachMove(m: Said, kind: Kind, isCircuit: boolean, isLong = false): MovePlan {
   const d = DEFAULTS[kind];
   const ours: MovePlan["ours"] = [];
   if (m.sets == null) ours.push("sets");
@@ -80,7 +83,9 @@ export function planCoachMove(m: Said, kind: Kind, isCircuit: boolean): MovePlan
   // "10, 8, 6, 4, 2" is one number per set.
   const perSet = said.split(/\s*,\s*/);
   const split = perSet.length > 1 && perSet.every((r) => /^\d+$/.test(r)) && (m.sets == null || m.sets === perSet.length);
-  const n = m.sets ?? (split ? perSet.length : isCircuit ? 1 : d.sets);
+  // "20 effective reps" is the total for the exercise, reached with short pauses: one long set.
+  const total = /\beffective\b/i.test(said);
+  const n = m.sets ?? (split ? perSet.length : isCircuit || total ? 1 : isLong ? 2 : d.sets);
   if (split && m.sets == null) ours.splice(ours.indexOf("sets"), 1);
 
   const one = planSet(said);
@@ -92,8 +97,9 @@ export function planCoachMove(m: Said, kind: Kind, isCircuit: boolean): MovePlan
   };
 }
 
-/** A follow-along: most moves are one short timed burst with a short rest. */
-export function isCircuitDay(moves: Said[]) {
+/** A follow-along: most moves are one short timed burst with a short rest, or it is all cardio with no numbers given. */
+export function isCircuitDay(moves: (Said & { kind?: Kind })[]) {
+  if (moves.length >= 4 && moves.every((m) => m.kind === "cardio" && m.sets == null && m.reps == null)) return true;
   const bursts = moves.filter(
     (m) =>
       (m.reps != null && parseSeconds(m.reps) != null && (m.sets ?? 1) === 1) ||

@@ -1,0 +1,108 @@
+{
+  "videoId": "zD266B2jk0s",
+  "coachId": "athlean-x",
+  "day": "Chest",
+  "title": "The PERFECT Chest Workout (2025 EDITION)",
+  "author": "ATHLEAN-X™",
+  "speaker": "Jeff Cavaliere",
+  "summary": "This video outlines the first of two science-based chest workouts designed to target all regions of the pectoral muscles using an optimal weekly volume and intensity.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Banded External Rotation",
+      "startTime": "03:55",
+      "sets": 2,
+      "reps": "10-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Warm up the shoulder",
+        "Keep the humerus centered",
+        "Keep intensity submaximal"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Incline Dumbbell Bench Press",
+      "startTime": "05:29",
+      "sets": 3,
+      "reps": "5-8",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Use heavy weights",
+        "Keep the incline angle low",
+        "Hit the upper chest"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Crossovers",
+      "startTime": "06:24",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Lean back between reps",
+        "Get the chest front and center",
+        "Take it to failure plus partials"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Dumbbell Floor Flyes",
+      "startTime": "07:30",
+      "sets": 3,
+      "reps": "8-10",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Use a mechanical dropset",
+        "Take it to eccentric failure",
+        "Tuck elbows in for partials"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Deficit 1.5 Rep Pushup Ladder",
+      "startTime": "08:42",
+      "sets": 1,
+      "reps": "to failure",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Sink lower than the floor",
+        "Hold the bottom position",
+        "Add one second each rep"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bodyweight Dips",
+      "startTime": "09:55",
+      "sets": 1,
+      "reps": "to failure",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Unshrug your shoulders",
+        "Keep chest out",
+        "Add partial reps at the end"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Train muscle groups twice a week for better growth than once a week.",
+    "Target 12 to 24 total sets per week for the chest.",
+    "Perform primer exercises at a sub-maximal level to avoid fatigue.",
+    "Prioritize heavy lifting to drive progress and maintain strength over time.",
+    "Rest 1 to 3 minutes between working sets."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:30:25.122Z"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "videoId": "nxisr1AalNc",
+  "coachId": "jeff-nippard",
+  "day": "Full Body",
+  "title": "The Most Effective FULL BODY Workout For Muscle Growth",
+  "author": "Jeff Nippard",
+  "speaker": "Jeff Nippard",
+  "summary": "This video details a leg-focused, full body workout routine incorporating compound and isolation exercises designed for a high-frequency training split.",
+  "rounds": null,
+  "warmup": [
+    "5-10 minutes on elliptical or stairmaster",
+    "3-4 minutes of dynamic stretching",
+    "Foam roll any tight areas"
+  ],
+  "exercises": [
+    {
+      "name": "Squat",
+      "startTime": "01:02",
+      "sets": 4,
+      "reps": "4",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Leave 2-3 reps in the tank (RPE 7-8)",
+        "Screw your feet into the floor",
+        "Take a deep breath deep into your gut"
+      ],
+      "quote": {
+        "time": "01:09",
+        "text": "by the time you get to the fourth set, you should still have about two or three reps left in the tank."
+      }
+    },
+    {
+      "name": "Incline Dumbbell Press",
+      "startTime": "03:29",
+      "sets": 3,
+      "reps": "8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Tuck elbows slightly more than usual",
+        "Bring dumbbells down and forward",
+        "Press up and back toward your face"
+      ],
+      "quote": {
+        "time": "05:03",
+        "text": "you want to think about bringing the dumbbells down and forward and then pressing them up and back toward your face."
+      }
+    },
+    {
+      "name": "Lying Leg Curl",
+      "startTime": "05:09",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use knee flexion to target short head of biceps femoris",
+        "Control movement to avoid excessive muscle damage"
+      ],
+      "quote": {
+        "time": "05:40",
+        "text": "if you want to hit all four heads of the hamstrings, you simply need to do some kind of knee flexion-based movement."
+      }
+    },
+    {
+      "name": "Lat Pulldown",
+      "startTime": "06:13",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Stimulate upper back without causing excessive systemic fatigue"
+      ],
+      "quote": {
+        "time": "06:16",
+        "text": "the key is stimulating the desired muscle group without generating too much overall fatigue."
+      }
+    },
+    {
+      "name": "EZ Bar Bicep Curl",
+      "startTime": "07:13",
+      "sets": 3,
+      "reps": "12/12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Swing the bar out in an arc",
+        "Drive pinky finger up into the bar to emphasize supination"
+      ],
+      "quote": {
+        "time": "07:50",
+        "text": "swinging the bar out in an arc rather than curling it back toward my chest."
+      }
+    },
+    {
+      "name": "Hanging Leg Raise",
+      "startTime": "08:00",
+      "sets": 3,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Bring legs up toward the chest"
+      ],
+      "quote": {
+        "time": "08:05",
+        "text": "any complete ab routine should include at least one exercise that brings the legs up toward the chest."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Leave 2-3 reps in the tank on heavy compound lifts during high-frequency splits to manage fatigue.",
+    "Alternate upper and lower body movements to allow longer recovery between sets for the same muscle group.",
+    "Select non-damaging exercise variations (like leg curls) before days involving heavy hinges.",
+    "Use high-intensity techniques (such as drop sets) primarily on smaller muscles like biceps.",
+    "Train abs directly with dedicated flexion/leg-raise exercises, as heavy squats do not sufficiently activate the rectus abdominis."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:12:33.255Z"
+  }
+}

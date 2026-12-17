@@ -1,0 +1,107 @@
+{
+  "videoId": "sBOTw365OIk",
+  "coachId": "tread-athletics",
+  "day": "Full Body",
+  "title": "These 6 Lifts are Non-Negotiable For Pitchers",
+  "author": "Tread Athletics",
+  "speaker": "John Lantigua",
+  "summary": "This session covers six non-negotiable strength training exercises for baseball pitchers, with coaching tips on how each movement translates to pitching mechanics and force production.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Safety Bar Reverse Lunge",
+      "startTime": "00:43",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "land in split squat position",
+        "step back and lunge back",
+        "drive up and down with a lot of force"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Sled Push / Drag",
+      "startTime": "02:38",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "minimal spine compression",
+        "arms straight to press up and get stability",
+        "get through hip flexion and drive to big toe"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Single Leg DB RDL",
+      "startTime": "07:26",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "lengthen the hamstring",
+        "minimal displacement of the knee going forward",
+        "drive back so hamstring and glutes stretch"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Nordic ISO",
+      "startTime": "09:19",
+      "sets": null,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "isometrically contract",
+        "squeeze glutes and hold",
+        "go a little bit lower"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Reverse Crunch",
+      "startTime": "11:43",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "resisting spinal extension",
+        "hold flexion",
+        "roll spine down one vertebra at a time"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Trunk Rotation",
+      "startTime": "13:36",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "isolates the trunk really well",
+        "allow trunk to draw back as far as you can",
+        "rotate really fast in the other direction"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Assess individual needs before programming.",
+    "Do not overfatigue or do excessive sets of one exercise.",
+    "Follow personalized individualized assessments and programs.",
+    "Seek professional coaching guidance from Tread Athletics if unsure."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:28:15.226Z"
+  }
+}

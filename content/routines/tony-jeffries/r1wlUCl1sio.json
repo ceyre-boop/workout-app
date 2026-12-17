@@ -1,0 +1,136 @@
+{
+  "videoId": "r1wlUCl1sio",
+  "coachId": "tony-jeffries",
+  "day": "30-Min Boxing",
+  "title": "30 Minutes FULL Boxing Workout | Follow Along",
+  "author": "Tony Jeffries",
+  "speaker": null,
+  "summary": "This 30-minute shadowboxing session consists of eight 3-minute rounds that emphasize boxing technique, footwork, and core strength. It trains speed, explosive power, and defensive reflexes through timed intervals with no equipment required.",
+  "rounds": null,
+  "warmup": [
+    "Jogging on the spot",
+    "Big arm circles forward",
+    "Big arm circles backward",
+    "Side-to-side steps with twist and push",
+    "Side shuffle with high reaches",
+    "Side shuffle with low reaches"
+  ],
+  "exercises": [
+    {
+      "name": "Shadow Boxing - 1-2 Combo Drills",
+      "startTime": "04:42",
+      "sets": 1,
+      "reps": "3 minutes",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "Keep feet apart",
+        "Fully extend arms",
+        "Turn your hips",
+        "Exhale with each punch"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shadow Boxing - Technical Movement & Defense",
+      "startTime": "08:27",
+      "sets": 1,
+      "reps": "3 minutes",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "Defense after every combo",
+        "Transfer weight for hooks",
+        "Head off the center line",
+        "Keep moving while listening"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shadow Boxing - 8-Punch Combo Building",
+      "startTime": "12:12",
+      "sets": 1,
+      "reps": "3 minutes",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "Build the combo step by step",
+        "Transfer weight to front foot on slip",
+        "Reset between segments",
+        "Maintain hands by the face"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shadow Boxing - 3-Punch Variations & Double Jab",
+      "startTime": "15:57",
+      "sets": 1,
+      "reps": "3 minutes",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "Different 3-punch combo every time",
+        "Finish with a double jab",
+        "Reset and get set before punching",
+        "Target head and body"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shadow Boxing - Defense & Counter Drills",
+      "startTime": "19:42",
+      "sets": 1,
+      "reps": "3 minutes",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "Counter immediately after defending",
+        "Don't drag your feet",
+        "Visualize the punch coming at you",
+        "Stay on your toes"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shadow Boxing - Explosive Step Punches",
+      "startTime": "23:27",
+      "sets": 1,
+      "reps": "3 minutes",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "Step with the jab",
+        "Step back with the cross",
+        "Punch at head height",
+        "Explosive rotation"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Abs & Core Circuit",
+      "startTime": "27:12",
+      "sets": 1,
+      "reps": "3 minutes",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep core tight",
+        "Shoulders off floor",
+        "Elbow to opposite knee",
+        "Controlled leg movements"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Footwork is the most important thing in boxing for a solid base",
+    "Stay on your toes with a little bend in the knees and heels off the ground",
+    "Perfect practice makes perfect, not just practice",
+    "Avoid blue light from devices before bed to aid recovery",
+    "Never cross your feet or bring them together during movement"
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:25:59.177Z"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "videoId": "wCgnUPOY0UI",
+  "coachId": "become-elite",
+  "day": "Lower Body",
+  "title": "The Leg Workout That Built My Pro Footballer Physique",
+  "author": "Become Elite",
+  "speaker": "Matt Sheldon",
+  "summary": "This session for footballers combines plyometrics for power, heavy lifting for maximum strength, and targeted accessory exercises to prevent common soccer injuries.",
+  "rounds": null,
+  "warmup": [
+    "5 min Rowing machine (medium intensity)",
+    "Banded monster walks (10 forward + 10 backward)",
+    "Resistance band hip flexor kicks (10 per leg)",
+    "Resistance band kick backs (10 per leg)",
+    "World's greatest stretch (10 per side)",
+    "Lateral lunges (5-6 per side)"
+  ],
+  "exercises": [
+    {
+      "name": "Pogo Jumps",
+      "startTime": "08:15",
+      "sets": 2,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Reactive and twitchy",
+        "Fast ground contact",
+        "Ankle stiffness",
+        "Springy and bouncy"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Broad Jumps",
+      "startTime": "09:03",
+      "sets": 3,
+      "reps": "3",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Maximum power",
+        "Explosive exertion",
+        "Max jump distance"
+      ],
+      "quote": null
+    },
+    {
+      "name": "SL Lateral Bound To SL Stick",
+      "startTime": "10:57",
+      "sets": 2,
+      "reps": "4 per side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Unilateral lateral power",
+        "Push off one leg",
+        "Stick the landing",
+        "Deceleration mechanics"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Barbell Back Squat",
+      "startTime": "11:25",
+      "sets": 3,
+      "reps": "3",
+      "restSeconds": 150,
+      "tempo": null,
+      "cues": [
+        "Heavy weight",
+        "Low repetitions",
+        "Maximum strength focus"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bulgarian Split Squat",
+      "startTime": "13:02",
+      "sets": 2,
+      "reps": "6 per leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Unilateral strength",
+        "Stability and control"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Romanian Deadlift",
+      "startTime": "14:58",
+      "sets": 3,
+      "reps": "5-8",
+      "restSeconds": 90,
+      "tempo": null,
+      "cues": [
+        "Posterior chain focus",
+        "Hinge at the hips",
+        "Controlled movement"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Lateral Lunge",
+      "startTime": "15:03",
+      "sets": 2,
+      "reps": "8-12",
+      "restSeconds": 90,
+      "tempo": null,
+      "cues": [
+        "Weighted with dumbbell",
+        "Deep side stretch",
+        "Hip mobility"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Standing Calf Raise",
+      "startTime": "16:42",
+      "sets": 2,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Smith machine",
+        "Full range of motion",
+        "Feel the contraction"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Ankle Tibs",
+      "startTime": "17:42",
+      "sets": 1,
+      "reps": "20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Bring toes to knee",
+        "Use resistance band",
+        "Strengthen shin muscles"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Ankle Internal Rotation",
+      "startTime": "18:15",
+      "sets": 1,
+      "reps": "20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Twist foot inward",
+        "Target tiny muscle groups"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Ankle External Rotation",
+      "startTime": "18:15",
+      "sets": 1,
+      "reps": "20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Twist foot outward",
+        "Band around foot"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Spanish Squat",
+      "startTime": "18:43",
+      "sets": 1,
+      "reps": "30 sec",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Thick resistance band behind knees",
+        "Sit back into squat",
+        "Wall sit without the wall"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Copenhagen",
+      "startTime": "19:25",
+      "sets": 1,
+      "reps": "20 sec per side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Adductor and groin focus",
+        "Side plank position",
+        "Top foot on bench"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Balance heavy strength with reactive speed and injury prevention.",
+    "Do explosive plyometrics when most fresh after the warm-up.",
+    "Use 2-4 minute rest periods for power and max strength sets.",
+    "Break this long routine into 2-4 separate sessions per week during the season.",
+    "Tailor accessory work to your specific problem areas like ankles or groin."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:23:32.911Z"
+  }
+}

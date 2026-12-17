@@ -1,0 +1,129 @@
+{
+  "videoId": "fzkc9iUKFl4",
+  "coachId": "hockey-training",
+  "day": "Upper Body",
+  "title": "STAY STRONG ON THE PUCK 🏒💪 (upper body hockey workout)",
+  "author": "Hockey Training",
+  "speaker": null,
+  "summary": "This is an upper body workout designed to make hockey players strong on the puck. It consists of three trisets with no rest between exercises and 90 seconds of rest between rounds, plus a finisher.",
+  "rounds": 3,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Yoga Push-up",
+      "startTime": "00:33",
+      "sets": null,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "good stretch in the back",
+        "hamstrings and shoulders",
+        "shoulder extension",
+        "come all the way down for the push-up"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Y-t-w",
+      "startTime": "01:05",
+      "sets": null,
+      "reps": "10 / each",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "thumbs pointing up",
+        "open can",
+        "bring your shoulder blades together",
+        "contract your upper back"
+      ],
+      "quote": null
+    },
+    {
+      "name": "X-up",
+      "startTime": "01:59",
+      "sets": null,
+      "reps": "10 / side",
+      "restSeconds": 90,
+      "tempo": null,
+      "cues": [
+        "make your body an x on the ground",
+        "bring opposite arm to opposite leg up",
+        "cross-directional power pathways",
+        "focus on your core"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pike Push-up",
+      "startTime": "10:39",
+      "sets": null,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "turn your body into a shoulder press machine",
+        "working the triceps and shoulders",
+        "staying strong in front of the net",
+        "full range of motion"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Reverse Snow Angel",
+      "startTime": "10:59",
+      "sets": null,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "thumbs up in the front",
+        "thumbs down in the back",
+        "rotational movement pattern",
+        "find that hurt box"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Renegade Row",
+      "startTime": "11:41",
+      "sets": null,
+      "reps": "10 / side",
+      "restSeconds": 90,
+      "tempo": null,
+      "cues": [
+        "minimal rocking",
+        "anti-rotation core movement",
+        "moving plank",
+        "contract and stabilize your core"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Push-up With Bird Dog",
+      "startTime": "19:48",
+      "sets": null,
+      "reps": "10 / side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "press, back, core",
+        "full extension of your arm and your leg",
+        "don't let either of them just hang",
+        "reaching for the ceiling"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Do exercises back to back with no rest in between, and rest 90 seconds between rounds.",
+    "Make every movement a quality movement—focus on quality over quantity.",
+    "Keep your mind focused on the muscle that is working to isolate it better.",
+    "Always breathe throughout the entire workout.",
+    "Focus on posture and back strength to stay strong on the puck and avoid being knocked off."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:26:33.091Z"
+  }
+}

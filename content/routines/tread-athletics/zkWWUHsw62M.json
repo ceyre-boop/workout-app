@@ -1,0 +1,80 @@
+{
+  "videoId": "zkWWUHsw62M",
+  "coachId": "tread-athletics",
+  "day": "Lower Body",
+  "title": "Lower Body Workout With A 100 MPH Pitcher",
+  "author": "Tread Athletics",
+  "speaker": "Chris Cortez",
+  "summary": "This video shows a baseball pitcher going through a lower body and rotational accessory workout in a gym, focusing on strength, hip stability, and power transfer.",
+  "rounds": null,
+  "warmup": [
+    "throwing warmup",
+    "stretching and mobility"
+  ],
+  "exercises": [
+    {
+      "name": "Safety Squat Bar Squat",
+      "startTime": "00:36",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Resistance Band Deadlift",
+      "startTime": "02:38",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Pull your hips back",
+        "Don't go fast on the way down",
+        "Control it then turn it up"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Lateral Lunge To Deficit",
+      "startTime": "03:42",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Cable Woodchopper",
+      "startTime": "04:05",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Side Lying Leg Raise",
+      "startTime": "05:00",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Focus on moving your body correctly instead of just lifting heavy weight.",
+    "Go hard on training days when your body is already warmed up from throwing.",
+    "On heavier loaded exercises, control the eccentric portion before exploding up.",
+    "Make sure to clean up your weights when you are done."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:27:53.803Z"
+  }
+}

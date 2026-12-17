@@ -1,0 +1,171 @@
+{
+  "videoId": "yE0_AK2zSqM",
+  "coachId": "jay-cutler",
+  "day": "Legs",
+  "title": "JAY’S LEG DAY | FULL ROUTINE",
+  "author": "JayCutlerTV",
+  "speaker": "Jay Cutler",
+  "summary": "Jay Cutler walks through his typical leg workout focusing on hamstrings first and quads second, sharing his techniques and training philosophy.",
+  "rounds": null,
+  "warmup": [
+    "seated leg curl warm-up sets",
+    "leg extension warm-up sets"
+  ],
+  "exercises": [
+    {
+      "name": "One-leg Leg Curl",
+      "startTime": "01:33",
+      "sets": 3,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "adjust platform height",
+        "switch legs back and forth",
+        "pause to lock hamstring and get the squeeze",
+        "close eyes and envision how muscle works"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Seated Leg Curl",
+      "startTime": "03:51",
+      "sets": 2,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "start at 145 plus weight",
+        "lock hamstring",
+        "feel the burn",
+        "pump, tear fibers"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Stiff-legged Deadlift",
+      "startTime": "06:08",
+      "sets": 3,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "start with 65, then 70, then 75",
+        "use line to even toes",
+        "slightly out for stretch",
+        "separate glute and hamstring for contraction"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Walking Lunge",
+      "startTime": "08:27",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "walk space",
+        "concentrate on glute hamstring tie-in",
+        "step a little longer",
+        "chest up"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Lying Leg Curl",
+      "startTime": "09:33",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "pull with the hamstrings",
+        "get a nice stretch",
+        "get blood in the muscle",
+        "take pressure off the joint"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Leg Extension",
+      "startTime": "10:19",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "start with 85-90 pounds",
+        "get a good feel for this",
+        "hit the rhythm",
+        "instant pump"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Leg Press",
+      "startTime": "11:03",
+      "sets": null,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "lower foot position",
+        "toes out a little bit",
+        "drop with heels",
+        "take all pressure off the knees"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Squat",
+      "startTime": "13:34",
+      "sets": 3,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "chest up",
+        "focus more on the quads",
+        "sit where I focus more on quads than glutes and hams"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Back Extension",
+      "startTime": "14:02",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "get a nice stretch",
+        "pull with the hamstrings"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Hack Squat",
+      "startTime": "16:55",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "remember the foot position"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Train hamstrings before quads for better compound movement performance.",
+    "Use mind-muscle connection and visualize the muscle contracting during reps.",
+    "Do pre-exhaust exercises before heavy compounds to get blood in the muscle and save joints.",
+    "Leg day should be the hardest day of the week with the most calories consumed.",
+    "Avoid distractions in the gym to stay locked in and focused on your workout."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:26:44.124Z"
+  }
+}

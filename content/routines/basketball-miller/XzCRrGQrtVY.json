@@ -1,0 +1,125 @@
+{
+  "videoId": "XzCRrGQrtVY",
+  "coachId": "basketball-miller",
+  "day": "Core",
+  "title": "Best Core Strength Exercises For Basketball",
+  "author": "Garage Strength",
+  "speaker": "Dane Miller",
+  "summary": "This core workout for basketball players combines global and isolation trunk exercises to improve agility, balance, and on-court performance.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Overhead Plate March W/ Hip Lock",
+      "startTime": "01:04",
+      "sets": 3,
+      "reps": "1-2 minutes",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on dynamic trunk control",
+        "Maintain control of your hips",
+        "Keep arms extended overhead"
+      ],
+      "quote": {
+        "time": "01:09",
+        "text": "Overhead march with a hip lock. So when we're holding overhead, we're going to be focusing on dynamic trunk control."
+      }
+    },
+    {
+      "name": "Alternating Banded V Ups",
+      "startTime": "02:22",
+      "sets": 3,
+      "reps": "10-15",
+      "restSeconds": null,
+      "tempo": "Slower eccentric",
+      "cues": [
+        "Touch opposite elbow to knee",
+        "Focus on trunk rotation",
+        "Control the downward movement"
+      ],
+      "quote": {
+        "time": "02:29",
+        "text": "It's going to be a cross body slower V up, okay?"
+      }
+    },
+    {
+      "name": "Decline Reverse Sit Ups W/ Plate",
+      "startTime": "03:45",
+      "sets": 3,
+      "reps": "10-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Push belly button into the bench",
+        "Balance plate on shins",
+        "Extend knees at the bottom"
+      ],
+      "quote": {
+        "time": "04:09",
+        "text": "Try to push my belly button down into the bench and hold the plate on my shins and lengthen my knees at the bottom."
+      }
+    },
+    {
+      "name": "Sliding Knee Planks",
+      "startTime": "05:09",
+      "sets": 3,
+      "reps": "5-10",
+      "restSeconds": null,
+      "tempo": "Slow and controlled",
+      "cues": [
+        "Hold a solid plank foundation",
+        "Pull knees in smoothly",
+        "Keep core tight"
+      ],
+      "quote": {
+        "time": "05:12",
+        "text": "Come in, back. So we can go let's say five to seven reps here and just holding that plank position."
+      }
+    },
+    {
+      "name": "Rapid Mountain Climbers",
+      "startTime": "05:23",
+      "sets": 3,
+      "reps": "20-30 seconds",
+      "restSeconds": null,
+      "tempo": "Rapid",
+      "cues": [
+        "Focus on hip and ab engagement",
+        "Push belly button toward the ceiling",
+        "Maintain trunk stability"
+      ],
+      "quote": {
+        "time": "05:25",
+        "text": "Go timed for thirty seconds, really focusing on what your hips and abs are doing."
+      }
+    },
+    {
+      "name": "Hammer Rotations",
+      "startTime": "06:32",
+      "sets": 3,
+      "reps": "17 per side",
+      "restSeconds": null,
+      "tempo": "Controlled eccentric",
+      "cues": [
+        "Drive power from the glutes",
+        "Keep arms extended long",
+        "Decelerate on the return"
+      ],
+      "quote": {
+        "time": "06:42",
+        "text": "Drive from that glute and rotate across and have just a little bit of a slower eccentric."
+      }
+    }
+  ],
+  "coachNotes": [
+    "A strong core links lower-body drive with upper-body hand-eye coordination for basketball players.",
+    "Pair global multi-joint exercises with isolation core movements for full trunk development.",
+    "Vary training tempos by using slow eccentrics alongside fast, explosive movements.",
+    "Maintain a tight trunk and push your belly button inward/upward to engage deep abdominal muscles."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:07:26.001Z"
+  }
+}

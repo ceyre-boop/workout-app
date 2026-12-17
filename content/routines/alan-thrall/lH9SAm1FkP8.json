@@ -1,0 +1,95 @@
+{
+  "videoId": "lH9SAm1FkP8",
+  "coachId": "alan-thrall",
+  "day": "Overhead Press",
+  "title": "Overhead Press Day - Alan Thrall Training VLOG",
+  "author": "Alan Thrall (Untamed Strength)",
+  "speaker": null,
+  "summary": "This upper body session focuses on the overhead press and its variations, starting with explosive power work and finishing with high-volume conditioning. It also covers recovery techniques and tools used to manage joint pain caused by high training volume.",
+  "rounds": null,
+  "warmup": [
+    "Inverted hanging",
+    "Lacrosse ball muscle release (forearms and biceps)",
+    "Foam rolling thoracic spine",
+    "Band shoulder mobility stretches",
+    "Sledgehammer mobility drills"
+  ],
+  "exercises": [
+    {
+      "name": "MB Vertical Toss",
+      "startTime": "02:01",
+      "sets": 3,
+      "reps": "3",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Explosive movement",
+        "Full body extension"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Overhead Press",
+      "startTime": "02:37",
+      "sets": 3,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Main movement",
+        "Strict press"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Push Press",
+      "startTime": "06:26",
+      "sets": 3,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Leg drive for variation",
+        "Lockout at the top"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bodyweight Dips",
+      "startTime": "08:20",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Assistance movement",
+        "Full range of motion"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Sledge Hammer Slams",
+      "startTime": "08:37",
+      "sets": 5,
+      "reps": "20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Conditioning finisher",
+        "Rotational power"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Increased training volume and frequency can cause intense elbow throbbing.",
+    "Abbreviate the workout if joint pain becomes too severe.",
+    "Compression cuffs can help manage joint pain during heavy lifting sets.",
+    "The Dead Wedge tool simplifies unloading heavy plates from a barbell.",
+    "Explosive movements like medicine ball tosses are effective as a precursor to main heavy lifts."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:24:08.760Z"
+  }
+}

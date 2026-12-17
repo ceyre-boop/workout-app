@@ -1,0 +1,88 @@
+{
+  "videoId": "wx8Xv97fwos",
+  "coachId": "football-defranco",
+  "day": "Shock & Awe Wk1 Workout 1",
+  "title": "SHOCK & AWE Program -  Week 1 - Workout 1 [EXCLUSIVE]",
+  "author": "Joe DeFranco",
+  "speaker": "Joe DeFranco",
+  "summary": "This session is Workout 1 of the Shock & Awe program, focusing on heavy upper body strength for chest and back. It combines timed barbell bench press work with targeted accessory exercises.",
+  "rounds": null,
+  "warmup": [
+    "Triple H upper body warm-up",
+    "Relaxed dead hang from chin-up bar (2 sets of 30-45 seconds)"
+  ],
+  "exercises": [
+    {
+      "name": "Barbell Bench Press",
+      "startTime": "14:34",
+      "sets": null,
+      "reps": "2",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Don't rush the setup",
+        "Move the weight fast and crisp",
+        "Complete reps quickly to maximize rest interval"
+      ],
+      "quote": {
+        "time": "14:40",
+        "text": "Every minute on the minute."
+      }
+    },
+    {
+      "name": "Dumbbell Bench Press",
+      "startTime": "18:17",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Iso-Hold Incline Barbell Row",
+      "startTime": "19:19",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Train for muscle feel with perfect form",
+        "Squeeze and hold top contraction for 5 seconds",
+        "Keep shoulders healthy rather than chasing heavy weight"
+      ],
+      "quote": {
+        "time": "20:18",
+        "text": "Perfect form, squeeze, contract, hold for 5 seconds."
+      }
+    },
+    {
+      "name": "Band Pull-Apart",
+      "startTime": "20:48",
+      "sets": null,
+      "reps": "100",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep arms straight and wrists straight",
+        "Squeeze shoulder blades together",
+        "Pull the band through your chest",
+        "Take brief rests if form begins to break down"
+      ],
+      "quote": {
+        "time": "20:49",
+        "text": "100 band pull-aparts and we are done."
+      }
+    }
+  ],
+  "coachNotes": [
+    "The 3-week program serves as a short kickstarter to shock the system into new strength and muscle development.",
+    "Relaxed hangs from a chin-up bar assist with shoulder mobility, grip strength, and spinal decompression.",
+    "Train main lifts for performance like a powerlifter, and accessory exercises for muscle feel like a bodybuilder.",
+    "Prioritize sleep and recovery to adapt effectively to high-density training blocks."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:06:58.189Z"
+  }
+}

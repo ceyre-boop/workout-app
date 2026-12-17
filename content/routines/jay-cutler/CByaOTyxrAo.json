@@ -1,0 +1,84 @@
+{
+  "videoId": "CByaOTyxrAo",
+  "coachId": "jay-cutler",
+  "day": "Back",
+  "title": "INSIDE JAY CUTLER'S BACK DAY – EXCLUSIVE GYM SESSION",
+  "author": "JayCutlerTV",
+  "speaker": "Jay Cutler",
+  "summary": "This video shows a back workout featuring various pull-down and rowing exercises.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Hammer Strength Pulldown",
+      "startTime": "09:31",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Hammer Strength 1 Arm Row",
+      "startTime": "11:04",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Nautilus Pullover Machine",
+      "startTime": "18:41",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Padded T-bar Row",
+      "startTime": "20:51",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Low Cable Seated Row Close Grip",
+      "startTime": "23:47",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Hyperextension",
+      "startTime": "24:56",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Train at least 3 days in a row and then have a day off, or train 4 days in a row and take a day off.",
+    "Group body parts so you do back one day, chest one day, shoulders one day, legs one day, and arms one day instead of doubling up.",
+    "Do at least 26 sets minimum for a body part, and upwards of 30 to 40 sets for back and legs.",
+    "Stretch after workouts while you're warm, as it's the best time to stretch.",
+    "Keep consistency in check to stay motivated."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:30:12.951Z"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "videoId": "gDOzq0h_6QU",
+  "coachId": "fitnessfaqs",
+  "day": "Full Body at Home",
+  "title": "Full Body Calisthenics Workout AT HOME",
+  "author": "FitnessFAQs",
+  "speaker": "Daniel Vadnal",
+  "summary": "This video guides you through a full-body calisthenics workout that you can do at home with minimal equipment.",
+  "rounds": null,
+  "warmup": [
+    "Wrist Extensor Opener",
+    "Wrist Extension",
+    "Wrist Flexor Opener",
+    "Finger Stretch",
+    "Parallel Bars",
+    "Scap Push-Up"
+  ],
+  "exercises": [
+    {
+      "name": "Pull-up",
+      "startTime": "00:43",
+      "sets": 3,
+      "reps": "5 - 10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "chin above the bar"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pistol Squat",
+      "startTime": "01:32",
+      "sets": 3,
+      "reps": "8 - 12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "knee tracking over the middle of your foot"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pike Push-up",
+      "startTime": "02:00",
+      "sets": 3,
+      "reps": "5 - 10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Back Extension",
+      "startTime": "02:44",
+      "sets": 3,
+      "reps": "10 - 15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "thrusting your hips into the pad",
+        "pausing at the top"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bodyweight Row",
+      "startTime": "03:47",
+      "sets": 3,
+      "reps": "8 - 15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "body positioned like a plank",
+        "pausing at the top of every row"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Push-up",
+      "startTime": "04:41",
+      "sets": 3,
+      "reps": "8 - 15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Calf Raise",
+      "startTime": "05:58",
+      "sets": 3,
+      "reps": "failure",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "pause at the bottom"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Hollow Body Hold",
+      "startTime": "06:51",
+      "sets": 3,
+      "reps": "45 - 60s",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "taking deep breaths in and out of your stomach"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Train hard, train honest, stay strong."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:30:34.673Z"
+  }
+}

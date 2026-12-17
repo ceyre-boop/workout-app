@@ -48,6 +48,15 @@ describe("plan", () => {
   });
 });
 
+test("gaps in odd days", () => {
+  const punch = { ...said(null, null, null), kind: "cardio" as const };
+  expect(isCircuitDay([punch, punch, punch, punch])).toBe(true);
+  expect(isCircuitDay([punch, punch, punch, { ...punch, kind: "core" as const }])).toBe(false);
+  expect(planCoachMove(said(null, null, null), "muscle", false, true).label).toBe("2 × 8-12 reps");
+  expect(planCoachMove(said(4, null, null), "muscle", false, true).label).toBe("4 × 8-12 reps");
+  expect(planCoachMove(said(null, "20 effective reps", 180), "muscle", false).label).toBe("1 × 20 effective reps");
+});
+
 test("a 3-round circuit is written out, with a longer break between rounds only", () => {
   const out = repeatRounds([{ restSeconds: 20, ours: [] }, { restSeconds: 20, ours: [] }], 3);
   expect(out.map((m) => m.round)).toEqual([1, 1, 2, 2, 3, 3]);

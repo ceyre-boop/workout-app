@@ -1,6 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { isCircuitDay, planCoachMove, type Kind, type MovePlan } from "./plan";
+import { isCircuitDay, LONG_DAY, planCoachMove, type Kind, type MovePlan } from "./plan";
 
 /**
  * Build-time content: coaches from content/sources.json, each day's routine
@@ -138,13 +138,13 @@ let howTos: Record<string, HowToEntry> | null = null;
 /** One round of exercises, each with a full plan (no gaps) and OFFSEASON's how-to. */
 export function getPlan(day: Day): { rounds: number; moves: (MovePlan & { howTo: string[] })[] } {
   howTos ??= JSON.parse(readFileSync(join(ROOT, "content", "howto.json"), "utf8")) as Record<string, HowToEntry>;
-  const circuit = isCircuitDay(day.exercises);
+  const kindOf = (m: Move) => howTos![m.name]?.kind ?? "muscle";
+  const circuit = isCircuitDay(day.exercises.map((m) => ({ ...m, kind: kindOf(m) })));
   const rounds = circuit ? (day.rounds ?? 1) : 1;
   const moves = day.exercises.map((m) => {
-    const entry = howTos![m.name];
-    const p = planCoachMove(m, entry?.kind ?? "muscle", circuit);
+    const p = planCoachMove(m, kindOf(m), circuit, day.exercises.length >= LONG_DAY);
     // The coach gave rounds, so one set per round is theirs, not our pick.
-    return { ...p, ours: p.ours.filter((o) => rounds === 1 || o !== "sets"), howTo: entry?.steps ?? [] };
+    return { ...p, ours: p.ours.filter((o) => rounds === 1 || o !== "sets"), howTo: howTos![m.name]?.steps ?? [] };
   });
   return { rounds, moves };
 }

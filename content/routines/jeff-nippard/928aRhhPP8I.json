@@ -1,0 +1,126 @@
+{
+  "videoId": "928aRhhPP8I",
+  "coachId": "jeff-nippard",
+  "day": "Upper Body",
+  "title": "The Upper Body Workout I Followed For My 1 Year Transformation",
+  "author": "Jeff Nippard",
+  "speaker": "Jeff Nippard",
+  "summary": "This video details Jeff Nippard's upper body workout routine used for a 365-day physique transformation experiment, focusing on specific exercises and technique cues for muscle growth.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Incline Barbell Bench Press",
+      "startTime": "00:37",
+      "sets": 3,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Narrower grip for more ROM and triceps",
+        "Control the descent",
+        "Slight pause on the chest",
+        "Last set to absolute failure"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Seated Cable Flye",
+      "startTime": "02:51",
+      "sets": 2,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Pull handles tight to your chest",
+        "Controlled negative getting as deep as shoulders allow",
+        "Bring elbows together, not just hands",
+        "Sweep weight out and back in an arc"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pull-Up",
+      "startTime": "04:16",
+      "sets": 3,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Get chest to bar rather than chin over bar",
+        "Pull with your back rather than with your arms",
+        "Drive elbows down and in",
+        "Progressive overload over time"
+      ],
+      "quote": null
+    },
+    {
+      "name": "High Cable Lateral Raise",
+      "startTime": "07:00",
+      "sets": 2,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Push arms out sideways",
+        "Think out, not up",
+        "Set cable higher so movement is hardest when delts are most stretched",
+        "Last set to failure"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Deficit Pendlay Row",
+      "startTime": "09:22",
+      "sets": 2,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Stand on a bumper plate for increased ROM",
+        "Explosive positive, controlled negative",
+        "Torso parallel to the floor",
+        "Use straps or chalk for grip"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Cable Overhead Triceps Extension",
+      "startTime": "11:05",
+      "sets": 2,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Move cable up higher and squat underneath",
+        "Use legs to lift weight into place",
+        "Control eccentric and failure on last set"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bayesian Curl",
+      "startTime": "11:52",
+      "sets": 2,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Combine long muscle length and high tension",
+        "Last set to failure"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Prioritize free weight compound lifts for stabilizers like side delts alongside machine-based lifts.",
+    "Ensure consistent technique before progressing weight to make progressive overload count.",
+    "Do not bounce the bar off your chest on incline bench press.",
+    "Keep elbows up and think of hugging a big tree during seated cable flyes.",
+    "Use cables for lateral raises to maintain consistent tension through the entire range of motion."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:30:23.024Z"
+  }
+}

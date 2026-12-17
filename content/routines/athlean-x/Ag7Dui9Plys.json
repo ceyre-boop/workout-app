@@ -1,0 +1,120 @@
+{
+  "videoId": "Ag7Dui9Plys",
+  "coachId": "athlean-x",
+  "day": "Full Body A",
+  "title": "The Most EFFECTIVE Total Body Workout (HIT EVERY MUSCLE)",
+  "author": "ATHLEAN-X™",
+  "speaker": "Jeff Cavaliere",
+  "summary": "This total body workout program uses an 'effective reps' rest-pause technique to maximize high-intensity muscle growth across two alternating full-body sessions (Workout A and Workout B).",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Incline DB Bench Press",
+      "startTime": "02:04",
+      "sets": null,
+      "reps": "20 effective reps",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Perform an ignition set to failure around 12 reps",
+        "Use 15-30 second rest-pauses to complete effective reps"
+      ],
+      "quote": {
+        "time": "02:04",
+        "text": "The point of the ignition set is simply to put you into that state of failure."
+      }
+    },
+    {
+      "name": "Underhand Barbell Row",
+      "startTime": "03:00",
+      "sets": null,
+      "reps": "20 effective reps",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Underhand grip engages biceps more than an overhand grip",
+        "Keep lats, upper back, and lower back engaged and stable"
+      ],
+      "quote": {
+        "time": "03:00",
+        "text": "The underhand barbell row will get your biceps more involved than they would be in a traditional overhand row."
+      }
+    },
+    {
+      "name": "DB High Pulls",
+      "startTime": "03:44",
+      "sets": null,
+      "reps": "20 effective reps",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Keep elbows down and hands go high",
+        "Wrists stay above elbows when pulling up"
+      ],
+      "quote": {
+        "time": "04:17",
+        "text": "The elbows stay down, the hands go high."
+      }
+    },
+    {
+      "name": "PJR Pullovers",
+      "startTime": "04:44",
+      "sets": null,
+      "reps": "20 effective reps",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Let elbows bend at the bottom of the rep",
+        "Extend elbows at the bottom to engage triceps",
+        "Finish the pull with elbows to engage lats"
+      ],
+      "quote": {
+        "time": "04:56",
+        "text": "You initiate the return using the triceps by extending your elbows to get some momentum going."
+      }
+    },
+    {
+      "name": "Goblet Squats",
+      "startTime": "05:44",
+      "sets": null,
+      "reps": "40 effective reps",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Use a weight you can handle for a 20-rep max",
+        "Increase effective reps total to 40"
+      ],
+      "quote": {
+        "time": "06:10",
+        "text": "Whatever you could do a goblet squat for 20 reps for, that's the weight that you would use."
+      }
+    },
+    {
+      "name": "Barbell RDLs",
+      "startTime": "07:09",
+      "sets": null,
+      "reps": "20 effective reps",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Keep the barbell in contact with thighs throughout",
+        "Focus on hinging hips backward and driving hips forward"
+      ],
+      "quote": {
+        "time": "07:38",
+        "text": "Your movement is thinking hinging the hips backwards, driving the hips forward."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Effective reps start after reaching initial failure in an ignition set.",
+    "Rest 15 to 30 seconds between rest-pause mini-sets to stay in high-intensity rep ranges.",
+    "Rest 3 minutes between different exercises.",
+    "Alternate Workout A and Workout B three times per week (e.g. Mon A, Wed B, Fri A)."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:15:27.315Z"
+  }
+}

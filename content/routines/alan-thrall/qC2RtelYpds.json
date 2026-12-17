@@ -1,0 +1,77 @@
+{
+  "videoId": "qC2RtelYpds",
+  "coachId": "alan-thrall",
+  "day": "Deadlift + Back",
+  "title": "THE ULTIMATE DEADLIFT / BACK WORKOUT - Alan Thrall Training VLOG",
+  "author": "Alan Thrall (Untamed Strength)",
+  "speaker": null,
+  "summary": "This session focuses on deadlifts with deadlift assistance and conditioning. The workout includes warm-up, explosive movements, deadlifts, hang cleans, and tire flips.",
+  "rounds": null,
+  "warmup": [
+    "Warm-up leg swings and lunges"
+  ],
+  "exercises": [
+    {
+      "name": "Medicine Ball Backwards Catapult Toss",
+      "startTime": "02:49",
+      "sets": 3,
+      "reps": "3",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Deadlift",
+      "startTime": "03:16",
+      "sets": 6,
+      "reps": "1",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "fight against gravity",
+        "focus on your weakness",
+        "accelerate the barbell through that sticking point"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Hang Clean",
+      "startTime": "09:21",
+      "sets": 3,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "pull the hell out of the bar",
+        "violently jump underneath it",
+        "stand back up"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Tire Flip",
+      "startTime": "11:51",
+      "sets": 3,
+      "reps": "6",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "100 percent intensity",
+        "maintain 100 percent output for each and every rep"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Break your days up into movements, not muscle groups.",
+    "Start training with something explosive, then main lift, assistance work, and conditioning.",
+    "Don't worry too much about the weight, fight against gravity.",
+    "Focus on your weakness during each rep.",
+    "Chop the reps up into smaller sets and go 100% intensity."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:26:55.402Z"
+  }
+}

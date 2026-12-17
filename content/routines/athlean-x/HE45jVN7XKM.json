@@ -1,0 +1,134 @@
+{
+  "videoId": "HE45jVN7XKM",
+  "coachId": "athlean-x",
+  "day": "Push 1",
+  "title": "The PERFECT Push Workout (PUSH | PULL | LEGS)",
+  "author": "ATHLEAN-X™",
+  "speaker": "Jeff Cavaliere",
+  "summary": "A comprehensive Push workout guide featuring two distinct Push routines (Push 1 and Push 2) to alternate within a Push/Pull/Legs split for optimal strength and hypertrophy.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Barbell Bench Press",
+      "startTime": "02:11",
+      "sets": 4,
+      "reps": "4-6",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Leave 1-2 reps in the tank on each set",
+        "Adjust weight as needed as fatigue sets in"
+      ],
+      "quote": {
+        "time": "02:20",
+        "text": "We're going to perform this as four sets of four to six. We're going to leave one to two reps in the tank though."
+      }
+    },
+    {
+      "name": "Hi-To-Low Crossover",
+      "startTime": "02:38",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Cross hands past the body to fully adduct the arms",
+        "Follow the fiber direction down to target the lower chest"
+      ],
+      "quote": {
+        "time": "02:47",
+        "text": "get the chest into a completely contracted state by getting the arm fully adducted across the body."
+      }
+    },
+    {
+      "name": "Dumbbell Shoulder Press",
+      "startTime": "03:15",
+      "sets": 4,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Perform standing instead of seated to preserve natural shoulder mechanics",
+        "Control the weight on the way down"
+      ],
+      "quote": {
+        "time": "03:25",
+        "text": "Now I'm doing the standing version here rather than the seated version."
+      }
+    },
+    {
+      "name": "1 1/2 Side Lateral Raises",
+      "startTime": "03:57",
+      "sets": 3,
+      "reps": "12-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Raise weights to top, lower halfway down, then return to top before going all the way down",
+        "Eliminate momentum and force middle delts to work"
+      ],
+      "quote": {
+        "time": "04:07",
+        "text": "eliminating all momentum from the movement and again forcing the muscle we're actually trying to get to grow to do the work."
+      }
+    },
+    {
+      "name": "Lying Tricep Extensions",
+      "startTime": "05:03",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Get a deep stretch at the bottom to target the long head of the triceps"
+      ],
+      "quote": {
+        "time": "05:14",
+        "text": "the tricep exercise is hitting the long head primarily by getting that good stretch in the bottom position"
+      }
+    },
+    {
+      "name": "Dumbbell Waiter's Curls",
+      "startTime": "05:10",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Hold dumbbell flat with palms facing up",
+        "Target the long head of the biceps for extra volume"
+      ],
+      "quote": {
+        "time": "05:32",
+        "text": "the dumbbell waiter curl is also a long head exercise, but this time for the biceps"
+      }
+    },
+    {
+      "name": "Rotator Cuff External Rotation",
+      "startTime": "05:55",
+      "sets": 3,
+      "reps": "15-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep elbow tucked into the side",
+        "Externally rotate against resistance to balance shoulder joint"
+      ],
+      "quote": {
+        "time": "05:55",
+        "text": "simply grab a band and perform this boring but all-important exercise to finish out this workout"
+      }
+    }
+  ],
+  "coachNotes": [
+    "PPL routines can be scheduled synchronously (6 days straight, 1 off day) or asynchronously (Push, Pull, Legs, Off, repeat).",
+    "Alternating Push 1 and Push 2 workouts ensures full coverage of different muscle heads and movement angles.",
+    "Including bicep supersets on push days allows extra pulling volume without interfering with push recovery.",
+    "Always include corrective work at the end of push sessions to counteract internal shoulder rotation."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:14:09.655Z"
+  }
+}

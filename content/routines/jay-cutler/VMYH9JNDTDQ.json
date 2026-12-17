@@ -1,0 +1,98 @@
+{
+  "videoId": "VMYH9JNDTDQ",
+  "coachId": "jay-cutler",
+  "day": "Shoulders",
+  "title": "HOW TO BUILD MASSIVE SHOULDERS | JAY CUTLER",
+  "author": "JayCutlerTV",
+  "speaker": "Jay Cutler",
+  "summary": "Jay Cutler demonstrates a high-volume shoulder workout focused on pressing movements and isolation exercises to build width and thickness. The routine emphasizes maintaining constant muscle tension and utilizing specific body positions to maximize deltoid development.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Atlantis Farmers Press",
+      "startTime": "01:39",
+      "sets": null,
+      "reps": "8-12",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "Avoid full lockout at the top",
+        "Maintain constant tension on shoulders",
+        "Keep core engaged for balance",
+        "Use legs for stable force production"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Dumbbell Side Laterals",
+      "startTime": "04:01",
+      "sets": null,
+      "reps": "12-14",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain good foot position",
+        "Keep good body control",
+        "Move into both front and side lateral planes",
+        "Focus on the side deltoid"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Incline Dumbbell Front Raise",
+      "startTime": "05:43",
+      "sets": 3,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep your chest up against the pad",
+        "Raise dumbbells parallel to the floor",
+        "Focus on the overall deltoid contraction"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Cable Rear Fly",
+      "startTime": "07:44",
+      "sets": 3,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Cross the arms during the movement",
+        "Pull specifically with the rear delts",
+        "Maintain constant tension throughout the rep",
+        "Really isolate the rear deltoid"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Machine Rear Delt Fly",
+      "startTime": "10:45",
+      "sets": null,
+      "reps": "11-14",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Press your chest against the pad",
+        "Engage the muscle before moving",
+        "Pause slightly between reps to lock in",
+        "Keep tension constant"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Training after three or four meals provides significantly better muscle pumps.",
+    "Well-developed rear delts are crucial for appearing wider when viewed from the front.",
+    "Cables are superior for isolation as they provide constant tension unlike dumbbells or barbells.",
+    "Focus on muscle contraction and feeling the movement rather than just moving heavy weights.",
+    "Avoid locking out joints during presses to maintain maximum tension on the target muscles."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:23:28.111Z"
+  }
+}

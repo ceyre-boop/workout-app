@@ -1,0 +1,89 @@
+{
+  "videoId": "KaJ8eZj0QW4",
+  "coachId": "alan-thrall",
+  "day": "Bench",
+  "title": "Bench Press Workout At SUPERTRAINING GYM",
+  "author": "Alan Thrall (Untamed Strength)",
+  "speaker": "Alan Thrall",
+  "summary": "This is a heavy bench press session performed at Super Training gym, featuring powerlifting overload variations, strongman log work, and a demanding bodyweight finisher.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Banded Bench Press",
+      "startTime": "02:11",
+      "sets": 5,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Bench Press With Sling Shot",
+      "startTime": "03:22",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Close Grip Incline Pin Press",
+      "startTime": "03:51",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Pull-Ups And Chin-Ups Superset",
+      "startTime": "04:14",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Log Press",
+      "startTime": "05:04",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Push-Up / Stand-Up Ladder",
+      "startTime": "07:47",
+      "sets": 1,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "1 Push-Up, Stand Up",
+        "2 Push-Ups, Stand Up",
+        "3 Push-Ups, Stand Up",
+        "Continue until you fail to reach the next number, then go back down to 1"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Use a quality pre-workout to boost session intensity.",
+    "Bands are useful for providing variable resistance during the bench press.",
+    "The Sling Shot can be used to overload the top end of the bench movement.",
+    "Be mentally prepared for the grit and rough nature of strongman equipment.",
+    "Bodyweight ladders are an effective way to finish a session with high-volume conditioning."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:22:09.802Z"
+  }
+}

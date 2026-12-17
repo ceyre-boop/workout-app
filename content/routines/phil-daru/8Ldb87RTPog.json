@@ -1,0 +1,191 @@
+{
+  "videoId": "8Ldb87RTPog",
+  "coachId": "phil-daru",
+  "day": "Conditioning",
+  "title": "Full Body MMA Strength & Conditioning Session",
+  "author": "Phil Daru",
+  "speaker": "Phil Daru",
+  "summary": "This session focuses on explosive athletic performance and functional strength for combat sports, combining plyometric jumps, rotational medicine ball throws, and endurance finishing.",
+  "rounds": null,
+  "warmup": [
+    "Dynamic Hip Circles",
+    "Lateral Shuffles",
+    "High Step Overs"
+  ],
+  "exercises": [
+    {
+      "name": "Tuck Jumps",
+      "startTime": "00:43",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Bring the knees up",
+        "High hips",
+        "Drift for more distance"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Single Leg Tuck Skips",
+      "startTime": "00:57",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Get the knee up high"
+      ],
+      "quote": null
+    },
+    {
+      "name": "A-Skip To Sprint",
+      "startTime": "01:12",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain skip rhythm before sprinting"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Crossover A-Skip To Sprint",
+      "startTime": "01:24",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Drive the leg over",
+        "Quick transitions"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Medicine Ball Jump Slam",
+      "startTime": "01:40",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Jump forward",
+        "Slam down fast",
+        "Land with the ball in front"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Half-Kneeling Medicine Ball Throw",
+      "startTime": "02:03",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Push and rotate",
+        "Big push from the hips"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Landmine Pull To Press",
+      "startTime": "02:36",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Pull high",
+        "Feed it through",
+        "Use the obliques",
+        "Be explosive"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Medicine Ball Jump Throw",
+      "startTime": "03:14",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Row to the chest",
+        "Punch it forward"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Single-Leg Glute Bridge Dumbbell Press",
+      "startTime": "03:50",
+      "sets": null,
+      "reps": "4",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Opposite arm opposite leg",
+        "Leg bent at 90",
+        "Lock the position in",
+        "Punch straight up"
+      ],
+      "quote": null
+    },
+    {
+      "name": "TRX Y-Pull",
+      "startTime": "04:44",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep constant tension",
+        "Pull high on the elbows",
+        "Abs tight, glutes on"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Sled Pull To Ab Roller Bear Crawl",
+      "startTime": "05:50",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Hand over hand pull",
+        "Stay low on the bear crawl",
+        "Focus on leg drive"
+      ],
+      "quote": null
+    },
+    {
+      "name": "SkiErg",
+      "startTime": "07:17",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Good sustainability",
+        "Full extension",
+        "Use the lats"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Keep constant tension during pull movements to engage the upper back.",
+    "Transition between pulling and pressing phases explosively.",
+    "Use the obliques and hips for rotational power in throws.",
+    "Maintain core and glute engagement during single-leg stability work.",
+    "Focus on full extension to maximize power output on the SkiErg."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:24:56.565Z"
+  }
+}

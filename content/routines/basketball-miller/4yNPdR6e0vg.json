@@ -1,0 +1,127 @@
+{
+  "videoId": "4yNPdR6e0vg",
+  "coachId": "basketball-miller",
+  "day": "Full Workout",
+  "title": "Elite Strength Training For Basketball (Full Workout)",
+  "author": "Garage Strength",
+  "speaker": null,
+  "summary": "This session features a basketball-specific impulse and contrast workout designed to build leg strength, vertical jump capacity, lateral agility, and trunk stability.",
+  "rounds": null,
+  "warmup": [
+    "PVC Pipe Walks",
+    "RDL to a Hip Lock",
+    "Banded Split Stance Rotation",
+    "Ankle Base Pogo Hops",
+    "Staggered Pogo Hops"
+  ],
+  "exercises": [
+    {
+      "name": "Trap Bar Jump",
+      "startTime": "04:28",
+      "sets": 4,
+      "reps": "4",
+      "restSeconds": 114,
+      "tempo": null,
+      "cues": [
+        "Focus on explosive drive off the ground",
+        "Use pause jumps to build static power",
+        "Use touch-and-go jumps to train reactiveness"
+      ],
+      "quote": {
+        "time": "05:47",
+        "text": "That's going to help with being explosive and being able to increase our neural innervation which in turn is going to help us jump higher."
+      }
+    },
+    {
+      "name": "Single Leg Goblet Squat",
+      "startTime": "08:54",
+      "sets": 5,
+      "reps": "6 each side",
+      "restSeconds": 150,
+      "tempo": null,
+      "cues": [
+        "Build up weight progressively",
+        "Maintain control through full knee flexion"
+      ],
+      "quote": {
+        "time": "09:07",
+        "text": "I know you guys sometimes don't want to do a lot of weight, so the goblet single leg is perfect."
+      }
+    },
+    {
+      "name": "Side Jump Step Up",
+      "startTime": "09:37",
+      "sets": 5,
+      "reps": "4 each side",
+      "restSeconds": 150,
+      "tempo": null,
+      "cues": [
+        "Time the arm swing with the leg drive",
+        "Keep the whole foot flat in the middle of the box",
+        "Land balanced without wobbling"
+      ],
+      "quote": {
+        "time": "09:55",
+        "text": "Big thing here, time the arm swing. A lot of guys, younger kids, we're not timing the arm swing well."
+      }
+    },
+    {
+      "name": "Walking Lunge With Plate Rotation",
+      "startTime": "16:01",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Maintain lead arm opposite to lead leg",
+        "Control trunk and core during rotation",
+        "Stay within a narrow channel"
+      ],
+      "quote": {
+        "time": "15:43",
+        "text": "The more stable your trunk is, the more you have dynamic trunk control, the better and the more agile you will be on the court."
+      }
+    },
+    {
+      "name": "Russian Lunge",
+      "startTime": "17:08",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on quick foot movement",
+        "Keep hip height steady with minimal vertical bounce"
+      ],
+      "quote": {
+        "time": "17:16",
+        "text": "We want to think about the hip height. Barely comes up. Feet move."
+      }
+    },
+    {
+      "name": "Side Plate Jump",
+      "startTime": "21:24",
+      "sets": null,
+      "reps": "4 each side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Progress through the 5 S's: slow, stop, stutter, speed, sport-specific",
+        "Decelerate cleanly and stick the single-leg landing"
+      ],
+      "quote": {
+        "time": "21:58",
+        "text": "We've got to build the agility in the gym, and on top of that, we've got to build that mobility."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Take adequate rest between explosive sets to ensure maximum power output and quality movement.",
+    "Improve hip mobility inside strength training to allow cutting from deeper joint angles.",
+    "Master the 5 S's of plyometrics: slow, stop, stutter, speed, and sport-specificity."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:07:12.536Z"
+  }
+}

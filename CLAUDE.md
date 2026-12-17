@@ -35,6 +35,13 @@ The video is an optional extra at the bottom of the day page, with the credit.
 - The free tier allows about 20 requests a day **per model**. `WATCH_MODELS`
   falls through to the next Flash model when one is used up; when all are,
   run it again the next day (it only does the missing ones).
+- After the three quote models, `gemini-3-flash-preview` and `gemini-3.5-flash-lite`
+  take over. They get exercises, sets and reps right but do not quote word for word,
+  so their quotes are dropped (R9). Videos they watched can be re-watched later for quotes.
+- Hand notes per video in `sources.json`: `"skip": "reason"` (not one session:
+  a list, a talk, a comparison), `"first": N` (video holds sessions A and B; keep A),
+  `"work": "3 minutes"` (round length the coach says once for every round). Read every
+  new day's plan before shipping: lists and A/B videos look like 90+ min days.
 - To re-watch a video, delete its
   `content/raw/<videoId>.json` and run again.
 - Key: env `GEMINI_API_KEY` or Mac Keychain item `GEMINI_API_KEY`. Never print it.

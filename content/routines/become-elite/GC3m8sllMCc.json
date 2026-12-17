@@ -1,0 +1,121 @@
+{
+  "videoId": "GC3m8sllMCc",
+  "coachId": "become-elite",
+  "day": "Leg Strength",
+  "title": "How I Gained Strength and Size in my Legs",
+  "author": "Become Elite",
+  "speaker": "Matt Sheldon",
+  "summary": "This is a lower-body power and strength leg workout designed for soccer players to build athletic foundations.",
+  "rounds": null,
+  "warmup": [
+    "Warm-up on bike 5-10 minutes"
+  ],
+  "exercises": [
+    {
+      "name": "Trap Bar Deadlift",
+      "startTime": "06:48",
+      "sets": 5,
+      "reps": "4",
+      "restSeconds": 120,
+      "tempo": null,
+      "cues": [
+        "Go heavy and low reps",
+        "Focus on power and strength",
+        "Be as fresh as possible between each lift"
+      ],
+      "quote": null
+    },
+    {
+      "name": "SL Box Squat",
+      "startTime": "07:59",
+      "sets": 4,
+      "reps": "6 each leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Functional compound movements",
+        "Not as big or heavy as the main lift",
+        "Quad dominant"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Glute-Ham Raise",
+      "startTime": "08:16",
+      "sets": 4,
+      "reps": "7",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Glute and hamstring dominant",
+        "Low to mid rep range"
+      ],
+      "quote": null
+    },
+    {
+      "name": "SL Box Jumps",
+      "startTime": "08:41",
+      "sets": 4,
+      "reps": "5 each leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Plyometric style exercise",
+        "Focus on explosion and power",
+        "Full exertion with each jump"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Calf Raises",
+      "startTime": "09:13",
+      "sets": 4,
+      "reps": "10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Go heavier and do a mid rep range",
+        "Want strength and power",
+        "Not muscular endurance"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Hip Flexor Raises",
+      "startTime": "09:31",
+      "sets": 3,
+      "reps": "10 each leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Accessory type movements",
+        "Target smaller areas so they don't become weak"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Adductor Swings",
+      "startTime": "09:48",
+      "sets": 3,
+      "reps": "10 each leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Build up that athletic base of speed and power",
+        "Specific exercises might change day to day"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Prioritize compound lifts with heavy weight and low reps to build strength and power.",
+    "Rest up to a few minutes between sets to ensure 90% recovery.",
+    "Include accessory work to target smaller muscle groups like hip flexors and adductors.",
+    "Balance power workouts with speed and agility work.",
+    "Tailor your workouts and training to your specific needs as a player."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:26:11.700Z"
+  }
+}

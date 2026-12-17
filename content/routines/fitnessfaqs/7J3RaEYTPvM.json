@@ -1,0 +1,191 @@
+{
+  "videoId": "7J3RaEYTPvM",
+  "coachId": "fitnessfaqs",
+  "day": "Full Body",
+  "title": "The Perfect Calisthenics Workout | FULL BODY!!",
+  "author": "FitnessFAQs",
+  "speaker": null,
+  "summary": "This video outlines a full body calisthenics workout focusing on strength, size, and skill progression using techniques like front levers, planches, pull-ups, push-ups, and more.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Front Lever",
+      "startTime": "01:17",
+      "sets": 4,
+      "reps": "8-15 seconds",
+      "restSeconds": 90,
+      "tempo": null,
+      "cues": [
+        "lower body close to base of support",
+        "flatten out lower back"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Planche",
+      "startTime": "02:40",
+      "sets": 4,
+      "reps": "8-15 seconds",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "anchor band around middle of the body",
+        "choose band thickness which challenges you"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Chin Up",
+      "startTime": "05:14",
+      "sets": 5,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "use a full range of motion",
+        "use exact same form from workout to workout"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pike Push Up",
+      "startTime": "06:08",
+      "sets": 5,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "head forward of the hands",
+        "maximally opening the shoulders"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Step Up",
+      "startTime": "07:09",
+      "sets": 4,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "stop yourself cheating",
+        "focus efforts on pushing through elevated foot"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Nordic Curl Eccentric",
+      "startTime": "07:39",
+      "sets": 4,
+      "reps": "3-6",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "go down as slowly as you can",
+        "lower to the floor with your own muscular effort"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Calf Raise",
+      "startTime": "08:18",
+      "sets": 4,
+      "reps": "8-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "pick either single leg or double leg variation"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Horizontal Row",
+      "startTime": "08:50",
+      "sets": 3,
+      "reps": "8-15",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [
+        "allow upper back to relax at bottom",
+        "pinch shoulder blades together"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Horizontal Push",
+      "startTime": "10:35",
+      "sets": 3,
+      "reps": "8-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "make the exercise harder by leaning further forward"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bicep Curl",
+      "startTime": "11:07",
+      "sets": 3,
+      "reps": "8-15",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [
+        "curl your body weight",
+        "intentionally using your biceps"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Tricep Extension",
+      "startTime": "11:44",
+      "sets": 3,
+      "reps": "8-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "full stretch and squeeze",
+        "moderate to high reps is perfect"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Hollow Body Hold",
+      "startTime": "12:02",
+      "sets": 3,
+      "reps": "30-45 seconds",
+      "restSeconds": 60,
+      "tempo": null,
+      "cues": [
+        "lift the feet off the ground",
+        "maintain a mini crunch position with arms in a Y"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Reverse Hyper",
+      "startTime": "12:42",
+      "sets": 3,
+      "reps": "10-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "get the legs straight every single rep",
+        "squeeze the back side of the body"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Pick a front lever progression which is difficult for the sets and hold time in the workout.",
+    "Choose a band thickness which challenges you for the set and rep range.",
+    "Use a full range of motion every single time for chin-ups.",
+    "Stop yourself cheating when using only your body weight on step-ups.",
+    "Keep a tight core so that all of the work and focus happens at the biceps."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:28:46.028Z"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "videoId": "IOl42YpK_Es",
+  "coachId": "athlean-x",
+  "day": "Pull 1",
+  "title": "The PERFECT Pull Workout (PUSH | PULL | LEGS)",
+  "author": "ATHLEAN-X™",
+  "speaker": "Jeff Cavaliere",
+  "summary": "This session outlines a PPL pull routine with two separate pull workouts, designed for back, rear delts, and arm hypertrophy.",
+  "rounds": null,
+  "warmup": [
+    "perform 4 warmup / ramp up sets for deadlifts"
+  ],
+  "exercises": [
+    {
+      "name": "Barbell Deadlift",
+      "startTime": "01:49",
+      "sets": 1,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "ramp up with 4 warm-up sets to 80% of 1RM",
+        "add weight in your next session to ensure progress"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Chest Supported Row",
+      "startTime": "02:14",
+      "sets": 3,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "offload your lower back",
+        "focus on the lats and upper back",
+        "flare your elbows to target upper back"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Dumbbell Pullover",
+      "startTime": "03:09",
+      "sets": null,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "get a good stretch in the bottom position",
+        "power through by initiating with the lats"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Dumbbell High Pull",
+      "startTime": "03:48",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "mechanically externally rotating the shoulder",
+        "focus on upper traps, upper back, and rear delts"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bicep Chin Curl",
+      "startTime": "04:27",
+      "sets": 3,
+      "reps": "to failure",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "close the angle of the elbow down as you approach the top",
+        "mimic the mechanics of a barbell curl"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Overhead Tricep Extension",
+      "startTime": "05:08",
+      "sets": 3,
+      "reps": "10-12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "superset with biceps chin curls",
+        "focus on long head work for triceps"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Angels And Devils",
+      "startTime": "05:39",
+      "sets": 3,
+      "reps": "15-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "focus on quality, not quantity",
+        "activate upper back, mid-trap, lower back, and paraspinals"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Prioritize quality over quantity, especially on corrective exercises.",
+    "Implement an asynchronous split to allow more recovery between legs and pull days.",
+    "Switch exercise order if grip fatigue compromises your performance on subsequent heavy pulls.",
+    "Follow a consistent training plan to see reliable muscle-building results."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:28:29.825Z"
+  }
+}

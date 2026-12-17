@@ -1,0 +1,143 @@
+{
+  "videoId": "Xk6I29zKcvs",
+  "coachId": "hockey-training",
+  "day": "Total Body",
+  "title": "20 min Total Body Strength - Hockey Workout (Follow Along) 🏒",
+  "author": "Hockey Training",
+  "speaker": null,
+  "summary": "This video guides you through a total-body hockey workout consisting of multiple supersets designed to improve your all-round hockey performance, strength, and cardiovascular conditioning.",
+  "rounds": 3,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Bodyweight Forward Reaching Lunges",
+      "startTime": "00:30",
+      "sets": 3,
+      "reps": "6 / side",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "control the lowering portion",
+        "decelerate speed towards the reach"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Push-ups",
+      "startTime": "01:09",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "full range of motion",
+        "full extension at the top",
+        "touch your chest at the bottom"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Lateral Reaching Lunges",
+      "startTime": "05:30",
+      "sets": 3,
+      "reps": "6 / side",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "control the descending portion",
+        "get those lateral muscles responsible for stride length"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pike Push-ups",
+      "startTime": "06:03",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "drive your head in the ground",
+        "training your shoulders rather than your chest"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Posterior Reaching Lunges",
+      "startTime": "10:32",
+      "sets": 3,
+      "reps": "6 / side",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "reach backwards really open up your hips",
+        "hitting the back from every single angle"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Standing Calf Raises",
+      "startTime": "11:15",
+      "sets": 3,
+      "reps": "10",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "squeeze for one second at the top of every rep",
+        "slow and controlled"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shoulder Y",
+      "startTime": "16:28",
+      "sets": 3,
+      "reps": "8",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "keep your whole back contracted",
+        "squeeze your upper back with every single rep",
+        "thumb pointed towards the ceiling"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shoulder T",
+      "startTime": "16:46",
+      "sets": 3,
+      "reps": "8",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "squeeze",
+        "get that one second of a hard contraction"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Shoulder W",
+      "startTime": "17:03",
+      "sets": 3,
+      "reps": "8",
+      "restSeconds": 45,
+      "tempo": null,
+      "cues": [
+        "breathing",
+        "try and get in your nose as much as possible"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Do not just allow yourself to fall forward; control the lowering portion every single time.",
+    "Control everything with great technique.",
+    "Make sure you incorporate some form of cardiovascular component.",
+    "Your last set should look the same as your first set.",
+    "Leave your ego at the door and use good technique."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:28:20.339Z"
+  }
+}

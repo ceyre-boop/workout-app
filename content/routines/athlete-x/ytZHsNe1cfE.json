@@ -1,0 +1,210 @@
+{
+  "videoId": "ytZHsNe1cfE",
+  "coachId": "athlete-x",
+  "day": "Speed + Power",
+  "title": "Speed & Power Workout For Sprinters | Track & Gym Training",
+  "author": "ATHLETE.X",
+  "speaker": "Cody Bidlow",
+  "summary": "This workout session features a mix of track training focused on speed and acceleration followed by a gym workout for power, strength, and overall athletic development.",
+  "rounds": null,
+  "warmup": [
+    "Hops and bounds",
+    "Hang snatch with an empty bar",
+    "Upright row",
+    "Deep bodyweight squats"
+  ],
+  "exercises": [
+    {
+      "name": "Single Leg Hops Forward",
+      "startTime": "00:15",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Whole foot contact",
+        "Target the knee joint"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Straight Leg Bounds",
+      "startTime": "00:45",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on technique",
+        "Work on timing"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Flying Sprints",
+      "startTime": "00:55",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": "About 95% effort",
+      "cues": [
+        "Focus on technique",
+        "Ease back into high velocity"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Block Starts",
+      "startTime": "01:51",
+      "sets": null,
+      "reps": "a few",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Get in tune with coming out of blocks"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Hang Cleans",
+      "startTime": "03:04",
+      "sets": null,
+      "reps": "singles",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Hinge at the hips",
+        "Tap the thighs",
+        "Work on front rack position"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Drop Jumps",
+      "startTime": "03:36",
+      "sets": 2,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Short ground contact time",
+        "Bounce off the ground quickly"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Low Box Step Ups",
+      "startTime": "04:52",
+      "sets": null,
+      "reps": "3 per leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on the striking motion",
+        "Produce force in a short time"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Plate Hammer Curls & W Raises",
+      "startTime": "05:31",
+      "sets": 2,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Train through full range of motion",
+        "Let arms go all the way down"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pin Squats",
+      "startTime": "06:51",
+      "sets": null,
+      "reps": "3",
+      "restSeconds": null,
+      "tempo": "Moderate speed",
+      "cues": [
+        "Feel heavy weight on the back",
+        "Stimulate the nervous system"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Power Jerks",
+      "startTime": "07:44",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Catch in a quarter squat",
+        "Work on front rack position"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Push Press",
+      "startTime": "08:55",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Heels raising up",
+        "Develop shoulder strength"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Single Leg Box Jump",
+      "startTime": "09:37",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Roll through the heel",
+        "Use whole foot contact"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Single Leg Hops",
+      "startTime": "11:08",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on height and distance"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Triple Jumps",
+      "startTime": "11:23",
+      "sets": null,
+      "reps": "a couple",
+      "restSeconds": null,
+      "tempo": "Not maximum distance",
+      "cues": [
+        "Feel the motion",
+        "Feel bouncy"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Whole foot contact in hops is easier on the Achilles and targets the knee joints.",
+    "Don't worry about hyper-specificity in the gym; focus on general development.",
+    "Adding upper body work helps increase training volume and overall athletic balance.",
+    "Bouncy, elastic exercises can be effectively paired with slower, heavy lifts.",
+    "The stronger and more well-rounded you are as an athlete, the more it helps your track performance."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:26:18.241Z"
+  }
+}

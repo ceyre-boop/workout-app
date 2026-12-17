@@ -1,0 +1,99 @@
+{
+  "videoId": "j7rjbtRGxC0",
+  "coachId": "fitnessfaqs",
+  "day": "Pull",
+  "title": "Copy This Workout For Superhuman Strength (PULL DAY)",
+  "author": "FitnessFAQs",
+  "speaker": "Daniel Vadnal",
+  "summary": "This workout focuses on building upper body strength for one-arm chin-ups through five calisthenic exercises. It targets the back and biceps using weighted and unilateral movements to maximize muscle growth and pulling power.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Weighted Chin-Up",
+      "startTime": "00:27",
+      "sets": 3,
+      "reps": "4-6",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Quality over quantity",
+        "Lift heavier weight to get bigger and stronger",
+        "Progressive overload is essential",
+        "Rings are friendlier on joints and tendons"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Assisted One-Arm Chin-Up",
+      "startTime": "04:19",
+      "sets": 3,
+      "reps": "4-6",
+      "restSeconds": 180,
+      "tempo": null,
+      "cues": [
+        "Mimic the movement pattern of a real one-arm chin-up",
+        "Use your working side as much as possible",
+        "Assisting side should do as little work as possible",
+        "Rest 30 seconds between sides within a set"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Inverted Rows",
+      "startTime": "07:38",
+      "sets": 3,
+      "reps": "10-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Targets the mid-back and rhomboids",
+        "Work through full retraction to protraction",
+        "Neutral grip targets forearms and outer biceps",
+        "Prevents overuse injuries from vertical pulling"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Ring Curl",
+      "startTime": "10:23",
+      "sets": 3,
+      "reps": "8-15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Contraction focused movement",
+        "Single joint movement to achieve high fatigue",
+        "Final rep should be at technical failure",
+        "Final set should go to muscular failure"
+      ],
+      "quote": null
+    },
+    {
+      "name": "One-Arm Hanging",
+      "startTime": "13:49",
+      "sets": 3,
+      "reps": "30 seconds",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Grip and forearms serve as a kinetic link",
+        "Decompresses the spine and improves posture",
+        "Resist the pain and burn in your forearms",
+        "Push your comfort zone by holding longer"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Prioritize progressive overload by consistently adding weight or reps over time.",
+    "Using rings for pulling exercises is generally safer for elbows and wrists.",
+    "Unilateral training is essential for correcting strength imbalances between arms.",
+    "Isolation work at the end of a session prevents injuries like golfer's elbow.",
+    "Grip strength is a fundamental prerequisite for advanced pulling movements."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:26:11.360Z"
+  }
+}

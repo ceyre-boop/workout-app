@@ -1,0 +1,158 @@
+{
+  "videoId": "0FppvSAQXQE",
+  "coachId": "phil-daru",
+  "day": "Strength + Power",
+  "title": "Full Body Strength & Power Workout For MMA",
+  "author": "Phil Daru",
+  "speaker": "Phil Daru",
+  "summary": "This session utilizes vertical integration for an MMA athlete, working multiple physical attributes simultaneously to maintain peak power, strength, and fitness during a peaking phase.",
+  "rounds": null,
+  "warmup": [
+    "T-spine rotations",
+    "Lateral chain stretches",
+    "Reactive quad stretches",
+    "Cross connect marching",
+    "High marching",
+    "High knees"
+  ],
+  "exercises": [
+    {
+      "name": "Med Ball Staggered Stance Chest Pass",
+      "startTime": "04:00",
+      "sets": 4,
+      "reps": "10 seconds",
+      "restSeconds": null,
+      "tempo": "Rapid fire",
+      "cues": [
+        "Rapid fire",
+        "Switch feet every time",
+        "Quick reaction",
+        "Extend the arms"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Med Ball Staggered Stance Overhead Pass",
+      "startTime": "04:30",
+      "sets": 2,
+      "reps": "10 per leg",
+      "restSeconds": null,
+      "tempo": "Reactive",
+      "cues": [
+        "Work the elbows",
+        "Return it fast",
+        "Be reactive"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Med Ball Backstep Underhand Rotational Toss",
+      "startTime": "05:07",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": "Explosive",
+      "cues": [
+        "Send it all the way through",
+        "Turn the back hip over"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Sumo Deadlift",
+      "startTime": "06:01",
+      "sets": null,
+      "reps": "3",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Spread the floor",
+        "Lock lats in",
+        "Leg drive",
+        "Don't yank it"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Dumbbell 45-Degree Step Back Lunge",
+      "startTime": "07:28",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep toe pointed forward",
+        "Absorb the load",
+        "Pull back rapidly",
+        "Catapult yourself out"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Nordic Hamstring Curls",
+      "startTime": "08:18",
+      "sets": null,
+      "reps": "to failure",
+      "restSeconds": null,
+      "tempo": "Fast",
+      "cues": [
+        "Push quick out",
+        "Pull back in fast",
+        "All hamstrings",
+        "No glutes"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Reverse Hypers",
+      "startTime": "09:28",
+      "sets": 4,
+      "reps": "15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Pull with lats"
+      ],
+      "quote": null
+    },
+    {
+      "name": "90-90 Hip Isometrics",
+      "startTime": "09:39",
+      "sets": null,
+      "reps": "5 breaths",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Inhale and blow out",
+        "Drive the hip in"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Band-Resisted Shadow Boxing",
+      "startTime": "10:39",
+      "sets": 5,
+      "reps": "30 seconds",
+      "restSeconds": 30,
+      "tempo": null,
+      "cues": [
+        "Keep chest up",
+        "Elbows in tight",
+        "Work legs and hips",
+        "Pivot out"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Vertical integration involves working multiple attributes simultaneously for peak readiness.",
+    "During medicine ball work, focus on rapid fire reactions and staggered stances.",
+    "Heavy pulls should prioritize lat tightness and leg drive over raw speed.",
+    "In lateral movements, learn to absorb the load efficiently before exploding back.",
+    "Shadow boxing with band resistance builds sport-specific fitness and technical accuracy."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:22:31.568Z"
+  }
+}

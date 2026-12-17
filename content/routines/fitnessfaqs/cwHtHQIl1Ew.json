@@ -1,0 +1,84 @@
+{
+  "videoId": "cwHtHQIl1Ew",
+  "coachId": "fitnessfaqs",
+  "day": "Push",
+  "title": "Copy This Workout For Superhuman Strength (PUSH DAY)",
+  "author": "FitnessFAQs",
+  "speaker": "Daniel Vadnal",
+  "summary": "This routine builds the necessary upper body strength and muscle mass to master handstand push-ups by combining vertical and horizontal pressing exercises.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Wall Handstand Push-up",
+      "startTime": "00:28",
+      "sets": 4,
+      "reps": "4-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Choose a shoulder-width grip or slightly wider",
+        "Keep the movement stable to produce more force",
+        "Avoid arching the lower back excessively",
+        "Push close to failure to maximize muscle recruitment"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pike Push-up",
+      "startTime": "03:39",
+      "sets": 4,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep hands as close to feet as possible",
+        "Create a tripod shape between head and hands",
+        "Maintain vertical forearms throughout the rep",
+        "Stay light on the feet to keep weight in the shoulders"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Pseudo Planche Push-up",
+      "startTime": "06:58",
+      "sets": 3,
+      "reps": "6-8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Put feet against a wall to set a standard of intensity",
+        "Retract shoulders on the way down, protract on the way up",
+        "Maintain a hollow body position with engaged abs and glutes",
+        "Lean as far forward as possible to maximize mechanical tension"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Dips",
+      "startTime": "11:07",
+      "sets": 2,
+      "reps": "MAX REPS",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use parallel bars for a stable pressing surface",
+        "Aim for at least a 90-degree range of motion",
+        "Lock out with straight arms at the top of each rep",
+        "Train to failure to build muscle mass in the pecs and triceps"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Train with high intensity; the results you earn are directly proportional to the effort invested.",
+    "Film your sets because internal perception of form often differs from reality.",
+    "Master foundational movements in the most realistic and stable positions first.",
+    "Include both vertical and horizontal pressing to develop well-rounded upper body strength.",
+    "Treat dips as the 'squat' of the upper body due to their high progression potential."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:22:43.332Z"
+  }
+}

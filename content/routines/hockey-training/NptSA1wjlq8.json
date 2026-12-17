@@ -1,0 +1,122 @@
+{
+  "videoId": "NptSA1wjlq8",
+  "coachId": "hockey-training",
+  "day": "Lower Body Power",
+  "title": "Hockey Lower Body Explosive Power Workout 🏒 [Off-Season Training]",
+  "author": "Hockey Training",
+  "speaker": "Coach Gainer",
+  "summary": "This lower-body speed workout uses supersets and tri-sets to improve explosive power, vertical acceleration, and horizontal top speed specifically for hockey players.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "BB Bulgarian Split Squat",
+      "startTime": "00:33",
+      "sets": 5,
+      "reps": "3 per leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Corrects structural imbalances",
+        "Builds muscle and strength",
+        "Opens up the hips"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Depth Box Jump",
+      "startTime": "00:59",
+      "sets": 5,
+      "reps": "3",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Advanced plyometric exercise",
+        "Improve first step quickness",
+        "Focus on vertical acceleration capacity",
+        "Assists in changing direction quickly"
+      ],
+      "quote": null
+    },
+    {
+      "name": "BB Conventional Deadlift",
+      "startTime": "01:41",
+      "sets": null,
+      "reps": null,
+      "restSeconds": 15,
+      "tempo": null,
+      "cues": [
+        "Total body strengthening",
+        "Focus on horizontal hip extension",
+        "Effective for deceleration and top speed"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Broad Jump",
+      "startTime": "02:22",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Be as explosive as possible",
+        "Aids in deceleration and top speed on the ice"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Front Foot Ele. DB Rev. Lunge",
+      "startTime": "02:51",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Knee stabilization",
+        "Hip mobilization",
+        "Builds overall lower body strength"
+      ],
+      "quote": null
+    },
+    {
+      "name": "1-Leg 1-Arm DB Romanian Deads",
+      "startTime": "03:13",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Very advanced exercise",
+        "Develops cross-body posterior chain strength",
+        "Mimics shooting and skating movements"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Standing Calf Raises",
+      "startTime": "03:49",
+      "sets": null,
+      "reps": "15",
+      "restSeconds": null,
+      "tempo": "quite explosive",
+      "cues": [
+        "Tackles the gastrocnemius muscle",
+        "Explosive upward movement",
+        "Acts as a knee stabilizer"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Bulgarian split squats correct structural imbalances and open hips.",
+    "Vertical plyometrics improve first-step quickness and acceleration.",
+    "Horizontal hip extension exercises are effective for top speed and deceleration.",
+    "Cross-body strength is vital for shooting and skating.",
+    "Calf training should be explosive due to fast-twitch muscle fibers."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:23:01.566Z"
+  }
+}

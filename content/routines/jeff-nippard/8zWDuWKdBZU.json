@@ -1,0 +1,141 @@
+{
+  "videoId": "8zWDuWKdBZU",
+  "coachId": "jeff-nippard",
+  "day": "Legs",
+  "title": "The Perfect Leg Day (According To Science)",
+  "author": "Jeff Nippard",
+  "speaker": "Jeff Nippard",
+  "summary": "A comprehensive lower body hypertrophy and strength workout targeting quads, hamstrings, glutes, calves, and abs using a mix of heavy compound lifts, machine work, and isolation movements.",
+  "rounds": null,
+  "warmup": [
+    "5 minutes treadmill or StairMaster",
+    "Front-to-back leg swings: 12 reps each leg",
+    "Side-to-side leg swings: 12 reps each leg"
+  ],
+  "exercises": [
+    {
+      "name": "Deadlift (Conventional Or Sumo)",
+      "startTime": "00:20",
+      "sets": 1,
+      "reps": "5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Perform warm-up pyramid sets before the heavy top set",
+        "Push set close to failure (RPE 8-9)"
+      ],
+      "quote": {
+        "time": "00:20",
+        "text": "From there we're jumping into our first exercise of the day, which is the deadlift for just one heavy top set of five reps."
+      }
+    },
+    {
+      "name": "Stiff-Leg Deadlift",
+      "startTime": "01:43",
+      "sets": 2,
+      "reps": "8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use 50-60% of deadlift top set weight",
+        "Keep hips high and knees relatively straight",
+        "Initiate the pull by hinging at the hips"
+      ],
+      "quote": {
+        "time": "01:43",
+        "text": "After that heavy top set, we're going to strip the weight back and do two sets of eight reps on the stiff-legged deadlift."
+      }
+    },
+    {
+      "name": "Leg Press",
+      "startTime": "02:25",
+      "sets": 4,
+      "reps": "10-12",
+      "restSeconds": 120,
+      "tempo": null,
+      "cues": [
+        "Use a medium stance width",
+        "Go as deep as possible without rounding lower back",
+        "Maintain slight knee bend at top for constant tension"
+      ],
+      "quote": {
+        "time": "02:25",
+        "text": "Next we're moving on to 4 sets of 10 to 12 reps on the leg press."
+      }
+    },
+    {
+      "name": "Glute-Ham Raise",
+      "startTime": "03:27",
+      "sets": 3,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Stay in active range of motion",
+        "Cut out top quarter of movement to keep tension on hamstrings"
+      ],
+      "quote": {
+        "time": "03:27",
+        "text": "After that, we're hitting 3 sets of 8 to 10 reps on the glute-ham raise."
+      }
+    },
+    {
+      "name": "Slow-Eccentric Leg Extension",
+      "startTime": "04:10",
+      "sets": 3,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": "3-second negative",
+      "cues": [
+        "Reach peak contraction at top to hit rectus femoris",
+        "Control negative with a 3-second lowering phase"
+      ],
+      "quote": {
+        "time": "04:10",
+        "text": "Next we're moving on to 3 sets of 8 to 10 reps on the slow-eccentric leg extension."
+      }
+    },
+    {
+      "name": "Seated Calf Raise",
+      "startTime": "05:04",
+      "sets": 4,
+      "reps": "15-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Work through full ankle range of motion"
+      ],
+      "quote": {
+        "time": "05:04",
+        "text": "After that, we're doing 4 sets of 15 to 20 reps on the seated calf raise."
+      }
+    },
+    {
+      "name": "Roman Chair Leg Raise",
+      "startTime": "06:35",
+      "sets": 3,
+      "reps": "10-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Curl lower back and squeeze abs during lift",
+        "Avoid excessive swinging",
+        "Terminate set when legs cannot reach chest level"
+      ],
+      "quote": {
+        "time": "06:35",
+        "text": "And to finish off the workout, we're doing 3 sets of 10 to 20 reps on the Roman chair leg raise."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Linear periodization can be used for deadlifts by dropping 1 rep each week while increasing load.",
+    "Limit leg press rest to a maximum of 2 minutes to keep workout pace high and maintain focus.",
+    "Slow eccentric tempos on leg extensions allow lighter loads while placing less stress on knee joints.",
+    "For leg raises, focus on flexing the spine and contracting the abs rather than simply lifting the legs."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:08:20.328Z"
+  }
+}

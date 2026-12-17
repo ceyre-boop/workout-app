@@ -1,0 +1,77 @@
+{
+  "videoId": "YRrgN_h10P0",
+  "coachId": "tony-jeffries",
+  "day": "Strength at Home 1",
+  "title": "How to Build Boxing Strength at Home (For All Fighters)",
+  "author": "Tony Jeffries",
+  "speaker": "Tony Jeffries",
+  "summary": "A 3-day at-home strength and conditioning routine for boxers, focusing on lower body, upper body, core, and explosiveness using minimal equipment like resistance bands and dumbbells.",
+  "rounds": null,
+  "warmup": [
+    "full-body warm-up"
+  ],
+  "exercises": [
+    {
+      "name": "Squat",
+      "startTime": "14:58",
+      "sets": 4,
+      "reps": "12",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "drive through your heels",
+        "chest is upright",
+        "back is straight"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Squat Jump",
+      "startTime": "15:00",
+      "sets": 3,
+      "reps": "8",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "explode upwards",
+        "land softly"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Plank",
+      "startTime": "15:04",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "shoulder taps for stability"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Russian Twist",
+      "startTime": "15:06",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "focus on full rotation"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Focus on basic movements and fundamentals over fancy gym equipment.",
+    "Do core work at the end of every session.",
+    "Mix strength and boxing skill work across the week so you never overtrain one at the expense of the other.",
+    "If you struggle with pull-ups or push-ups, use resistance bands or modify by going on your knees.",
+    "Track your progress over 6 to 8 weeks to see improvements in power, speed, and endurance."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:27:29.499Z"
+  }
+}

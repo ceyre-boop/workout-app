@@ -308,13 +308,15 @@
           "id": "HE45jVN7XKM",
           "title": "The PERFECT Push Workout (PUSH | PULL | LEGS)",
           "author": "ATHLEAN-X™",
-          "day": "Push"
+          "day": "Push 1",
+          "first": 7
         },
         {
           "id": "IOl42YpK_Es",
           "title": "The PERFECT Pull Workout (PUSH | PULL | LEGS)",
           "author": "ATHLEAN-X™",
-          "day": "Pull"
+          "day": "Pull 1",
+          "first": 7
         },
         {
           "id": "X6H4l9R3DnY",
@@ -326,7 +328,8 @@
           "id": "Ag7Dui9Plys",
           "title": "The Most EFFECTIVE Total Body Workout (HIT EVERY MUSCLE)",
           "author": "ATHLEAN-X™",
-          "day": "Full Body"
+          "day": "Full Body A",
+          "first": 6
         },
         {
           "id": "zD266B2jk0s",
@@ -432,7 +435,8 @@
           "id": "Y4KIg974UK0",
           "title": "The Perfect Leg Day (Weights & Calisthenics)",
           "author": "FitnessFAQs",
-          "day": "Legs"
+          "day": "Legs",
+          "skip": "compares exercises, not one session"
         },
         {
           "id": "7J3RaEYTPvM",
@@ -469,13 +473,15 @@
           "id": "r1wlUCl1sio",
           "title": "30 Minutes FULL Boxing Workout | Follow Along",
           "author": "Tony Jeffries",
-          "day": "30-Min Boxing"
+          "day": "30-Min Boxing",
+          "work": "3 minutes"
         },
         {
           "id": "YRrgN_h10P0",
           "title": "How to Build Boxing Strength at Home (For All Fighters)",
           "author": "Tony Jeffries",
-          "day": "Strength at Home"
+          "day": "Strength at Home 1",
+          "first": 4
         },
         {
           "id": "XIHvfwYVy4A",
@@ -549,13 +555,15 @@
           "id": "SCI98hvhLqE",
           "title": "Best Exercises For Speed | Weight Training For Sprinters | ATHLETE.X",
           "author": "ATHLETE.X",
-          "day": "Weight Room"
+          "day": "Weight Room",
+          "skip": "a list of 28 exercises, not one session"
         },
         {
           "id": "wUJsVTM8x7Q",
           "title": "Sprint Specific Strength & Power Training | ATHLETE.X",
           "author": "ATHLETE.X",
-          "day": "Sprint Strength"
+          "day": "Sprint Strength",
+          "skip": "talks about exercise choice, not one session"
         }
       ]
     },
@@ -586,7 +594,8 @@
           "id": "qrfFgx53NSQ",
           "title": "What is a Soccer/Football Specific Gym Routine?",
           "author": "Become Elite",
-          "day": "Soccer Gym Day"
+          "day": "Soccer Gym Day",
+          "skip": "talks about gym routines over clips, not one session"
         }
       ]
     },

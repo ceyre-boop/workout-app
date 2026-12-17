@@ -1,0 +1,97 @@
+{
+  "videoId": "vLKbAe6SuBA",
+  "coachId": "thp-strength",
+  "day": "Jump Program",
+  "title": "Copy This FREE Jump Program If You Want To Jump Higher (Full Sets, Reps, And Progressions)",
+  "author": "THPstrength",
+  "speaker": "John Evans",
+  "summary": "This video breaks down a progressive training program for a high jumper, focusing on force-velocity profiling to improve peak power output, vertical jump height, and maximum sprinting velocity.",
+  "rounds": null,
+  "warmup": [
+    "Maneuver or Closure",
+    "Dynamic Flex",
+    "Sprint Drills (A skip, High Knees, Butt Kick)"
+  ],
+  "exercises": [
+    {
+      "name": "Barbell Squat Jump",
+      "startTime": "05:22",
+      "sets": 4,
+      "reps": "4",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on high concentric power output",
+        "Generate high peak forces rapidly",
+        "Perform at specified loads (e.g., 60kg, 80kg, 100kg)"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Box Squat At 90 Degrees",
+      "startTime": "05:24",
+      "sets": 4,
+      "reps": "4",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Work at percentages of estimated max (e.g., 80% to 92.5%)",
+        "Explode upward upon touching the box"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Depth Jump",
+      "startTime": "05:25",
+      "sets": 4,
+      "reps": "3",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Focus on reactive strength index (RSI)",
+        "Keep ground contact times specific to jumping",
+        "Increase box height progressively to increase force intensity"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bounding",
+      "startTime": "13:51",
+      "sets": 3,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Progress from standing to walking or running entries",
+        "Focus on directional force application",
+        "Maintain consistent distance per stride"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Banded Lunge Jump",
+      "startTime": "16:01",
+      "sets": 4,
+      "reps": "3 each side",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Use bands to accelerate downward faster than gravity",
+        "Focus on speed-strength",
+        "Max out eccentric forces on the turnaround"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Use force-velocity profiling to identify if an athlete needs more speed or more strength work.",
+    "Elite jumpers often require higher peak wattage at heavy loads compared to sub-elite athletes.",
+    "Low-volume plyometric sessions (once per week) are often sufficient for neural adaptation.",
+    "Always adjust training intensity or exercise selection if the athlete reports pain.",
+    "Organize training cycles with several loading weeks followed by a deliberate unloading or deloading week."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:24:01.095Z"
+  }
+}

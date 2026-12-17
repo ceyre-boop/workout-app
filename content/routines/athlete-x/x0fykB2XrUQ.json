@@ -1,0 +1,76 @@
+{
+  "videoId": "x0fykB2XrUQ",
+  "coachId": "athlete-x",
+  "day": "Strength + Endurance",
+  "title": "Strength, Power & Endurance Workout For Sprinters | Workout Walkthrough",
+  "author": "ATHLETE.X",
+  "speaker": "Cody Bidlow",
+  "summary": "This session for sprinters focuses on building underlying physical qualities through treadmill tempo runs, various jumps for power and elasticity, and heavy reverse lunges for strength.",
+  "rounds": null,
+  "warmup": [
+    "5-minute jog"
+  ],
+  "exercises": [
+    {
+      "name": "Tempo Run",
+      "startTime": "00:43",
+      "sets": 6,
+      "reps": "30 seconds",
+      "restSeconds": 90,
+      "tempo": "12 mph",
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Seated Vertical Jump",
+      "startTime": "01:11",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [],
+      "quote": null
+    },
+    {
+      "name": "Drop Jump",
+      "startTime": "02:43",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Break fast and jump fast",
+        "Store elastic energy",
+        "Get off the ground fast",
+        "Apply force during ground contact"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Barbell Reverse Lunge",
+      "startTime": "06:08",
+      "sets": null,
+      "reps": "3-5",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Overload one side",
+        "Lower spinal loading",
+        "More balance requirement",
+        "Train tissues in split position"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Develop underlying physical qualities like tissue and neurological qualities through gym work.",
+    "The risk-return of lifting heavy weights needs to be balanced for athletes.",
+    "Lift enough to get adaptation but avoid being so sore it impacts performance.",
+    "Introduce tissue-changing lifts farther away from competition to allow for integration.",
+    "Manipulate reps and sets to progress training without always needing to change the load."
+  ],
+  "source": {
+    "model": "gemini-3-flash-preview",
+    "watchedAt": "2026-12-17T21:22:27.248Z"
+  }
+}

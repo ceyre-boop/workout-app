@@ -1,0 +1,139 @@
+{
+  "videoId": "X6H4l9R3DnY",
+  "coachId": "athlean-x",
+  "day": "Legs",
+  "title": "The PERFECT Legs Workout (PUSH | PULL | LEGS)",
+  "author": "ATHLEAN-X™",
+  "speaker": "Jeff Cavaliere",
+  "summary": "This video outlines a hypertrophy-focused leg workout for a Push/Pull/Legs split, targeting the quadriceps, hamstrings, glutes, and calves with key compound movements and lower-back-friendly alternatives.",
+  "rounds": null,
+  "warmup": [],
+  "exercises": [
+    {
+      "name": "Barbell Squats",
+      "startTime": "02:48",
+      "sets": 4,
+      "reps": "4-6",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Leave 1-2 reps in the tank",
+        "Progressively increase weight as able",
+        "Focus on intentional overload"
+      ],
+      "quote": {
+        "time": "02:48",
+        "text": "Barbell squat, we're going to perform this as 4 sets of 4 to 6. You're going to leave 1 to 2 reps in the tank."
+      }
+    },
+    {
+      "name": "Barbell Hip Thrusts",
+      "startTime": "03:28",
+      "sets": 3,
+      "reps": "8-10",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Target the posterior chain",
+        "Drive the hamstrings and glutes together",
+        "Let the glutes lead the way without overloading the lower back"
+      ],
+      "quote": {
+        "time": "03:33",
+        "text": "Realizing that this is part of an overall split and that we're deadlifting very soon after this... I want to give my lower back a…"
+      }
+    },
+    {
+      "name": "Dumbbell Or Barbell Reverse Lunges",
+      "startTime": "04:15",
+      "sets": 3,
+      "reps": "10-12 each leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Step backwards to reduce anterior shear forces on the knee",
+        "Train in an athletic split stance position"
+      ],
+      "quote": {
+        "time": "04:18",
+        "text": "The beauty of the step backwards is it takes some of the anterior shear forces away from the knee."
+      }
+    },
+    {
+      "name": "Dumbbell Single Leg RDL",
+      "startTime": "05:09",
+      "sets": 3,
+      "reps": "10-12 each leg",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Lift rear leg behind to keep lower back flat",
+        "Eccentrically train hamstrings driven by the glutes",
+        "Rotate every other leg workout with bridge curls"
+      ],
+      "quote": {
+        "time": "05:30",
+        "text": "Lift one leg up behind us as we go down, which helps to keep the low back flat and eases any of the stress."
+      }
+    },
+    {
+      "name": "Slick Floor Bridge Curls",
+      "startTime": "05:55",
+      "sets": 3,
+      "reps": "to failure",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep hips high by engaging glutes",
+        "Eccentrically lengthen legs without dropping hips",
+        "Curl feet back in using hamstrings"
+      ],
+      "quote": {
+        "time": "06:17",
+        "text": "Try your best to keep the hips as high as possible by engaging the glutes, and then pulling in and doing the hamstring curl."
+      }
+    },
+    {
+      "name": "Standing Dumbbell Calf Raise",
+      "startTime": "06:57",
+      "sets": 3,
+      "reps": "15-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep knees straight to overload the gastrocnemius",
+        "Squeeze hard at top contraction",
+        "Avoid bouncing or swinging the weight"
+      ],
+      "quote": {
+        "time": "07:00",
+        "text": "With the knee held straight, you're going to be overloading more of the gastroc."
+      }
+    },
+    {
+      "name": "Seated Dumbbell Calf Raise",
+      "startTime": "07:03",
+      "sets": 3,
+      "reps": "15-20",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "Keep knees bent to target the soleus muscle",
+        "Focus on controlled tension and peak contraction"
+      ],
+      "quote": {
+        "time": "07:04",
+        "text": "With the knee bent, you're going to be overloading the underlying soleus."
+      }
+    }
+  ],
+  "coachNotes": [
+    "Follow an asynchronous PPL schedule with a rest day after every 3 workout days to allow lower back recovery before pull day.",
+    "Progressive overload in strength exercises supports muscle hypertrophy.",
+    "Rotate posterior chain exercise variations across sessions to prevent lower back fatigue while ensuring balanced hamstring and glute development."
+  ],
+  "source": {
+    "model": "gemini-3.6-flash",
+    "watchedAt": "2026-12-17T21:15:04.938Z"
+  }
+}

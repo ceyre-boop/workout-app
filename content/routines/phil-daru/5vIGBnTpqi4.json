@@ -1,0 +1,80 @@
+{
+  "videoId": "5vIGBnTpqi4",
+  "coachId": "phil-daru",
+  "day": "Upper Body Power",
+  "title": "Explosive Power & Upper Body Strength MMA Workout | Condensed Conjugate",
+  "author": "Phil Daru",
+  "speaker": null,
+  "summary": "This session focuses on speed, power, and strength for MMA through dynamic warm-ups, plyometrics, landmine rotations, and accessory strength work.",
+  "rounds": null,
+  "warmup": [
+    "joint mobility and flexibility drills",
+    "dynamic activation and range of motion"
+  ],
+  "exercises": [
+    {
+      "name": "Landmine Punch",
+      "startTime": "03:00",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "drive your hips going up",
+        "up and punch",
+        "rotate hard",
+        "power it up"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Turkish Get-up",
+      "startTime": "04:47",
+      "sets": null,
+      "reps": null,
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "open",
+        "look at it",
+        "stand tall",
+        "reach"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Tricep Extension",
+      "startTime": "07:30",
+      "sets": 2,
+      "reps": "50",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "use the band",
+        "bump them out"
+      ],
+      "quote": null
+    },
+    {
+      "name": "Bicep Curl",
+      "startTime": "08:29",
+      "sets": 2,
+      "reps": "15",
+      "restSeconds": null,
+      "tempo": null,
+      "cues": [
+        "keep the elbows in front of you"
+      ],
+      "quote": null
+    }
+  ],
+  "coachNotes": [
+    "Condensed conjugate model develops speed, power, and strength for MMA.",
+    "Allows athletes to stay ready at all times throughout the year.",
+    "Uses a 2 to 3 day a week method based on old Westside principles."
+  ],
+  "source": {
+    "model": "gemini-3.5-flash-lite",
+    "watchedAt": "2026-12-17T21:27:39.260Z"
+  }
+}
