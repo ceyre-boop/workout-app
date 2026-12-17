@@ -2,13 +2,13 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Dumbbell, Flame, History } from "lucide-react";
+import { Dumbbell, Flame, TrendingUp } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const TABS = [
   { href: "/", label: "Coaches", icon: Dumbbell },
   { href: "/train", label: "Train", icon: Flame },
-  { href: "/log", label: "Log", icon: History },
+  { href: "/log", label: "Progress", icon: TrendingUp },
 ] as const;
 
 export function BottomNav() {

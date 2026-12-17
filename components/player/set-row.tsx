@@ -64,10 +64,11 @@ export function SetRow({
 
       <label className="flex flex-1 flex-col gap-1">
         <span className="font-body text-[10px] uppercase tracking-wide text-text-muted">
-          Weight
+          Weight <span className="normal-case tracking-normal opacity-70">(optional)</span>
         </span>
         <input
           inputMode="decimal"
+          placeholder="–"
           value={value.weight}
           disabled={value.skipped}
           onChange={(e) => onChange({ ...value, weight: e.target.value })}

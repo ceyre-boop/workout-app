@@ -69,7 +69,21 @@ The video is an optional extra at the bottom of the day page, with the credit.
   weight is a % of it, rounded to 5 lb / 2.5 kg. History id is `train-<day>`.
   Warm-up is the lifter's own (we only remind); the day ends with "go walk".
 - `lib/data/offline-store.ts`: set logs + finished-workout history in
-  IndexedDB (on the phone only, no account). `/log` shows history.
+  IndexedDB (on the phone only, no account). Weight is optional on every set.
+- `/log` is the Progress page (`components/progress/*`, pure maths in
+  `lib/progress.ts`, tests): days this week, last 4 weeks, streak, per-exercise
+  usual + best + trend, goals (`lib/data/goals.ts`, localStorage, uuid +
+  timestamps so they can sync to an account later), then the history list.
+- `lib/model/*`: OFFSEASON's own drawn figure for each move (2D stick figure,
+  forward kinematics + two-bone IK, `figure.ts`; 70 moves in `patterns.ts`).
+  `match.ts` picks a move from an exercise name by keywords (tests list the
+  names with no drawing; they show text only). `components/content/move-model.tsx`
+  animates it only while on screen, still for reduced motion. Check poses by eye:
+  `bun scripts/model-sheet.ts sheet.html [from] [upto]`, open or screenshot it.
+  No exercise photos: free-exercise-db's images are not cleared for public use
+  (its README says not to assume public domain), so we draw our own.
+- Less reading (Colin, 2026-12-17): the player shows the drawing + one cue, the
+  rest behind "More"; day pages are a list, how-to/cues/quote under "How to".
 - Thumbnails are YouTube's `hqdefault.jpg` (4:3 with letterbox bars,
   cropped with `scale-[1.34]` in `components/content/thumb.tsx`).
 

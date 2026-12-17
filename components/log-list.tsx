@@ -13,7 +13,7 @@ function minutes(a: string, b: string) {
   return Math.max(1, Math.round((new Date(b).getTime() - new Date(a).getTime()) / 60000));
 }
 
-export function LogList() {
+export function LogList({ onDelete }: { onDelete?: () => void } = {}) {
   const [entries, setEntries] = useState<HistoryEntry[] | null>(null);
   const [armed, setArmed] = useState<string | null>(null);
 
@@ -75,6 +75,7 @@ export function LogList() {
               if (armed !== e.sessionId) return setArmed(e.sessionId);
               await deleteHistory(e.sessionId);
               setEntries((prev) => prev?.filter((p) => p.sessionId !== e.sessionId) ?? null);
+              onDelete?.();
             }}
             className="font-body mt-3 text-[11px] uppercase tracking-wide text-text-muted hover:text-danger"
           >

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
-import { X, ChevronLeft, ChevronRight, SkipForward, Quote } from "lucide-react";
+import { X, ChevronLeft, ChevronRight, SkipForward } from "lucide-react";
 import { useWakeLock } from "@/lib/hooks/use-wake-lock";
 import { uuid } from "@/lib/utils";
 import {
@@ -20,7 +20,7 @@ import {
 } from "@/lib/data/session-pointer";
 import { goSound, stopSound, unlockSound } from "@/lib/beep";
 import { clock as clockText, oursNote, type MovePlan, type SetPlan } from "@/lib/plan";
-import { HowTo } from "@/components/content/how-to";
+import { MoveCard } from "./move-card";
 import { PlayerReview } from "./player-review";
 import { PlayerComplete } from "./player-complete";
 import { SetClock, elapsedSeconds, startClock, type ClockState } from "./set-clock";
@@ -397,34 +397,14 @@ export function PlayerShell({ day }: { day: PlayerDay }) {
             </div>
           </div>
 
-          {(move.howTo.length > 0 || move.cues.length > 0 || move.quote) && (
-            <div className="flex flex-col gap-3 rounded-app border border-border bg-surface p-4">
-              <HowTo steps={move.howTo} />
-              {move.cues.length > 0 && (
-                <div>
-                  <p className="font-body text-[10px] font-semibold uppercase tracking-[0.18em] text-primary-soft">
-                    Think about
-                  </p>
-                  <ul className="font-body mt-1 flex flex-col gap-1 text-sm leading-snug">
-                    {move.cues.map((c) => (
-                      <li key={c} className="flex gap-2">
-                        <span className="mt-[7px] h-1 w-1 shrink-0 bg-primary" aria-hidden />
-                        {c}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-              {move.quote && (
-                <p className="flex gap-2 border-l-2 border-primary pl-3">
-                  <Quote size={12} className="mt-1 shrink-0 text-text-muted" aria-hidden />
-                  <span className="font-body text-sm italic leading-snug text-text-muted">
-                    {move.quote} <span className="text-[11px] not-italic text-primary-soft">{day.coachName}</span>
-                  </span>
-                </p>
-              )}
-            </div>
-          )}
+          <MoveCard
+            key={move.key}
+            name={move.name}
+            howTo={move.howTo}
+            cues={move.cues}
+            quote={move.quote}
+            coachName={day.coachName}
+          />
 
           {lastTime && (
             <p className="font-body text-xs text-text-muted">

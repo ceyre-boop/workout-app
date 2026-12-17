@@ -2,7 +2,9 @@
 
 import Link from "next/link";
 import { buttonVariants } from "@/components/ui/button-variants";
+import { ChevronDown } from "lucide-react";
 import { restLabel } from "@/components/content/prescription";
+import { MoveModel } from "@/components/content/move-model";
 import { AFTER_NOTE, BEFORE_NOTE, estimateMinutes, getTrainDay, planDay } from "@/lib/basics";
 import { useMaxes } from "./use-maxes";
 
@@ -43,6 +45,7 @@ export function TrainDay({ dayId }: { dayId: string }) {
             <div className="flex items-start gap-3">
               <span className="font-display w-6 shrink-0 text-2xl font-bold leading-none text-primary">{i + 1}</span>
               <div className="min-w-0 flex-1">
+                <MoveModel name={m.name} still className="float-right -mt-1 ml-2 h-20 w-20" />
                 <h3 className="font-display text-2xl font-bold uppercase leading-none">{m.name}</h3>
                 <p className="font-display mt-1.5 text-lg font-bold uppercase leading-none text-primary-soft">{m.loadLabel}</p>
                 <p className="font-body mt-1.5 text-xs uppercase tracking-wide text-text">
@@ -67,14 +70,21 @@ export function TrainDay({ dayId }: { dayId: string }) {
                     </li>
                   ))}
                 </ol>
-                <ul className="font-body mt-3 flex flex-col gap-1 text-sm leading-snug text-text-muted">
-                  {m.cues.map((c) => (
-                    <li key={c} className="flex gap-2">
-                      <span className="mt-[7px] h-1 w-1 shrink-0 bg-primary" aria-hidden />
-                      {c}
-                    </li>
-                  ))}
-                </ul>
+                {m.cues.length > 0 && (
+                  <details className="group mt-3">
+                    <summary className="font-body flex cursor-pointer list-none items-center gap-1 text-xs uppercase tracking-wide text-text-muted [&::-webkit-details-marker]:hidden">
+                      Tips <ChevronDown size={14} className="group-open:rotate-180" aria-hidden />
+                    </summary>
+                    <ul className="font-body mt-2 flex flex-col gap-1 text-sm leading-snug text-text-muted">
+                      {m.cues.map((c) => (
+                        <li key={c} className="flex gap-2">
+                          <span className="mt-[7px] h-1 w-1 shrink-0 bg-primary" aria-hidden />
+                          {c}
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                )}
               </div>
             </div>
           </article>
