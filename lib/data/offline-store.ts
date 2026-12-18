@@ -1,4 +1,5 @@
 import { get, set, del, keys } from "idb-keyval";
+import { addTombstone, announceChange } from "./tombstones";
 
 /**
  * Everything the athlete logs lives on this phone, in IndexedDB.
@@ -8,6 +9,9 @@ import { get, set, del, keys } from "idb-keyval";
  *   set overwrites its own row. A reload mid-workout reads these back.
  * - `history:<sessionId>`: one finished workout, written when he taps Finish.
  *   The set rows for that session are cleared after the history entry lands.
+ *
+ * Signed in, finished workouts also sync to the account (`lib/data/account.ts`).
+ * `quiet` writes come from that sync and don't trigger another one.
  */
 
 export type SetLog = {
@@ -59,8 +63,9 @@ export async function clearLocalSetLogsForSession(sessionId: string): Promise<vo
   await Promise.all(logs.map((l) => del(`${SET_PREFIX}${l.id}`)));
 }
 
-export async function saveHistory(entry: HistoryEntry): Promise<void> {
+export async function saveHistory(entry: HistoryEntry, opts: { quiet?: boolean } = {}): Promise<void> {
   await set(`${HISTORY_PREFIX}${entry.sessionId}`, entry);
+  if (!opts.quiet) announceChange();
 }
 
 /** Newest first. */
@@ -69,6 +74,16 @@ export async function getHistory(): Promise<HistoryEntry[]> {
   return all.sort((a, b) => b.completedAt.localeCompare(a.completedAt));
 }
 
-export async function deleteHistory(sessionId: string): Promise<void> {
+export async function deleteHistory(sessionId: string, opts: { quiet?: boolean } = {}): Promise<void> {
   await del(`${HISTORY_PREFIX}${sessionId}`);
+  if (!opts.quiet) {
+    addTombstone("workouts", sessionId);
+    announceChange();
+  }
+}
+
+/** Sign-out: finished workouts are in the account, so this phone forgets them. */
+export async function clearHistory(): Promise<void> {
+  const ids = (await keys()).filter((k): k is string => typeof k === "string" && k.startsWith(HISTORY_PREFIX));
+  await Promise.all(ids.map((k) => del(k)));
 }

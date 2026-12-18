@@ -2,17 +2,19 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Flame } from "lucide-react";
+import { AccountCard } from "@/components/account/account-card";
 import { LogList } from "@/components/log-list";
 import { StatCard } from "@/components/ui/stat-card";
 import { loadMaxes } from "@/lib/basics";
 import { loadGoals } from "@/lib/data/goals";
 import { getHistory, type HistoryEntry } from "@/lib/data/offline-store";
+import { SYNCED_EVENT } from "@/lib/data/tombstones";
 import { consistency, exerciseStats, streak, thisWeek, weeklyCounts, type Goal } from "@/lib/progress";
 import { ExerciseList } from "./exercise-list";
 import { GoalsSection } from "./goals-section";
 import { WeekBars, WeekCard } from "./week-card";
 
-/** Everything on /log: this week, streak, goals, exercises, then history. All from this phone. */
+/** Everything on /log: account, this week, streak, goals, exercises, then history. */
 export function ProgressView() {
   const [history, setHistory] = useState<HistoryEntry[] | null>(null);
   const [goals, setGoals] = useState<Goal[]>([]);
@@ -25,10 +27,16 @@ export function ProgressView() {
 
   useEffect(() => {
     // localStorage, IndexedDB and the clock only exist in the browser (static export).
-    setGoals(loadGoals());
-    setUnit(loadMaxes().unit);
-    setNow(new Date());
-    reload();
+    const load = () => {
+      setGoals(loadGoals());
+      setUnit(loadMaxes().unit);
+      setNow(new Date());
+      reload();
+    };
+    load();
+    // The account sync brought new data from another phone.
+    window.addEventListener(SYNCED_EVENT, load);
+    return () => window.removeEventListener(SYNCED_EVENT, load);
   }, [reload]);
 
   const perWeek = useMemo(() => {
@@ -47,6 +55,7 @@ export function ProgressView() {
 
   return (
     <div className="flex flex-col gap-8">
+      <AccountCard />
       {history.length > 0 && (
         <>
           <WeekCard trained={week.trained} count={week.count} todayIndex={week.todayIndex} perWeek={perWeek} />

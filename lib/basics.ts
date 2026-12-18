@@ -9,6 +9,7 @@
  */
 
 import { planSet, type SetPlan } from "./plan";
+import { announceChange } from "./data/tombstones";
 
 export type Unit = "lb" | "kg";
 export type LiftId = "squat" | "bench" | "deadlift" | "ohp" | "row" | "curl";
@@ -46,7 +47,25 @@ export function loadMaxes(): Maxes {
 }
 
 export function saveMaxes(m: Maxes) {
-  window.localStorage.setItem(KEY, JSON.stringify(m));
+  window.localStorage.setItem(KEY, JSON.stringify({ ...m, updatedAt: new Date().toISOString() }));
+  announceChange();
+}
+
+/** Maxes as stored, with when they last changed (for the account sync). */
+export function loadStampedMaxes(): (Maxes & { updatedAt?: string }) | null {
+  if (typeof window === "undefined") return null;
+  try {
+    const raw = window.localStorage.getItem(KEY);
+    return raw ? (JSON.parse(raw) as Maxes & { updatedAt?: string }) : null;
+  } catch {
+    return null;
+  }
+}
+
+/** From the account sync: keep the account's timestamp, don't sync again. */
+export function replaceMaxes(m: (Maxes & { updatedAt?: string }) | null) {
+  if (m) window.localStorage.setItem(KEY, JSON.stringify(m));
+  else window.localStorage.removeItem(KEY);
 }
 
 export function hasAnyMax(m: Maxes) {

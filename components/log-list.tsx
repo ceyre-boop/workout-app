@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { deleteHistory, getHistory, type HistoryEntry } from "@/lib/data/offline-store";
+import { SYNCED_EVENT } from "@/lib/data/tombstones";
 import { buttonVariants } from "@/components/ui/button-variants";
 
 function when(iso: string) {
@@ -18,7 +19,10 @@ export function LogList({ onDelete }: { onDelete?: () => void } = {}) {
   const [armed, setArmed] = useState<string | null>(null);
 
   useEffect(() => {
-    void getHistory().then(setEntries);
+    const load = () => void getHistory().then(setEntries);
+    load();
+    window.addEventListener(SYNCED_EVENT, load);
+    return () => window.removeEventListener(SYNCED_EVENT, load);
   }, []);
 
   if (entries === null) return null;

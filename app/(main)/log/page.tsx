@@ -6,7 +6,7 @@ export default function LogPage() {
       <header className="flex flex-col gap-2">
         <div className="h-1 w-10 bg-primary" aria-hidden />
         <h1 className="font-display text-5xl font-extrabold uppercase leading-[0.85] tracking-tight">Progress</h1>
-        <p className="font-body text-xs uppercase tracking-wide text-text-muted">Saved on this phone</p>
+        <p className="font-body text-xs uppercase tracking-wide text-text-muted">Your training</p>
       </header>
       <ProgressView />
     </div>

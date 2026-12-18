@@ -15,7 +15,7 @@ export default function MaxesPage() {
         <header className="flex flex-col gap-2">
           <div className="h-1 w-8 bg-primary" aria-hidden />
           <h1 className="font-display text-4xl font-extrabold uppercase leading-[0.9] tracking-tight">Your numbers</h1>
-          <p className="font-body text-sm text-text-muted">Saved on this phone only.</p>
+          <p className="font-body text-sm text-text-muted">Saved on this phone. Sign in on Progress to keep them on every phone.</p>
         </header>
         <MaxesForm />
       </div>

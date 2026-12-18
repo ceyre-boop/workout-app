@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
+import { AccountSync } from "@/components/account/account-sync";
 import { OfflineIndicator } from "@/components/offline-indicator";
 import { ServiceWorkerRegister } from "@/components/service-worker-register";
 import { BRAND } from "@/lib/brand";
@@ -55,6 +56,7 @@ export default function RootLayout({
         <OfflineIndicator />
         {children}
         <ServiceWorkerRegister />
+        <AccountSync />
       </body>
     </html>
   );

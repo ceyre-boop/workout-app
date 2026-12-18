@@ -16,7 +16,8 @@ The video is an optional extra at the bottom of the day page, with the credit.
   Build `bun install --frozen-lockfile && bun run build`, publishes `out/`.
   Bun version from `.bun-version`. Auto-deploys on every push to main.
 - It is a **static export** (`output: "export"` in `next.config.ts`): no
-  server, no API routes, no secrets on Render. Every dynamic route needs
+  server, no API routes, no secrets on Render (accounts talk to Supabase from
+  the browser with the publishable key). Every dynamic route needs
   `generateStaticParams`.
 - Rollback: Render dashboard → offseason → Deploys → roll back, or revert
   the commit and push.
@@ -69,11 +70,25 @@ The video is an optional extra at the bottom of the day page, with the credit.
   weight is a % of it, rounded to 5 lb / 2.5 kg. History id is `train-<day>`.
   Warm-up is the lifter's own (we only remind); the day ends with "go walk".
 - `lib/data/offline-store.ts`: set logs + finished-workout history in
-  IndexedDB (on the phone only, no account). Weight is optional on every set.
+  IndexedDB. Weight is optional on every set.
+- Accounts (optional, Colin 2026-12-17): Supabase email + password. The phone
+  stays the source while offline; signed in, `lib/data/account.ts` syncs
+  workouts, goals and maxes (rules in `lib/data/sync-merge.ts`, tests: workouts
+  only add/delete and a delete wins, goals/maxes newest edit wins, deletes kept
+  as tombstones in `lib/data/tombstones.ts` until synced). `components/account/*`:
+  the card on Progress + `AccountSync` in the layout (syncs on open, after a
+  change, when back online; supabase-js only loads for signed-in phones).
+  Sign-out syncs first, then clears the phone. Backend: Supabase project
+  kvnvopieewlozpzriggu (shared with the Skyler battle feed, so tables are
+  `offseason_*`; owner-only RLS in `supabase/migrations`). Publishable key is in
+  `lib/data/supabase.ts` (public by design; never a secret key there).
+  Local stack: `colima start`, `supabase start < /dev/null` (ports 553xx), build
+  with NEXT_PUBLIC_SUPABASE_URL / NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY from
+  `supabase status`. Supabase agent skills live in `.claude/skills` (MIT).
 - `/log` is the Progress page (`components/progress/*`, pure maths in
-  `lib/progress.ts`, tests): days this week, last 4 weeks, streak, per-exercise
-  usual + best + trend, goals (`lib/data/goals.ts`, localStorage, uuid +
-  timestamps so they can sync to an account later), then the history list.
+  `lib/progress.ts`, tests): account card, days this week, last 4 weeks, streak,
+  per-exercise usual + best + trend, goals (`lib/data/goals.ts`, localStorage,
+  uuid + timestamps), then the history list.
 - `lib/model/*`: OFFSEASON's own drawn figure for each move (2D stick figure,
   forward kinematics + two-bone IK, `figure.ts`; 70 moves in `patterns.ts`).
   `match.ts` picks a move from an exercise name by keywords (tests list the

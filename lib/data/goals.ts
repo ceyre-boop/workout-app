@@ -1,9 +1,10 @@
 import { uuid } from "@/lib/utils";
+import { addTombstone, announceChange } from "./tombstones";
 import type { DaysGoal, Goal, LiftGoal } from "@/lib/progress";
 
 /**
- * Goals live in localStorage on this phone (no account yet). Each goal has a
- * stable uuid and createdAt/updatedAt so they can sync to an account later.
+ * Goals live in localStorage on this phone and, signed in, sync to the account
+ * (newest edit wins, by updatedAt).
  * Only one days-per-week goal: saving a new one replaces the old.
  */
 
@@ -22,6 +23,16 @@ export function loadGoals(): Goal[] {
 
 function save(goals: Goal[]) {
   window.localStorage.setItem(KEY, JSON.stringify(goals));
+  announceChange();
+}
+
+/** From the account sync: replace this phone's goals without syncing again. */
+export function replaceGoals(goals: Goal[]) {
+  window.localStorage.setItem(KEY, JSON.stringify(goals));
+}
+
+export function clearGoals() {
+  window.localStorage.removeItem(KEY);
 }
 
 export function setDaysGoal(perWeek: number): Goal[] {
@@ -48,6 +59,7 @@ export function addLiftGoal(g: Pick<LiftGoal, "exercise" | "weight" | "reps" | "
 }
 
 export function deleteGoal(id: string): Goal[] {
+  addTombstone("goals", id);
   const out = loadGoals().filter((g) => g.id !== id);
   save(out);
   return out;
